@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Color genetic results · Blanca Diaz</title>
+  <meta name="description" content="Case study: designing a clinical genetic report with the NIH for 1 million participants at Color.">
+  <link rel="icon" href="assets/bd-blk-1-.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top pad">
+  <div class="wrap">
+    <a class="nm" href="index.html">Blanca Diaz</a>
+    <nav aria-label="Main"><a href="index.html">Work</a><a href="about.html">About</a><a href="https://www.linkedin.com/in/blancainux/" rel="noopener">LinkedIn</a></nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="cs-hero pad" style="--field:var(--color)">
+    <div class="wrap">
+      <p class="eyebrow">Color · with the National Institutes of Health</p>
+      <h1>Turning genetic research into health decisions for 1 million diverse Americans</h1>
+      <p class="lead">Color's largest contract at the time: one clinical genetic report for a national research program where 80% of participants come from communities underrepresented in biomedical research.</p>
+      <ul class="chips"><li>0→1</li><li>Healthcare</li><li>Mobile first</li><li>Accessibility</li></ul>
+      <div class="metarow">
+        <div><small>Role</small>Lead product designer</div>
+        <div><small>Scope</small>7 user flows, 2 approving organizations</div>
+        <div><small>Client</small>National Institutes of Health</div>
+        <div><small>Platform</small>Responsive web, mobile first</div>
+      </div>
+      <div class="stage stage--phones">
+        <div class="phone"><img src="assets/Color-design-0.webp" alt="Genetic report screen on a phone"></div>
+        <div class="phone vc"><video data-loop muted playsinline preload="metadata" aria-label="Recording of the genetic report on a phone"><source src="assets/Color-video.mp4" type="video/mp4"></video></div>
+        <div class="phone"><img src="assets/Color-design-1.webp" alt="Genetic report next steps on a phone"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="pad"><div class="wrap cs">
+    <nav class="toc" aria-label="Case study sections">
+      <a href="#impact">Impact</a><a href="#why">Why it mattered</a><a href="#constraints">Constraints</a><a href="#research">Research</a><a href="#domain">Learning the domain</a><a href="#ia">Information architecture</a><a href="#mobile">Mobile first</a><a href="#density">Pushing back</a><a href="#agency">Agency</a><a href="#testing">Testing</a><a href="#outcome">Outcome</a>
+    </nav>
+    <article>
+      <section class="sec" id="impact">
+        <div class="tldr">
+          <div class="lab">Impact first</div>
+          <p>I led design for a clinical genetic report built with the NIH. I designed mobile first for the 72% of participants on phones, pushed back on a dense layout that raised anxiety, and gave every result type a clear next step.</p>
+          <div class="kpis">
+            <div><b>$16.8M</b><span>in revenue during my tenure, and growing after</span></div>
+            <div><b>1M+</b><span>people given access to their genetic results</span></div>
+            <div><b>100%</b><span>enrolled and viewed results in the first 4 months</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" id="why">
+        <div class="lab">Why it mattered</div>
+        <h2>The business needed proof it could serve enterprise scale. Participants needed a starting point for real medical decisions.</h2>
+        <div class="grid2">
+          <div><h3 style="margin-top:0">To the business</h3><p>Color's largest contract at the time, proving it could serve enterprise-scale partners and generate millions in revenue.</p></div>
+          <div><h3 style="margin-top:0">To real people</h3><p>80% of participants came from communities underrepresented in biomedical research. This report would start life-altering medical decisions.</p></div>
+        </div>
+        <figure class="fig"><img src="assets/color-persona.webp" alt="Participant persona" loading="lazy"></figure>
+        <details class="deep"><summary>Go deeper: my role and partners</summary><div>
+          <p>As <strong>lead product designer</strong>, I owned the end-to-end experience architecture across 7 user flows and 2 approving organizations.</p>
+          <ul class="partners"><li>Product manager</li><li>Project managers</li><li>Engineers</li><li>Content strategist</li><li>Product designers</li><li>User researchers</li><li>Genetic counselors</li></ul>
+        </div></details>
+      </section>
+
+      <section class="sec" id="constraints">
+        <div class="lab">Constraints</div>
+        <h2>Three constraints before a single screen</h2>
+        <div class="cards">
+          <div><span class="n">1</span><h3>One report, never designed before</h3><p>Color had always split results into 3 reports. NIH required 1.</p></div>
+          <div><span class="n">2</span><h3>Mobile first, many languages</h3><p>72% of participants were mobile-first, and many were non-native English speakers.</p></div>
+          <div><span class="n">3</span><h3>Two decision makers</h3><p>Every decision had to be approved by both Color and the NIH.</p></div>
+        </div>
+      </section>
+
+      <section class="sec" id="research">
+        <div class="lab">Research</div>
+        <h2>Reports written at a 12th-grade level created anxiety instead of clarity</h2>
+        <p>I ran cognitive walkthroughs of Color's existing reports with PMs, interviewed participants with a user researcher, and shadowed clinicians.</p>
+        <div class="cards">
+          <div><span class="n">1</span><h3>Patients couldn't understand reports written at a 12th-grade level</h3></div>
+          <div><span class="n">2</span><h3>Patients didn't just want to understand, they wanted to act</h3></div>
+          <div><span class="n">3</span><h3>Existing layouts created anxiety instead of clarity</h3></div>
+        </div>
+        <figure class="fig"><img src="assets/color-research.webp" alt="Research activities" loading="lazy"></figure>
+      </section>
+
+      <section class="sec" id="domain">
+        <div class="lab">Learning the domain</div>
+        <h2>Genetic counselors became my weekly thought partners</h2>
+        <p>Each week we talked through the types of results in a genetic report. Then I mapped my understanding of each result to define our early edge cases.</p>
+        <figure class="fig"><img src="assets/IMG-3633.webp" alt="Whiteboard mapping of genetic result types" loading="lazy"></figure>
+      </section>
+
+      <section class="sec" id="ia">
+        <div class="lab">Decision · Structure first</div>
+        <h2>I aligned Color and the NIH on information architecture before designing screens</h2>
+        <div class="cd">
+          <div><small>Constraint</small>Two approving organizations could turn every screen review into a debate about content.</div>
+          <div><small>What I did</small>Built the IA with a content designer and got both organizations to agree on it first.</div>
+          <div><small>What changed</small>Screen reviews focused on clarity, not on what the report should say.</div>
+        </div>
+        <figure class="fig"><img src="assets/WebReportDark.svg" alt="Report information architecture" loading="lazy"></figure>
+      </section>
+
+      <section class="sec" id="mobile">
+        <div class="lab">Decision · Mobile first</div>
+        <h2>I started with mobile screens to design for 72% of participants</h2>
+        <p>It was a responsive web design, but given how participants used their devices, I prioritized the mobile layout.</p>
+        <figure class="fig"><img src="assets/color-mobile-v.-desktop.webp" alt="Mobile and desktop layouts side by side" loading="lazy"></figure>
+      </section>
+
+      <section class="sec" id="density">
+        <div class="lab">Decision · Pushing back</div>
+        <h2>Clinical stakeholders wanted everything visible at once. Research said that raised anxiety.</h2>
+        <div class="cd">
+          <div><small>Constraint</small>The client asked for all information on screen at once.</div>
+          <div><small>What I did</small>Designed an accordion-based report, and worked with the design team to add accordions to the design system.</div>
+          <div><small>What changed</small>The report met NIH's requirements without overwhelming participants.</div>
+        </div>
+        <figure class="fig"><img src="assets/color-accordions.webp" alt="Accordion-based report sections" loading="lazy"></figure>
+      </section>
+
+      <section class="sec" id="agency">
+        <div class="lab">Decision · Agency</div>
+        <h2>Every section answers: what can the patient do with this?</h2>
+        <p>I designed three HIPAA-compliant actions so participants could act on their results.</p>
+        <div class="cards">
+          <div><span class="n">1</span><h3>Share results securely with a medical provider</h3></div>
+          <div><span class="n">2</span><h3>Talk to family who might also be affected</h3></div>
+          <div><span class="n">3</span><h3>Next steps tailored to the result type</h3></div>
+        </div>
+        <figure class="fig"><img src="assets/color-actions.webp" alt="Report actions" loading="lazy"></figure>
+      </section>
+
+      <section class="sec" id="testing">
+        <div class="lab">Testing and critique</div>
+        <h2>Testing reordered the report, and critique moved next steps to the top</h2>
+        <p>Testing with a researcher showed our category order didn't match how participants think about their health, so I reordered the sections around theirs. In critique, designers flagged that next steps were buried at the bottom of a long page, so I added navigation tabs at the top.</p>
+        <figure class="fig"><img src="assets/color-IA.webp" alt="Reordered report sections" loading="lazy"></figure>
+        <div class="compare">
+          <img src="assets/color-before-designs.webp" alt="Before: report layout with next steps at the bottom" loading="lazy">
+          <div class="compare__after"><img src="assets/color-after-designs.webp" alt="After: report layout with tabs at the top" loading="lazy"></div>
+          <span class="compare__line"></span>
+          <span class="compare__label compare__label--before">Before</span>
+          <span class="compare__label compare__label--after">After</span>
+          <input type="range" min="0" max="100" value="50" aria-label="Drag to compare the report before and after critique">
+        </div>
+      </section>
+
+      <section class="sec" id="outcome">
+        <div class="lab">Outcome</div>
+        <h2>A report that launched, and systems that outlasted it</h2>
+        <figure class="fig vc"><video data-loop muted playsinline preload="metadata" aria-label="Walkthrough of the final genetic report"><source src="assets/ColorReportVideoWalkthrough-2.mp4" type="video/mp4"></video></figure>
+        <div class="kpis">
+          <div><b>$16.8M</b><span>in revenue during my tenure, and growing after</span></div>
+          <div><b>1M+</b><span>people given access to their results</span></div>
+          <div><b>100%</b><span>enrolled and viewed results in the first 4 months</span></div>
+        </div>
+        <h3>What other teams adopted</h3>
+        <div class="cards">
+          <div><img src="assets/color-dev-notes.webp" alt="" loading="lazy"><h3>Final design walkthroughs</h3><p>A 2-hour end-to-end review with every stakeholder settled feedback and approvals on the spot.</p></div>
+          <div><img src="assets/color-Icons.webp" alt="" loading="lazy"><h3>New system components</h3><p>Icons, tabs and accordions, tested in critique and reused across Color's products.</p></div>
+          <div><img src="assets/color-next-steps.webp" alt="" loading="lazy"><h3>Accessibility documentation</h3><p>WCAG-compliant visuals plus documented semantics for keyboard and screen readers.</p></div>
+        </div>
+        <h3>Thank you to the team</h3>
+        <figure class="fig narrow"><img src="assets/color-team.webp" alt="The Color team" loading="lazy"></figure>
+      </section>
+
+      <div class="next"><span class="mute">Next case study</span><a href="dandelion.html">Dandelion Chocolate →</a></div>
+    </article>
+  </div></div>
+</main>
+
+<footer class="site pad">
+  <div class="wrap">
+    <p>Blanca Diaz · I design zero-to-one, mission-critical products where money and trust are on the line.</p>
+    <nav aria-label="Contact"><a href="mailto:bdiaz@alumni.stanford.edu">bdiaz@alumni.stanford.edu</a><a href="https://www.linkedin.com/in/blancainux/" rel="noopener">LinkedIn</a></nav>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>

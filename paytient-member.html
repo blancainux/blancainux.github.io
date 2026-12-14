@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paytient member app · Blanca Diaz</title>
+  <meta name="description" content="Case study: the white-label member app for the Medicare Prescription Payment Plan at Paytient.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/bd-blk-1-.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top pad">
+  <div class="wrap">
+    <a class="nm" href="index.html">Blanca Diaz</a>
+    <nav aria-label="Main"><a href="index.html">Work</a><a href="about.html">About</a><a href="https://www.linkedin.com/in/blancainux/" rel="noopener">LinkedIn</a></nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="cs-hero pad" style="--field:var(--paytient-member)">
+    <div class="wrap">
+      <p class="eyebrow">Paytient · Medicare Prescription Payment Plan</p>
+      <h1>A member app each health plan can call its own</h1>
+      <p class="lead">Members spread prescription costs across the year instead of paying at the pharmacy. The same app had to feel like Humana, CarePlus or Express Scripts, and work for older adults who can't afford a mistake.</p>
+      <ul class="chips"><li>0→1</li><li>Consumer</li><li>White-label</li><li>Accessibility</li></ul>
+      <div class="metarow">
+        <div><small>Role</small>Lead product designer</div>
+        <div><small>Team</small>4 PMs, 4 eng teams, content, legal</div>
+        <div><small>Timeline</small>10 months, with the agent console</div>
+        <div><small>Platform</small>Responsive web</div>
+      </div>
+      <div class="stage stage--phones">
+        <div class="phone">
+          <div class="ui">
+            <small>Prescription payment plan</small>
+            <div class="amt">$103.33</div>
+            <div class="pl"><i></i><i></i><i style="width:70%"></i></div>
+            <span class="cta" style="background:#0062a6">Pay now</span>
+          </div>
+        </div>
+        <div class="phone">
+          <div class="ui">
+            <small>Prescription payment plan</small>
+            <div class="amt">$103.33</div>
+            <div class="pl"><i></i><i></i><i style="width:70%"></i></div>
+            <span class="cta" style="background:#612166">Pay now</span>
+          </div>
+        </div>
+        <div class="phone">
+          <div class="ui">
+            <small>Prescription payment plan</small>
+            <div class="amt">$103.33</div>
+            <div class="pl"><i></i><i></i><i style="width:70%"></i></div>
+            <span class="cta" style="background:#035c67">Pay now</span>
+          </div>
+        </div>
+        <span class="cl" style="left:4%;top:22%"><b>1</b><span>Brand swaps, layout stays</span></span>
+      </div>
+    </div>
+  </section>
+
+  <div class="pad"><div class="wrap cs">
+    <nav class="toc" aria-label="Case study sections">
+      <a href="#tldr">TL;DR</a><a href="#context">Context</a><a href="#white-label">White-label</a><a href="#a11y">Accessibility</a><a href="#decisions">Decisions</a><a href="#outcome">Outcome</a>
+    </nav>
+    <article>
+      <section class="sec" id="tldr">
+        <div class="tldr">
+          <div class="lab">TL;DR</div>
+          <p>I designed the member side of a new federal payment program alongside the agent console. Members see their own health plan's brand on one shared layout, built from accessible components.</p>
+          <div class="kpis">
+            <div><b>25M</b><span>lives the program serves</span></div>
+            <div><b>95%</b><span>payment success across the program</span></div>
+            <div><b>3</b><span>health-plan brands at launch</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" id="context">
+        <div class="lab">Context</div>
+        <h2>Most members would call, so the app had to be right for the ones who didn't</h2>
+        <p>Research showed over 56% of members called in to pay, so the agent console came first. The member app shared its structure: the same four domains, Growth, Payments, Claims and Accounts, became its sections too.</p>
+        <figure class="fig narrow"><img src="assets/m3p-domains.webp" alt="The four product domains shared by the member app and agent console" loading="lazy"></figure>
+      </section>
+
+      <section class="sec" id="white-label">
+        <div class="lab">Decision · White-label</div>
+        <h2>Brand colour flows in, layout and interaction stay fixed</h2>
+        <div class="cd">
+          <div><small>Constraint</small>Each health-plan client wanted the program to feel like their own product, to earn members' trust.</div>
+          <div><small>What I did</small>Built brand tokens for each client into interactive components, on a universal layout, type and interaction model.</div>
+          <div><small>What changed</small>Members see a product that looks like their plan, and engineering ships one build.</div>
+        </div>
+        <figure class="fig"><img src="assets/m3p-white-label.webp" alt="Brand tokens for Humana, CarePlus and Express Scripts" loading="lazy"></figure>
+      </section>
+
+      <section class="sec" id="a11y">
+        <div class="lab">Decision · Accessibility</div>
+        <h2>Accessible components before any member screen</h2>
+        <div class="cd">
+          <div><small>Constraint</small>The borrowed components weren't accessibility compliant, and members are older adults paying for prescriptions.</div>
+          <div><small>What I did</small>Got certified through Deque, rebuilt the components with accessibility built in, and wrote a checklist used from the first exploration.</div>
+          <div><small>What changed</small>Accessibility choices happened during design, not at QA.</div>
+        </div>
+        <figure class="fig"><img src="assets/m3p-a11y.webp" alt="Accessibility checklist and components" loading="lazy"></figure>
+      </section>
+
+      <section class="sec" id="decisions">
+        <div class="lab">Decisions</div>
+        <h2>The member flows</h2>
+        <div class="ph"><b>To write.</b> Up to three decisions, each as constraint, what I did, what changed, with a before and after at full width. Good candidates: the enrollment flow, how members see their monthly bill, and brand switching. A screen recording of the member flow goes in the phones above.</div>
+      </section>
+
+      <section class="sec" id="outcome">
+        <div class="lab">Outcome</div>
+        <h2>One program, one system, two experiences</h2>
+        <div class="ph"><b>To write.</b> Member-side results, a quote if you have one, and what you'd do next.</div>
+      </section>
+
+      <div class="next"><span class="mute">Previous case study</span><a href="paytient-admin.html">← Paytient agent console</a></div>
+    </article>
+  </div></div>
+</main>
+
+<footer class="site pad">
+  <div class="wrap">
+    <p>Blanca Diaz · I design zero-to-one, mission-critical products where money and trust are on the line.</p>
+    <nav aria-label="Contact"><a href="mailto:bdiaz@alumni.stanford.edu">bdiaz@alumni.stanford.edu</a><a href="https://www.linkedin.com/in/blancainux/" rel="noopener">LinkedIn</a></nav>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>

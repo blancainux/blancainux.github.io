@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carrot claims · Blanca Diaz</title>
+  <meta name="description" content="Case study: fixing the root cause of denied reimbursement claims at Carrot Fertility.">
+  <link rel="icon" href="assets/bd-blk-1-.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top pad">
+  <div class="wrap">
+    <a class="nm" href="index.html">Blanca Diaz</a>
+    <nav aria-label="Main"><a href="index.html">Work</a><a href="about.html">About</a><a href="https://www.linkedin.com/in/blancainux/" rel="noopener">LinkedIn</a></nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="cs-hero pad" style="--field:var(--carrot)">
+    <div class="wrap">
+      <p class="eyebrow">Carrot Fertility · Reimbursements</p>
+      <h1>Solving the core issue of reimbursements across two platforms</h1>
+      <p class="lead">I was asked to educate members so they'd stop submitting incomplete claims. Research showed the bigger problem was the system, so I changed that too.</p>
+      <ul class="chips"><li>Fintech</li><li>B2B SaaS</li><li>B2C consumer</li><li>Mixed-methods research</li></ul>
+      <div class="metarow">
+        <div><small>Role</small>Lead designer, finance team</div>
+        <div><small>Partners</small>PM, content design, payments ops, engineering</div>
+        <div><small>Platforms</small>Member app and internal claims tool</div>
+      </div>
+      <div class="stage">
+        <div class="mon vc"><video data-loop muted playsinline preload="metadata" aria-label="Recording of the claims admin tool"><source src="assets/carrot-admin.mp4" type="video/mp4"></video></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="pad"><div class="wrap cs">
+    <nav class="toc" aria-label="Case study sections">
+      <a href="#impact">Impact</a><a href="#context">Context</a><a href="#v0">First solution</a><a href="#research">Research</a><a href="#insight">Insight</a><a href="#system">New claim state</a><a href="#member">Member experience</a><a href="#agent">Agent experience</a><a href="#outcome">Outcome</a>
+    </nav>
+    <article>
+      <section class="sec" id="impact">
+        <div class="tldr">
+          <div class="lab">Impact first</div>
+          <p>I owned the reimbursement experience end to end, from the member app to the internal tool claims processors use. Instead of only shipping the education step we were asked for, I pushed for research and added a new claim state that let members fix a claim instead of starting over.</p>
+          <div class="kpis">
+            <div><b>20%</b><span>fewer denied claims</span></div>
+            <div><b>2 hrs</b><span>saved per team member processing claims</span></div>
+            <div><b>15,000</b><span>more claims processed per team member</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec" id="context">
+        <div class="lab">Context</div>
+        <h2>A long, detailed claim flow where one missing document meant starting over</h2>
+        <p>Carrot Fertility is a leading global fertility and family-building benefit used by international enterprise employers. I joined the finance team as their lead designer.</p>
+        <p>The Payments team asked my PM partner and me to reduce errors at the start of the reimbursement flow by educating members on what their expense needs to be approved. Fertility care comes with detailed documentation, and when a claim was denied, members couldn't fix it. They started a brand-new claim and collected everything again.</p>
+        <figure class="fig"><img src="assets/carrot-userflows.webp" alt="Reimbursement user flows" loading="lazy"></figure>
+        <details class="deep"><summary>Go deeper: timeline, clients and the original request</summary><div>
+          <figure class="fig"><img src="assets/Carrot-timeline.webp" alt="Project timeline" loading="lazy"></figure>
+          <figure class="fig narrow"><img src="assets/carrot-clients.webp" alt="Carrot enterprise clients" loading="lazy"></figure>
+          <figure class="fig narrow"><img src="assets/carrot-problem.webp" alt="The original request, framed as a member education problem" loading="lazy"></figure>
+        </div></details>
+      </section>
+
+      <section class="sec" id="v0">
+        <div class="lab">First solution</div>
+        <h2>With a content designer, I designed an education step, then made it harder to skip</h2>
+        <p>Our first idea added a step at the start asking members to review what they'd need before submitting. V0 was a single warning screen. I worried members would click right past it, so the next iteration had them check off each requirement before moving on.</p>
+        <figure class="fig"><img src="assets/carrot-v0.webp" alt="V0: a review step before submitting" loading="lazy"></figure>
+        <figure class="fig"><img src="assets/carrot-warning-designs.webp" alt="Iterations of the warning screen with a checklist" loading="lazy"></figure>
+      </section>
+
+      <section class="sec" id="research">
+        <div class="lab">Decision · Research before shipping</div>
+        <h2>I worried we were fixing a symptom, so I pushed for research first</h2>
+        <div class="cd">
+          <div><small>Constraint</small>Processors have daily quotas and at most 2 minutes per claim. An interview put them 15 claims behind.</div>
+          <div><small>What I did</small>Wrote a formal research plan: denial data from the data team first, a light audit of support contacts, then interviews with 5 claims processors.</div>
+          <div><small>What changed</small>We learned why claims were actually denied before committing to a fix.</div>
+        </div>
+        <figure class="fig narrow"><img src="assets/carrot-uxr.webp" alt="Mixed-methods research plan" loading="lazy"></figure>
+        <details class="deep"><summary>Go deeper: the cost of research</summary><div>
+          <figure class="fig narrow"><img src="assets/carrot-uxr-first.webp" alt="Research first" loading="lazy"></figure>
+          <figure class="fig narrow"><img src="assets/carrot-uxrtradeoff.webp" alt="Research tradeoff: interviews cost processors claims" loading="lazy"></figure>
+        </div></details>
+      </section>
+
+      <section class="sec" id="insight">
+        <div class="lab">The insight</div>
+        <h2>Nearly 80% of denials were for missing documentation</h2>
+        <div class="big">
+          <div class="n">~80%</div>
+          <div>
+            <p>Our education work was pointed the right way. But it also meant the bigger problem wasn't the member. It was the system.</p>
+            <div class="split" role="img" aria-label="Nearly 80 percent of denials were for missing documentation"><div style="width:80%;background:var(--acc);color:#fff">Missing documentation</div><div style="width:20%;background:var(--line)"></div></div>
+          </div>
+        </div>
+        <p class="takeaway">One processor said a denial for missing documents can take 10 minutes to explain back to the member. Another said too many meant working an extra hour. With 2 minutes per claim, their job was breaking.</p>
+        <details class="deep"><summary>Go deeper: the data and what processors told me</summary><div>
+          <figure class="fig narrow"><img src="assets/carrot-data.webp" alt="Denial reasons data" loading="lazy"></figure>
+          <figure class="fig"><img src="assets/carrot-insights.webp" alt="Claims processor insights" loading="lazy"></figure>
+        </div></details>
+      </section>
+
+      <section class="sec" id="system">
+        <div class="lab">Decision · Change the system</div>
+        <h2>I added a claim state for "we just need one more thing"</h2>
+        <div class="cd">
+          <div><small>Constraint</small>Every claim ended approved, paid or denied. The business paid twice to review repeat claims, and support handled frustrated members.</div>
+          <div><small>What I did</small>Proposed a "Needs member uploads" state. The claim stays open, the member adds what's missing, and the processor picks up where they left off.</div>
+          <div><small>What changed</small>Payments operations, engineering, content and I all worked from one map of where members and processors connect.</div>
+        </div>
+        <div class="compare">
+          <img src="assets/carrot-bflow.webp" alt="Current claim status flow" loading="lazy">
+          <div class="compare__after"><img src="assets/carrot-aflow.webp" alt="Proposed claim status flow with a needs-uploads state" loading="lazy"></div>
+          <span class="compare__line"></span>
+          <span class="compare__label compare__label--before">Current</span>
+          <span class="compare__label compare__label--after">Proposed</span>
+          <input type="range" min="0" max="100" value="50" aria-label="Drag to compare current and proposed claim flow">
+        </div>
+        <details class="deep"><summary>Go deeper: the shared user flow and accessibility audit</summary><div>
+          <figure class="fig"><img src="assets/carrot-userflow.webp" alt="Member and agent user flows" loading="lazy"></figure>
+          <p>Before engineering built anything, I worked with our design system designer to audit and test the components we needed, because the existing ones weren't accessible.</p>
+          <figure class="fig narrow"><img src="assets/Accessibility.webp" alt="Accessibility documentation" loading="lazy"></figure>
+        </div></details>
+      </section>
+
+      <section class="sec" id="member">
+        <div class="lab">Member experience</div>
+        <h2>Members now hear about a missing document before the claim is denied</h2>
+        <p>Before, the homepage didn't tell members anything was wrong until the claim got denied. I added the new notification to the homepage and the financial support page, plus a message from the Care Team with the missing items in bold.</p>
+        <div class="compare">
+          <img src="assets/carrot-bmember.webp" alt="Before V0: member homepage" loading="lazy">
+          <div class="compare__after"><img src="assets/carrot-amember.webp" alt="After V2: member homepage with a follow-up notification" loading="lazy"></div>
+          <span class="compare__line"></span>
+          <span class="compare__label compare__label--before">Before V0</span>
+          <span class="compare__label compare__label--after">After V2</span>
+          <input type="range" min="0" max="100" value="50" aria-label="Drag to compare the member homepage before and after">
+        </div>
+      </section>
+
+      <section class="sec" id="agent">
+        <div class="lab">Agent experience</div>
+        <h2>An activity log shows processors the whole story of a claim</h2>
+        <p>The claim page didn't show how a claim got where it was, or who changed it. Processors spent part of their 2 minutes piecing that together. I added a status history to every claim, with the member's notes and dated document uploads.</p>
+        <div class="compare">
+          <img src="assets/carrot-badmin.webp" alt="Before V0: admin claim page" loading="lazy">
+          <div class="compare__after"><img src="assets/carrot-aadmin.webp" alt="After V2: admin claim page with activity log" loading="lazy"></div>
+          <span class="compare__line"></span>
+          <span class="compare__label compare__label--before">Before V0</span>
+          <span class="compare__label compare__label--after">After V2</span>
+          <input type="range" min="0" max="100" value="50" aria-label="Drag to compare the admin claim page before and after">
+        </div>
+      </section>
+
+      <section class="sec" id="outcome">
+        <div class="lab">Outcome</div>
+        <h2>Fewer denials, faster processors, room to grow without hiring</h2>
+        <div class="kpis">
+          <div><b>20%</b><span>fewer denied claims, so fewer support calls and fewer claims paid for twice</span></div>
+          <div><b>2 hrs</b><span>saved, roughly 25% more capacity to hit daily quotas</span></div>
+          <div><b>15,000</b><span>more claims per team member, so the company can grow without hiring at the same pace</span></div>
+        </div>
+      </section>
+
+      <div class="next"><span class="mute">Next case study</span><a href="color.html">Color genetic results →</a></div>
+    </article>
+  </div></div>
+</main>
+
+<footer class="site pad">
+  <div class="wrap">
+    <p>Blanca Diaz · I design zero-to-one, mission-critical products where money and trust are on the line.</p>
+    <nav aria-label="Contact"><a href="mailto:bdiaz@alumni.stanford.edu">bdiaz@alumni.stanford.edu</a><a href="https://www.linkedin.com/in/blancainux/" rel="noopener">LinkedIn</a></nav>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
