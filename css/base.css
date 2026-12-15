@@ -1,0 +1,186 @@
+/* Base: tokens, element defaults, navigation and footer. Loaded on every page. */
+
+/* ---------- Tokens ---------- */
+
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f5f4f0, #121211);
+  --card: light-dark(#ffffff, #1c1c1b);
+  --ink: light-dark(#141414, #efeee9);
+  --muted: light-dark(#5f5e58, #a3a29b);
+  --line: light-dark(#dedcd4, #2f2f2c);
+  --accent: light-dark(#3f6b54, #93b9a2); /* text, rules and markers */
+  --accent-fill: light-dark(#3f6b54, #4a7a61); /* behind white text */
+  --sans: 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* ---------- Project colour themes ---------- */
+
+/* Set --field on any hero or project tile with one of these classes. */
+.theme-paytient {
+  --field: linear-gradient(160deg, #0b6fba, #06345a);
+}
+.theme-paytient-member {
+  --field: linear-gradient(160deg, #2f7fc0, #0d3c66);
+}
+.theme-color {
+  --field: linear-gradient(160deg, #6a50b8, #2c1f57);
+}
+.theme-carrot {
+  --field: linear-gradient(160deg, #3a3a3a, #111);
+}
+.theme-dandelion {
+  --field: linear-gradient(160deg, #7a4a40, #2e1a17);
+}
+
+/* ---------- Elements ---------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+html {
+  scroll-padding-top: 24px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.6 var(--sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin: 0;
+}
+
+p {
+  margin: 0 0 14px;
+}
+
+a {
+  color: inherit;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+/* ---------- Layout helpers ---------- */
+
+.muted {
+  color: var(--muted);
+}
+
+.page-padding {
+  padding-inline: max(5vw, 16px);
+}
+
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+
+.skip-link:focus {
+  left: 16px;
+  top: 12px;
+  z-index: 10;
+  background: var(--card);
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+/* ---------- Floating navigation ---------- */
+
+.site-nav {
+  position: fixed;
+  right: 32px;
+  bottom: 32px;
+  z-index: 20;
+  display: flex;
+  gap: 4px;
+  padding: 0 8px;
+  border-radius: 32px;
+  background: light-dark(rgba(255, 255, 255, 0.75), rgba(44, 44, 42, 0.8));
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.12);
+}
+
+.site-nav a {
+  padding: 16px;
+  font-size: 17px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current='page'] {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+@media (max-width: 860px) {
+  .site-nav {
+    right: 50%;
+    transform: translateX(50%);
+    bottom: 16px;
+  }
+  .site-nav a {
+    padding: 14px 16px;
+  }
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding-block: 32px 120px;
+  margin-top: 40px;
+  font-size: 15px;
+}
+
+.site-footer .container {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+
+.site-footer p {
+  margin: 0;
+  color: var(--muted);
+  max-width: 48ch;
+}
+
+.site-footer nav {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}

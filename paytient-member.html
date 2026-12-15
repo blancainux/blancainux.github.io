@@ -1,119 +1,529 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Paytient member portal · Blanca Diaz</title>
-  <meta name="description" content="Case study: the white-label member portal for the Medicare Prescription Payment Plan at Paytient.">
-  <link rel="icon" href="assets/bd-blk-1-.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Paytient member portal · Blanca Diaz</title>
+    <meta
+      name="description"
+      content="Case study: the white-label member portal for the Medicare Prescription Payment Plan at Paytient."
+    />
+    <link rel="icon" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/case-study.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-<nav class="float" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a></nav>
-
-<main id="main">
-  <section class="cs-hero pad" style="--field:var(--paytient-member)">
-    <div class="wrap">
-      <h1>A payment portal that looks like your health plan and opens on what you owe</h1>
-      <p class="lead">Some Medicare members would rather manage their prescription payments themselves. I designed a portal for older adults that carries each health plan’s brand on one shared layout.</p>
-      <ul class="chips"><li>0→1</li><li>Consumer</li><li>Healthcare</li><li>Fintech</li><li>White-label</li><li>Design system</li><li>Accessibility</li></ul>
-      <dl class="facts"><div><dt>Role</dt><dd>Lead product designer</dd></div><div><dt>Team</dt><dd>4 PMs, 4 engineering teams, content, legal</dd></div><div><dt>Timeline</dt><dd>10 months, alongside the console</dd></div><div><dt>Part of</dt><dd><a href="paytient.html">The Paytient Medicare program</a></dd></div></dl>
-      <div class="stage stage--phones stage--one">
-        <div class="phone"><img src="assets/member-home.webp" alt="Humana member portal home: minimum payment due, due date, and two next steps"></div>
-        <span class="cl" style="left:6%;top:30%"><b>1</b><span>Amount and due date first</span></span>
-        <span class="cl" style="right:6%;top:62%"><b>2</b><span>Only two next steps</span></span>
-      </div>
-    </div>
-  </section>
-
-  <div class="pad"><div class="wrap cs">
-    <nav class="toc" aria-label="Case study sections">
-      <a href="#short">Short version</a><a href="#role">Role and team</a><a href="#constraints">Constraints</a><a href="#research">Research</a><a href="#home">A simpler home</a><a href="#brand">Brand in tokens</a><a href="#accessible">Accessible components</a><a href="#outcome">Outcome</a><a href="#next-up">What comes next</a><a href="#gallery">Gallery</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a> <a href="about.html">About</a>
     </nav>
-    <article>
-      <section class="sec" id="short">
-        <div class="tldr">
-          <h2>The short version</h2>
-          <p>I designed the member side of a new Medicare program on the same structure as the agent console. Members open it to what they owe and when. The brand belongs to their health plan, and accessibility is built into the components.</p>
-          <div class="kpis"><div><b>70%</b><span>more members opted in to the program after its first year</span></div><div><b>3</b><span>health-plan brands on one layout</span></div><div><b>38</b><span>components in the white-label system, built for Medicare beneficiaries</span></div></div>
-        </div>
-        <h2 class="callsh">The hardest calls I made</h2>
-        <ol class="calls"><li><a href="#home">Keep the home screen to one answer</a><p>What do I owe, and when is it due?</p></li><li><a href="#brand">Let brands change color, never layout</a><p>Every plan wanted the portal to feel like its own.</p></li><li><a href="#accessible">Rebuild the components before the screens</a><p>The ones we borrowed weren’t accessible.</p></li></ol>
-      </section>
-      <section class="sec" id="role">
-        <h2>I owned the portal and the console as one system</h2>
-        <p>I led research and design for both products, across the same four teams: Growth, Payments, Claims and Accounts. I designed the member workflows, defined the accessibility standard, and extended the design system to carry each plan’s brand.</p><p>I worked with another designer on the white-label design system.</p><ol class="phases"><li><h3>Understand</h3><p>Discovery research and end-to-end workflow maps</p></li><li><h3>Design</h3><p>First design system and first designs</p></li><li><h3>Validate</h3><p>Design sprints and usability tests</p></li><li><h3>Design again</h3><p>Design system in code, revised designs</p></li><li><h3>Build</h3><p>Prototype walkthroughs, build and QA</p></li></ol>
-      </section>
-      <section class="sec" id="constraints">
-        <h2>Three things made this hard</h2>
-        <div class="cards"><div><span class="n">1</span><h3>Members are older adults</h3><p>Many find digital tasks harder, and here a wrong tap involves money.</p></div><div><span class="n">2</span><h3>Each plan wanted its own product</h3><p>A portal that looked like a stranger’s would cost members’ trust.</p></div><div><span class="n">3</span><h3>We borrowed components to move fast</h3><p>They weren’t accessibility compliant.</p></div></div>
-      </section>
-      <section class="sec" id="research">
-        <h2>Members don’t ask for accessibility features, so the defaults had to do the work</h2>
-        <div class="rs"><div><h3>Questions</h3><ul><li>How do members pay medical bills today?</li><li>What makes an older adult give up on a digital task?</li></ul></div><div><h3>Participants</h3><ul><li>Client teams at Humana and Express Scripts</li><li>More than 10 members, interviewed in person</li><li>Members on the calls I shadowed with 5 agents</li></ul></div><div><h3>Methods</h3><ul><li>In-person validation testing, run with the 4 PMs</li><li>Call shadowing</li><li>Review of published studies</li></ul></div></div><p>In the first round of testing, I showed members the earliest designs to see whether they made sense, and whether members understood the program itself.</p><h3>Who I designed for</h3><div class="personas"><div><h3>The Medicare member</h3><p>An older adult managing prescription costs</p><ul><li>Twice as likely to give up on a digital task, and leaves 30 seconds earlier than younger people</li><li>Finds distractions harder to ignore</li><li>Is more likely to click by accident</li><li>Rarely uses accessibility add-ons, or sees themselves as having a disability</li></ul></div></div><p class="cap">These behaviors come from published studies I reviewed.</p><h3>What I learned, and what it set</h3><table class="tbl"><thead><tr><th scope="col">What I learned</th><th scope="col">The design standard it set</th></tr></thead><tbody><tr><td>Members give up sooner</td><td>Home opens on the amount, the date and the next step</td></tr><tr><td>Distractions are harder to ignore</td><td>Two next steps on home, and four items in the navigation</td></tr><tr><td>Accidental clicks are more common</td><td>Touch targets of at least 44 px, and a confirmation step for anything irreversible</td></tr><tr><td>Few people turn on accessibility add-ons</td><td>Contrast and clear labels are built in, with no settings to find</td></tr></tbody></table>
-      </section>
-      <section class="sec" id="home">
-        <h2>Home answers two questions: what do I owe, and when?</h2>
-        <div class="cd">
-          <div><h3>Constraint</h3><p>Four product teams had something to show members, who leave sooner when a page asks too much of them.</p></div>
-          <div><h3>What I did</h3><p>I kept home to one main task: pay what’s due. Studies of older adults pointed to lower cognitive load and a higher risk of accidental taps, so showing less also leaves less to get wrong.</p></div>
-          <div><h3>What changed</h3><p>A member can open the portal, read one number and one date, and know what to do.</p></div>
-        </div>
-        <p class="trade"><strong>The tradeoff:</strong> Claims, payment history and account details are one tap away in the navigation, not on home.</p>
-        <div class="shot"><div class="phone"><img src="assets/member-home.webp" alt="Member portal home screen for a Humana member" loading="lazy"></div><ul><li><strong>The amount due</strong> is the largest thing on the screen.</li><li><strong>Autopay</strong> sits in the same card as the amount.</li><li><strong>Two next steps</strong>: add a payment method, or see the monthly schedule.</li><li><strong>Help</strong> stays in the header for anyone who would rather call.</li></ul></div>
-      </section>
-      <section class="sec" id="brand">
-        <h2>Brand color flows in. Layout and interaction stay fixed.</h2>
-        <div class="cd">
-          <div><h3>Constraint</h3><p>Each health plan wanted the program to feel like its own product, to earn its members’ trust.</p></div>
-          <div><h3>What I did</h3><p>I built each plan’s logo and colors into a small set of tokens that drive the interactive components.</p></div>
-          <div><h3>What changed</h3><p>One build serves every plan. A new brand is a set of tokens, not a redesign.</p></div>
-        </div>
-        <p class="trade"><strong>The tradeoff:</strong> Plans don’t get custom layouts. In return, a fix or an accessibility improvement reaches every plan at once.</p>
-        <figure class="fig"><img src="assets/m3p-white-label.webp" alt="Brand tokens for Humana, CarePlus and Express Scripts applied to the same layout" loading="lazy"><figcaption>Five brand tokens per plan. Everything else is shared.</figcaption></figure>
-      </section>
-      <section class="sec" id="accessible">
-        <h2>I slowed down to rebuild the components before designing more screens</h2>
-        <div class="cd">
-          <div><h3>Constraint</h3><p>The components we borrowed weren’t accessible, and many members are older adults.</p></div>
-          <div><h3>What I did</h3><p>I got certified through Deque, rebuilt the components, and wrote a checklist for color, motion, touch targets and irreversible actions.</p></div>
-          <div><h3>What changed</h3><p>The team makes accessibility choices while exploring ideas, not at QA.</p></div>
-        </div>
-        <p class="trade"><strong>The tradeoff:</strong> It cost design time up front, on a tight launch.</p>
-        <figure class="fig"><img src="assets/m3p-a11y.webp" alt="Accessibility checklist and guidance on color blindness" loading="lazy"><figcaption>The checklist and guidance I wrote for designers.</figcaption></figure>
-      </section>
-      <section class="sec" id="outcome">
-        <h2>More members opted in after the first year</h2>
-        <div class="kpis two"><div><b>70%</b><span>more members opted in after the first year</span></div><div><b>1</b><span>build to maintain, across 3 plan brands</span></div></div><p class="after">I read that growth as trust: members came back, and more joined them.</p><blockquote class="quote">“[This benefit] made it easier to pay for my prescription medications. Due to the high cost, I am able to pick up my prescriptions and pay for them over time on my schedule.”<cite>Kimberly, program member</cite></blockquote>
-      </section>
-      <section class="sec" id="next-up">
-        <h2>What comes next</h2>
-        <div class="grid2"><div><h3>Now</h3><p>I still own the portal, on the same backlog and components as the console.</p></div><div><h3>Next</h3><p>I’d research how to get more members to enroll in autopay. It has proven to be the best way to keep them from falling behind on payments.</p></div></div>
-      </section>
-      <section class="sec" id="gallery">
-        <h2>The system behind the portal</h2>
-        <div class="gal"><figure class="fig"><img src="assets/m3p-ds.webp" alt="Components in the white-label design system" loading="lazy"><figcaption>Components with a brand property.</figcaption></figure><figure class="fig"><img src="assets/M3P-mapping.webp" alt="End-to-end map of agent and member workflows" loading="lazy"><figcaption>Agent and member workflows, mapped together.</figcaption></figure><figure class="fig"><img src="assets/m3p-domains.webp" alt="The four product domains" loading="lazy"><figcaption>The four domains that became the navigation.</figcaption></figure></div>
-      </section>
-      <section class="sec" id="thanks">
-        <h2>Thank you to my thought partners</h2>
-        <ul class="partners"><li>Product managers</li><li>Engineers</li><li>Product designers</li><li>Content strategist</li><li>Legal and compliance</li><li>Client partners</li></ul><figure class="fig"><img src="assets/paytient-team.webp" alt="The Paytient team" loading="lazy"></figure>
-      </section>
-      <div class="next"><span class="mute">Next case study</span><a href="color.html">Color genetic results →</a></div>
-    </article>
-  </div></div>
-</main>
 
-<footer class="site pad">
-  <div class="wrap">
-    <p>Blanca Diaz · I design zero-to-one, mission-critical products where money and trust are on the line.</p>
-    <nav aria-label="Contact"><a href="mailto:bdiaz@alumni.stanford.edu">bdiaz@alumni.stanford.edu</a><a href="https://www.linkedin.com/in/blancainux/" rel="noopener">LinkedIn</a><a href="assets/blanca-diaz-resume.pdf">Résumé</a></nav>
-  </div>
-</footer>
-<script src="site.js"></script>
-</body>
+    <main id="main">
+      <section class="case-hero page-padding theme-paytient-member">
+        <div class="container">
+          <h1>A payment portal that looks like your health plan and opens on what you owe</h1>
+          <p class="lead">
+            Some Medicare members would rather manage their prescription payments themselves. I
+            designed a portal for older adults that carries each health plan’s brand on one shared
+            layout.
+          </p>
+          <ul class="tags">
+            <li>0→1</li>
+            <li>Consumer</li>
+            <li>Healthcare</li>
+            <li>Fintech</li>
+            <li>White-label</li>
+            <li>Design system</li>
+            <li>Accessibility</li>
+          </ul>
+          <dl class="project-facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Lead product designer</dd>
+            </div>
+            <div>
+              <dt>Team</dt>
+              <dd>4 PMs, 4 engineering teams, content, legal</dd>
+            </div>
+            <div>
+              <dt>Timeline</dt>
+              <dd>10 months, alongside the console</dd>
+            </div>
+            <div>
+              <dt>Part of</dt>
+              <dd><a href="paytient.html">The Paytient Medicare program</a></dd>
+            </div>
+          </dl>
+          <div class="hero-visual hero-visual--phones hero-visual--single">
+            <div class="phone">
+              <img
+                src="assets/paytient/member-home.webp"
+                alt="Humana member portal home: minimum payment due, due date, and two next steps"
+                width="750"
+                height="1804"
+              />
+            </div>
+            <span class="callout" style="left: 6%; top: 30%"
+              ><b>1</b> <span>Amount and due date first</span></span
+            >
+            <span class="callout" style="right: 6%; top: 62%"
+              ><b>2</b> <span>Only two next steps</span></span
+            >
+          </div>
+        </div>
+      </section>
+
+      <div class="page-padding">
+        <div class="container case-layout">
+          <nav class="section-nav" aria-label="Case study sections">
+            <a href="#short">Short version</a>
+            <a href="#role">Role and team</a>
+            <a href="#constraints">Constraints</a>
+            <a href="#research">Research</a>
+            <a href="#home">A simpler home</a>
+            <a href="#brand">Brand in tokens</a>
+            <a href="#accessible">Accessible components</a>
+            <a href="#outcome">Outcome</a>
+            <a href="#next-up">What comes next</a>
+            <a href="#gallery">Gallery</a>
+          </nav>
+          <article>
+            <!-- The short version -->
+            <section class="section" id="short">
+              <div class="short-version">
+                <h2>The short version</h2>
+                <p>
+                  I designed the member side of a new Medicare program on the same structure as the
+                  agent console. Members open it to what they owe and when. The brand belongs to
+                  their health plan, and accessibility is built into the components.
+                </p>
+                <div class="metrics">
+                  <div>
+                    <b>70%</b>
+                    <span>more members opted in to the program after its first year</span>
+                  </div>
+                  <div><b>3</b> <span>health-plan brands on one layout</span></div>
+                  <div>
+                    <b>38</b>
+                    <span
+                      >components in the white-label system, built for Medicare beneficiaries</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <h2 class="key-calls-title">The hardest calls I made</h2>
+              <ol class="key-calls">
+                <li>
+                  <a href="#home">Keep the home screen to one answer</a>
+                  <p>What do I owe, and when is it due?</p>
+                </li>
+                <li>
+                  <a href="#brand">Let brands change color, never layout</a>
+                  <p>Every plan wanted the portal to feel like its own.</p>
+                </li>
+                <li>
+                  <a href="#accessible">Rebuild the components before the screens</a>
+                  <p>The ones we borrowed weren’t accessible.</p>
+                </li>
+              </ol>
+            </section>
+
+            <!-- Role and team -->
+            <section class="section" id="role">
+              <h2>I owned the portal and the console as one system</h2>
+              <p>
+                I led research and design for both products, across the same four teams: Growth,
+                Payments, Claims and Accounts. I designed the member workflows, defined the
+                accessibility standard, and extended the design system to carry each plan’s brand.
+              </p>
+              <p>I worked with another designer on the white-label design system.</p>
+              <ol class="timeline">
+                <li>
+                  <h3>Understand</h3>
+                  <p>Discovery research and end-to-end workflow maps</p>
+                </li>
+                <li>
+                  <h3>Design</h3>
+                  <p>First design system and first designs</p>
+                </li>
+                <li>
+                  <h3>Validate</h3>
+                  <p>Design sprints and usability tests</p>
+                </li>
+                <li>
+                  <h3>Design again</h3>
+                  <p>Design system in code, revised designs</p>
+                </li>
+                <li>
+                  <h3>Build</h3>
+                  <p>Prototype walkthroughs, build and QA</p>
+                </li>
+              </ol>
+            </section>
+
+            <!-- Constraints -->
+            <section class="section" id="constraints">
+              <h2>Three things made this hard</h2>
+              <div class="cards">
+                <div>
+                  <span class="card-number">1</span>
+                  <h3>Members are older adults</h3>
+                  <p>Many find digital tasks harder, and here a wrong tap involves money.</p>
+                </div>
+                <div>
+                  <span class="card-number">2</span>
+                  <h3>Each plan wanted its own product</h3>
+                  <p>A portal that looked like a stranger’s would cost members’ trust.</p>
+                </div>
+                <div>
+                  <span class="card-number">3</span>
+                  <h3>We borrowed components to move fast</h3>
+                  <p>They weren’t accessibility compliant.</p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Research -->
+            <section class="section" id="research">
+              <h2>
+                Members don’t ask for accessibility features, so the defaults had to do the work
+              </h2>
+              <div class="research-grid">
+                <div>
+                  <h3>Questions</h3>
+                  <ul>
+                    <li>How do members pay medical bills today?</li>
+                    <li>What makes an older adult give up on a digital task?</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3>Participants</h3>
+                  <ul>
+                    <li>Client teams at Humana and Express Scripts</li>
+                    <li>More than 10 members, interviewed in person</li>
+                    <li>Members on the calls I shadowed with 5 agents</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3>Methods</h3>
+                  <ul>
+                    <li>In-person validation testing, run with the 4 PMs</li>
+                    <li>Call shadowing</li>
+                    <li>Review of published studies</li>
+                  </ul>
+                </div>
+              </div>
+              <p>
+                In the first round of testing, I showed members the earliest designs to see whether
+                they made sense, and whether members understood the program itself.
+              </p>
+              <h3>Who I designed for</h3>
+              <div class="personas">
+                <div>
+                  <h3>The Medicare member</h3>
+                  <p>An older adult managing prescription costs</p>
+                  <ul>
+                    <li>
+                      Twice as likely to give up on a digital task, and leaves 30 seconds earlier
+                      than younger people
+                    </li>
+                    <li>Finds distractions harder to ignore</li>
+                    <li>Is more likely to click by accident</li>
+                    <li>
+                      Rarely uses accessibility add-ons, or sees themselves as having a disability
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <p class="caption">These behaviors come from published studies I reviewed.</p>
+              <h3>What I learned, and what it set</h3>
+              <table class="findings-table">
+                <thead>
+                  <tr>
+                    <th scope="col">What I learned</th>
+                    <th scope="col">The design standard it set</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Members give up sooner</td>
+                    <td>Home opens on the amount, the date and the next step</td>
+                  </tr>
+                  <tr>
+                    <td>Distractions are harder to ignore</td>
+                    <td>Two next steps on home, and four items in the navigation</td>
+                  </tr>
+                  <tr>
+                    <td>Accidental clicks are more common</td>
+                    <td>
+                      Touch targets of at least 44 px, and a confirmation step for anything
+                      irreversible
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Few people turn on accessibility add-ons</td>
+                    <td>Contrast and clear labels are built in, with no settings to find</td>
+                  </tr>
+                </tbody>
+              </table>
+            </section>
+
+            <!-- Decision: Home answers two questions: what do I owe, and when? -->
+            <section class="section" id="home">
+              <h2>Home answers two questions: what do I owe, and when?</h2>
+              <div class="decision">
+                <div>
+                  <h3>Constraint</h3>
+                  <p>
+                    Four product teams had something to show members, who leave sooner when a page
+                    asks too much of them.
+                  </p>
+                </div>
+                <div>
+                  <h3>What I did</h3>
+                  <p>
+                    I kept home to one main task: pay what’s due. Studies of older adults pointed to
+                    lower cognitive load and a higher risk of accidental taps, so showing less also
+                    leaves less to get wrong.
+                  </p>
+                </div>
+                <div>
+                  <h3>What changed</h3>
+                  <p>
+                    A member can open the portal, read one number and one date, and know what to do.
+                  </p>
+                </div>
+              </div>
+              <p class="tradeoff">
+                <strong>The tradeoff:</strong> Claims, payment history and account details are one
+                tap away in the navigation, not on home.
+              </p>
+              <div class="annotated-phone">
+                <div class="phone">
+                  <img
+                    src="assets/paytient/member-home.webp"
+                    alt="Member portal home screen for a Humana member"
+                    loading="lazy"
+                    width="750"
+                    height="1804"
+                  />
+                </div>
+                <ul>
+                  <li><strong>The amount due</strong> is the largest thing on the screen.</li>
+                  <li><strong>Autopay</strong> sits in the same card as the amount.</li>
+                  <li>
+                    <strong>Two next steps</strong>: add a payment method, or see the monthly
+                    schedule.
+                  </li>
+                  <li>
+                    <strong>Help</strong> stays in the header for anyone who would rather call.
+                  </li>
+                </ul>
+              </div>
+            </section>
+
+            <!-- Decision: Brand color flows in. Layout and interaction stay fixed. -->
+            <section class="section" id="brand">
+              <h2>Brand color flows in. Layout and interaction stay fixed.</h2>
+              <div class="decision">
+                <div>
+                  <h3>Constraint</h3>
+                  <p>
+                    Each health plan wanted the program to feel like its own product, to earn its
+                    members’ trust.
+                  </p>
+                </div>
+                <div>
+                  <h3>What I did</h3>
+                  <p>
+                    I built each plan’s logo and colors into a small set of tokens that drive the
+                    interactive components.
+                  </p>
+                </div>
+                <div>
+                  <h3>What changed</h3>
+                  <p>
+                    One build serves every plan. A new brand is a set of tokens, not a redesign.
+                  </p>
+                </div>
+              </div>
+              <p class="tradeoff">
+                <strong>The tradeoff:</strong> Plans don’t get custom layouts. In return, a fix or
+                an accessibility improvement reaches every plan at once.
+              </p>
+              <figure class="figure">
+                <img
+                  src="assets/paytient/white-label-tokens.webp"
+                  alt="Brand tokens for Humana, CarePlus and Express Scripts applied to the same layout"
+                  loading="lazy"
+                  width="2400"
+                  height="903"
+                />
+                <figcaption>Five brand tokens per plan. Everything else is shared.</figcaption>
+              </figure>
+            </section>
+
+            <!-- Decision: I slowed down to rebuild the components before designing more screens -->
+            <section class="section" id="accessible">
+              <h2>I slowed down to rebuild the components before designing more screens</h2>
+              <div class="decision">
+                <div>
+                  <h3>Constraint</h3>
+                  <p>
+                    The components we borrowed weren’t accessible, and many members are older
+                    adults.
+                  </p>
+                </div>
+                <div>
+                  <h3>What I did</h3>
+                  <p>
+                    I got certified through Deque, rebuilt the components, and wrote a checklist for
+                    color, motion, touch targets and irreversible actions.
+                  </p>
+                </div>
+                <div>
+                  <h3>What changed</h3>
+                  <p>The team makes accessibility choices while exploring ideas, not at QA.</p>
+                </div>
+              </div>
+              <p class="tradeoff">
+                <strong>The tradeoff:</strong> It cost design time up front, on a tight launch.
+              </p>
+              <figure class="figure">
+                <img
+                  src="assets/paytient/accessibility-checklist.webp"
+                  alt="Accessibility checklist and guidance on color blindness"
+                  loading="lazy"
+                  width="2400"
+                  height="1113"
+                />
+                <figcaption>The checklist and guidance I wrote for designers.</figcaption>
+              </figure>
+            </section>
+
+            <!-- Outcome -->
+            <section class="section" id="outcome">
+              <h2>More members opted in after the first year</h2>
+              <div class="metrics metrics--two">
+                <div><b>70%</b> <span>more members opted in after the first year</span></div>
+                <div><b>1</b> <span>build to maintain, across 3 plan brands</span></div>
+              </div>
+              <p class="spaced-text">
+                I read that growth as trust: members came back, and more joined them.
+              </p>
+              <blockquote class="pull-quote">
+                “[This benefit] made it easier to pay for my prescription medications. Due to the
+                high cost, I am able to pick up my prescriptions and pay for them over time on my
+                schedule.”<cite>Kimberly, program member</cite>
+              </blockquote>
+            </section>
+
+            <!-- What comes next -->
+            <section class="section" id="next-up">
+              <h2>What comes next</h2>
+              <div class="two-columns">
+                <div>
+                  <h3>Now</h3>
+                  <p>I still own the portal, on the same backlog and components as the console.</p>
+                </div>
+                <div>
+                  <h3>Next</h3>
+                  <p>
+                    I’d research how to get more members to enroll in autopay. It has proven to be
+                    the best way to keep them from falling behind on payments.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Gallery -->
+            <section class="section" id="gallery">
+              <h2>The system behind the portal</h2>
+              <div class="gallery">
+                <figure class="figure">
+                  <img
+                    src="assets/paytient/design-system.webp"
+                    alt="Components in the white-label design system"
+                    loading="lazy"
+                    width="2400"
+                    height="1080"
+                  />
+                  <figcaption>Components with a brand property.</figcaption>
+                </figure>
+                <figure class="figure">
+                  <img
+                    src="assets/paytient/workflow-map.webp"
+                    alt="End-to-end map of agent and member workflows"
+                    loading="lazy"
+                    width="2400"
+                    height="965"
+                  />
+                  <figcaption>Agent and member workflows, mapped together.</figcaption>
+                </figure>
+                <figure class="figure">
+                  <img
+                    src="assets/paytient/product-domains.webp"
+                    alt="The four product domains"
+                    loading="lazy"
+                    width="2350"
+                    height="976"
+                  />
+                  <figcaption>The four domains that became the navigation.</figcaption>
+                </figure>
+              </div>
+            </section>
+
+            <!-- Thank you -->
+            <section class="section" id="thanks">
+              <h2>Thank you to my thought partners</h2>
+              <ul class="partner-list">
+                <li>Product managers</li>
+                <li>Engineers</li>
+                <li>Product designers</li>
+                <li>Content strategist</li>
+                <li>Legal and compliance</li>
+                <li>Client partners</li>
+              </ul>
+              <figure class="figure">
+                <img
+                  src="assets/paytient/team.webp"
+                  alt="The Paytient team"
+                  loading="lazy"
+                  width="1350"
+                  height="1011"
+                />
+              </figure>
+            </section>
+            <div class="next-link">
+              <span class="muted">Next case study</span>
+              <a href="color.html">Color genetic results →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer page-padding">
+      <div class="container">
+        <p>
+          Blanca Diaz · I design zero-to-one, mission-critical products where money and trust are on
+          the line.
+        </p>
+        <nav aria-label="Contact">
+          <a href="mailto:bdiaz@alumni.stanford.edu">bdiaz@alumni.stanford.edu</a>
+          <a href="https://www.linkedin.com/in/blancainux/" rel="noopener">LinkedIn</a>
+          <a href="assets/blanca-diaz-resume.pdf">Résumé</a>
+        </nav>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
 </html>

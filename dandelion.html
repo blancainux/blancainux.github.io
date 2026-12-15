@@ -1,126 +1,572 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dandelion Chocolate · Blanca Diaz</title>
-  <meta name="description" content="Case study: designing and coding a design system and storefront for Dandelion Chocolate.">
-  <link rel="icon" href="assets/bd-blk-1-.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dandelion Chocolate · Blanca Diaz</title>
+    <meta
+      name="description"
+      content="Case study: designing and coding a design system and storefront for Dandelion Chocolate."
+    />
+    <link rel="icon" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/case-study.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-<nav class="float" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a></nav>
-
-<main id="main">
-  <section class="cs-hero pad" style="--field:var(--dandelion)">
-    <div class="wrap">
-      <h1>A design system first, then a chocolate store rebuilt in weeks</h1>
-      <p class="lead">Dandelion makes craft chocolate in San Francisco, and most of its revenue walked in through the door. I designed and coded the system and the store that grew online sales.</p>
-      <ul class="chips"><li>Design engineering</li><li>E-commerce</li><li>Design system</li><li>Front-end code</li></ul>
-      <dl class="facts"><div><dt>Role</dt><dd>Design engineer</dd></div><div><dt>Team</dt><dd>A team of four</dd></div><div><dt>Timeline</dt><dd>3 months</dd></div><div><dt>Scope</dt><dd>Research, design, code, QA and releases</dd></div></dl>
-      <div class="stage stage--phones">
-        <div class="phone"><img src="assets/Visit-Us-Dandelion-Chocolate.webp" alt="Visit us page on a phone"></div>
-        <div class="phone vc"><video data-loop muted playsinline preload="metadata" aria-label="Recording of the Dandelion store on a phone"><source src="assets/DandelionChocolate.mp4" type="video/mp4"></video></div>
-        <div class="phone"><img src="assets/Shop-Dandelion-Chocolate.webp" alt="Shop page on a phone"></div>
-      </div>
-    </div>
-  </section>
-
-  <div class="pad"><div class="wrap cs">
-    <nav class="toc" aria-label="Case study sections">
-      <a href="#short">Short version</a><a href="#role">Role and team</a><a href="#constraints">Constraints</a><a href="#research">Research</a><a href="#system-first">System first</a><a href="#tokens">Brand to code</a><a href="#material">Build on Material</a><a href="#outcome">Outcome</a><a href="#next-up">What comes next</a><a href="#gallery">Gallery</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a> <a href="about.html">About</a>
     </nav>
-    <article>
-      <section class="sec" id="short">
-        <div class="tldr">
-          <h2>The short version</h2>
-          <p>I owned the site from research to release. I made the case for building a design system before redesigning any page, and the store moved fast once it existed.</p>
-          <div class="kpis"><div><b>300%</b><span>increase in online sales after two design sprints</span></div><div><b>$1M</b><span>record month of online revenue</span></div><div><b>22+</b><span>components I designed and coded</span></div></div>
-        </div>
-        <h2 class="callsh">The hardest calls I made</h2>
-        <ol class="calls"><li><a href="#system-first">Build the system before the pages</a><p>The pressure was to start on pages.</p></li><li><a href="#tokens">Map every design decision to code</a><p>I was writing the CSS too.</p></li><li><a href="#material">Start from Material, not from zero</a><p>Three months left no room for both.</p></li></ol>
-      </section>
-      <section class="sec" id="role">
-        <h2>I was the designer and the front-end developer</h2>
-        <p>There was no designer, researcher or dedicated front-end developer before me. I did the research, design, front-end code, QA and releases.</p><div class="people"><div><img src="assets/elaine.webp" alt="" loading="lazy"><h3>CXO</h3><p>Helped find the pages that mattered most to revenue</p></div><div><img src="assets/indica.webp" alt="" loading="lazy"><h3>Head of brand</h3><p>Reviewed the style guide with me</p></div><div><img src="assets/robert.webp" alt="" loading="lazy"><h3>Digital associate</h3><p>First user of the design system</p></div></div><ol class="phases"><li><h3>Audit</h3><p>Every page and its inconsistencies</p></li><li><h3>Make the case</h3><p>System first, agreed with the CXO</p></li><li><h3>Foundations</h3><p>Color, type and spacing</p></li><li><h3>Components</h3><p>22+, in Figma and code</p></li><li><h3>Pages</h3><p>Two design sprints</p></li></ol>
-      </section>
-      <section class="sec" id="constraints">
-        <h2>Three things made this hard</h2>
-        <div class="cards"><div><span class="n">1</span><h3>No runway</h3><p>The redesign had three months, which left a few weeks for foundations.</p></div><div><span class="n">2</span><h3>Two jobs at once</h3><p>I switched between the design system and feature work.</p></div><div><span class="n">3</span><h3>My own code was a limit</h3><p>I could only ship what I could build.</p></div></div>
-      </section>
-      <section class="sec" id="research">
-        <h2>Every page looked like a different person made it, because one had</h2>
-        <div class="rs"><div><h3>Questions</h3><ul><li>Which pages matter most to revenue?</li><li>Where is the site least consistent?</li></ul></div><div><h3>Participants</h3><ul><li>The CXO</li><li>The head of brand</li><li>The digital associate who updates the site</li></ul></div><div><h3>Methods</h3><ul><li>Site audit</li><li>Working sessions</li></ul></div></div><h3>What I learned, and what it decided</h3><table class="tbl"><thead><tr><th scope="col">What I learned</th><th scope="col">What it decided</th></tr></thead><tbody><tr><td>Pages were inconsistent because nothing was shared</td><td>Build the system before the pages</td></tr><tr><td>Some components caused most of the mess on the busiest pages</td><td>Start with those</td></tr><tr><td>The brand was made for packaging and print</td><td>Rework color, type and spacing for screens</td></tr></tbody></table>
-      </section>
-      <section class="sec" id="system-first">
-        <h2>Redesigning page by page would only make a prettier version of the same problem</h2>
-        <div class="cd">
-          <div><h3>Constraint</h3><p>Everyone could see the site needed a redesign, and the pressure was to start on pages.</p></div>
-          <div><h3>What I did</h3><p>I audited the site and made the case to the CXO for the system first, starting with the components causing the most trouble on the busiest pages.</p></div>
-          <div><h3>What changed</h3><p>Pages that would have taken a week to design and build took a few days.</p></div>
-        </div>
-        <p class="trade"><strong>The tradeoff:</strong> For the first few weeks, there was little new for anyone to see.</p>
-        <figure class="fig"><img src="assets/BeforeDandelionDark.webp" alt="The site before the redesign" loading="lazy"><figcaption>The site before.</figcaption></figure>
-      </section>
-      <section class="sec" id="tokens">
-        <h2>I turned a brand made for packaging into styles a website could use</h2>
-        <div class="cd">
-          <div><h3>Constraint</h3><p>The brand’s colors and type were built for packaging and print.</p></div>
-          <div><h3>What I did</h3><p>I checked every color pairing for contrast, balanced type for long stories and dense shopping pages, and matched spacing 1:1 to code variables.</p></div>
-          <div><h3>What changed</h3><p>What I designed and what I shipped used the same values.</p></div>
-        </div>
-        <p class="trade"><strong>The tradeoff:</strong> This used up part of a short runway before any page changed.</p>
-        <div class="cards"><div><img src="assets/DCColor.svg" alt="" loading="lazy"><h3>Color</h3><p>Every pairing checked for contrast.</p></div><div><img src="assets/DCtypography.svg" alt="" loading="lazy"><h3>Typography</h3><p>Stories and shopping, one scale.</p></div><div><img src="assets/DCSpace.svg" alt="" loading="lazy"><h3>Spacing</h3><p>Matched to code variables.</p></div></div>
-      </section>
-      <section class="sec" id="material">
-        <h2>I built on Material’s coded system so I could spend my time on the brand</h2>
-        <div class="cd">
-          <div><h3>Constraint</h3><p>I had a few weeks, and I was the only one designing and coding.</p></div>
-          <div><h3>What I did</h3><p>I adopted Material’s coded components, then designed our own tokens and small parts in Figma that made larger pieces easier to build.</p></div>
-          <div><h3>What changed</h3><p>22+ components, each with hover, focus, error and empty states.</p></div>
-        </div>
-        <p class="trade"><strong>The tradeoff:</strong> We took on Material’s structure along with its speed.</p>
-        <figure class="fig"><img src="assets/DCcomponents.webp" alt="Small parts combining into larger components" loading="lazy"></figure><figure class="fig vc"><video data-loop muted playsinline preload="metadata" aria-label="Recording of the redesigned pages"><source src="assets/DCRedesignvid.mp4" type="video/mp4"></video><figcaption>New pages built from the system.</figcaption></figure>
-      </section>
-      <section class="sec" id="outcome">
-        <h2>Online sales grew right after the new store shipped</h2>
-        <p>The design system didn’t drive every dollar on its own, but the redesign changed how people bought.</p><div class="compare ">
-          <img src="assets/DCBefore.svg" alt="Dandelion storefront before" loading="lazy">
-          <div class="compare__after"><img src="assets/DCAfter.webp" alt="Dandelion storefront after" loading="lazy"></div>
-          <span class="compare__line"></span>
-          <span class="compare__label compare__label--before">Before</span>
-          <span class="compare__label compare__label--after">After</span>
-          <input type="range" min="0" max="100" value="50" aria-label="Drag to compare: Before, After">
-        </div><div class="kpis two"><div><b>300%</b><span>increase in online sales after two design sprints</span></div><div><b>$1M</b><span>record month of online revenue</span></div></div><blockquote class="quote">“She’s such a talented coder.”<cite>Dandelion CXO</cite></blockquote><a class="btn" href="https://store.dandelionchocolate.com/pages/home" rel="noopener">Visit Dandelion’s store</a>
-      </section>
-      <section class="sec" id="next-up">
-        <h2>What comes next</h2>
-        <div class="grid2"><div><h3>Since then</h3><p>The digital associate used the design system to make small updates and launch new product pages.</p></div><div><h3>What I’d do next</h3><p>I’d move the design system into Claude Code, so new pages could be built faster than coding each one from scratch.</p></div></div>
-      </section>
-      <section class="sec" id="gallery">
-        <h2>More of the system</h2>
-        <div class="gal"><figure class="fig"><img src="assets/DCCheckbox.svg" alt="Checkbox states" loading="lazy"><figcaption>Every state, designed and coded.</figcaption></figure><figure class="fig tall"><img src="assets/Shop-Dandelion-Chocolate.webp" alt="Shop page on a phone" loading="lazy"><figcaption>The shop page.</figcaption></figure><figure class="fig tall"><img src="assets/Visit-Us-Dandelion-Chocolate.webp" alt="Visit us page on a phone" loading="lazy"><figcaption>The visit page.</figcaption></figure></div>
-      </section>
-      <section class="sec" id="thanks">
-        <h2>Thank you to the Dandelion team</h2>
-        <ul class="partners"><li>CXO</li><li>Head of brand</li><li>Digital associate</li></ul>
-      </section>
-      <div class="next"><span class="mute">Back to the start</span><a href="paytient-admin.html">Paytient agent console →</a></div>
-    </article>
-  </div></div>
-</main>
 
-<footer class="site pad">
-  <div class="wrap">
-    <p>Blanca Diaz · I design zero-to-one, mission-critical products where money and trust are on the line.</p>
-    <nav aria-label="Contact"><a href="mailto:bdiaz@alumni.stanford.edu">bdiaz@alumni.stanford.edu</a><a href="https://www.linkedin.com/in/blancainux/" rel="noopener">LinkedIn</a><a href="assets/blanca-diaz-resume.pdf">Résumé</a></nav>
-  </div>
-</footer>
-<script src="site.js"></script>
-</body>
+    <main id="main">
+      <section class="case-hero page-padding theme-dandelion">
+        <div class="container">
+          <h1>A design system first, then a chocolate store rebuilt in weeks</h1>
+          <p class="lead">
+            Dandelion makes craft chocolate in San Francisco, and most of its revenue walked in
+            through the door. I designed and coded the system and the store that grew online sales.
+          </p>
+          <ul class="tags">
+            <li>Design engineering</li>
+            <li>E-commerce</li>
+            <li>Design system</li>
+            <li>Front-end code</li>
+          </ul>
+          <dl class="project-facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Design engineer</dd>
+            </div>
+            <div>
+              <dt>Team</dt>
+              <dd>A team of four</dd>
+            </div>
+            <div>
+              <dt>Timeline</dt>
+              <dd>3 months</dd>
+            </div>
+            <div>
+              <dt>Scope</dt>
+              <dd>Research, design, code, QA and releases</dd>
+            </div>
+          </dl>
+          <div class="hero-visual hero-visual--phones">
+            <div class="phone">
+              <img
+                src="assets/dandelion/visit-page.webp"
+                alt="Visit us page on a phone"
+                width="1104"
+                height="2400"
+              />
+            </div>
+            <div class="phone video-box">
+              <video
+                data-loop
+                muted
+                playsinline
+                preload="metadata"
+                aria-label="Recording of the Dandelion store on a phone"
+              >
+                <source src="assets/dandelion/store-demo.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="phone">
+              <img
+                src="assets/dandelion/shop-page.webp"
+                alt="Shop page on a phone"
+                width="1104"
+                height="2400"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="page-padding">
+        <div class="container case-layout">
+          <nav class="section-nav" aria-label="Case study sections">
+            <a href="#short">Short version</a>
+            <a href="#role">Role and team</a>
+            <a href="#constraints">Constraints</a>
+            <a href="#research">Research</a>
+            <a href="#system-first">System first</a>
+            <a href="#tokens">Brand to code</a>
+            <a href="#material">Build on Material</a>
+            <a href="#outcome">Outcome</a>
+            <a href="#next-up">What comes next</a>
+            <a href="#gallery">Gallery</a>
+          </nav>
+          <article>
+            <!-- The short version -->
+            <section class="section" id="short">
+              <div class="short-version">
+                <h2>The short version</h2>
+                <p>
+                  I owned the site from research to release. I made the case for building a design
+                  system before redesigning any page, and the store moved fast once it existed.
+                </p>
+                <div class="metrics">
+                  <div>
+                    <b>300%</b> <span>increase in online sales after two design sprints</span>
+                  </div>
+                  <div><b>$1M</b> <span>record month of online revenue</span></div>
+                  <div><b>22+</b> <span>components I designed and coded</span></div>
+                </div>
+              </div>
+              <h2 class="key-calls-title">The hardest calls I made</h2>
+              <ol class="key-calls">
+                <li>
+                  <a href="#system-first">Build the system before the pages</a>
+                  <p>The pressure was to start on pages.</p>
+                </li>
+                <li>
+                  <a href="#tokens">Map every design decision to code</a>
+                  <p>I was writing the CSS too.</p>
+                </li>
+                <li>
+                  <a href="#material">Start from Material, not from zero</a>
+                  <p>Three months left no room for both.</p>
+                </li>
+              </ol>
+            </section>
+
+            <!-- Role and team -->
+            <section class="section" id="role">
+              <h2>I was the designer and the front-end developer</h2>
+              <p>
+                There was no designer, researcher or dedicated front-end developer before me. I did
+                the research, design, front-end code, QA and releases.
+              </p>
+              <div class="partner-portraits">
+                <div>
+                  <img
+                    src="assets/dandelion/partner-cxo.webp"
+                    alt=""
+                    loading="lazy"
+                    width="500"
+                    height="500"
+                  />
+                  <h3>CXO</h3>
+                  <p>Helped find the pages that mattered most to revenue</p>
+                </div>
+                <div>
+                  <img
+                    src="assets/dandelion/partner-head-of-brand.webp"
+                    alt=""
+                    loading="lazy"
+                    width="400"
+                    height="400"
+                  />
+                  <h3>Head of brand</h3>
+                  <p>Reviewed the style guide with me</p>
+                </div>
+                <div>
+                  <img
+                    src="assets/dandelion/partner-digital-associate.webp"
+                    alt=""
+                    loading="lazy"
+                    width="600"
+                    height="600"
+                  />
+                  <h3>Digital associate</h3>
+                  <p>First user of the design system</p>
+                </div>
+              </div>
+              <ol class="timeline">
+                <li>
+                  <h3>Audit</h3>
+                  <p>Every page and its inconsistencies</p>
+                </li>
+                <li>
+                  <h3>Make the case</h3>
+                  <p>System first, agreed with the CXO</p>
+                </li>
+                <li>
+                  <h3>Foundations</h3>
+                  <p>Color, type and spacing</p>
+                </li>
+                <li>
+                  <h3>Components</h3>
+                  <p>22+, in Figma and code</p>
+                </li>
+                <li>
+                  <h3>Pages</h3>
+                  <p>Two design sprints</p>
+                </li>
+              </ol>
+            </section>
+
+            <!-- Constraints -->
+            <section class="section" id="constraints">
+              <h2>Three things made this hard</h2>
+              <div class="cards">
+                <div>
+                  <span class="card-number">1</span>
+                  <h3>No runway</h3>
+                  <p>The redesign had three months, which left a few weeks for foundations.</p>
+                </div>
+                <div>
+                  <span class="card-number">2</span>
+                  <h3>Two jobs at once</h3>
+                  <p>I switched between the design system and feature work.</p>
+                </div>
+                <div>
+                  <span class="card-number">3</span>
+                  <h3>My own code was a limit</h3>
+                  <p>I could only ship what I could build.</p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Research -->
+            <section class="section" id="research">
+              <h2>Every page looked like a different person made it, because one had</h2>
+              <div class="research-grid">
+                <div>
+                  <h3>Questions</h3>
+                  <ul>
+                    <li>Which pages matter most to revenue?</li>
+                    <li>Where is the site least consistent?</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3>Participants</h3>
+                  <ul>
+                    <li>The CXO</li>
+                    <li>The head of brand</li>
+                    <li>The digital associate who updates the site</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3>Methods</h3>
+                  <ul>
+                    <li>Site audit</li>
+                    <li>Working sessions</li>
+                  </ul>
+                </div>
+              </div>
+              <h3>What I learned, and what it decided</h3>
+              <table class="findings-table">
+                <thead>
+                  <tr>
+                    <th scope="col">What I learned</th>
+                    <th scope="col">What it decided</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Pages were inconsistent because nothing was shared</td>
+                    <td>Build the system before the pages</td>
+                  </tr>
+                  <tr>
+                    <td>Some components caused most of the mess on the busiest pages</td>
+                    <td>Start with those</td>
+                  </tr>
+                  <tr>
+                    <td>The brand was made for packaging and print</td>
+                    <td>Rework color, type and spacing for screens</td>
+                  </tr>
+                </tbody>
+              </table>
+            </section>
+
+            <!-- Decision: Redesigning page by page would only make a prettier version of the same problem -->
+            <section class="section" id="system-first">
+              <h2>
+                Redesigning page by page would only make a prettier version of the same problem
+              </h2>
+              <div class="decision">
+                <div>
+                  <h3>Constraint</h3>
+                  <p>
+                    Everyone could see the site needed a redesign, and the pressure was to start on
+                    pages.
+                  </p>
+                </div>
+                <div>
+                  <h3>What I did</h3>
+                  <p>
+                    I audited the site and made the case to the CXO for the system first, starting
+                    with the components causing the most trouble on the busiest pages.
+                  </p>
+                </div>
+                <div>
+                  <h3>What changed</h3>
+                  <p>Pages that would have taken a week to design and build took a few days.</p>
+                </div>
+              </div>
+              <p class="tradeoff">
+                <strong>The tradeoff:</strong> For the first few weeks, there was little new for
+                anyone to see.
+              </p>
+              <figure class="figure">
+                <img
+                  src="assets/dandelion/site-before.webp"
+                  alt="The site before the redesign"
+                  loading="lazy"
+                  width="2400"
+                  height="1154"
+                />
+                <figcaption>The site before.</figcaption>
+              </figure>
+            </section>
+
+            <!-- Decision: I turned a brand made for packaging into styles a website could use -->
+            <section class="section" id="tokens">
+              <h2>I turned a brand made for packaging into styles a website could use</h2>
+              <div class="decision">
+                <div>
+                  <h3>Constraint</h3>
+                  <p>The brand’s colors and type were built for packaging and print.</p>
+                </div>
+                <div>
+                  <h3>What I did</h3>
+                  <p>
+                    I checked every color pairing for contrast, balanced type for long stories and
+                    dense shopping pages, and matched spacing 1:1 to code variables.
+                  </p>
+                </div>
+                <div>
+                  <h3>What changed</h3>
+                  <p>What I designed and what I shipped used the same values.</p>
+                </div>
+              </div>
+              <p class="tradeoff">
+                <strong>The tradeoff:</strong> This used up part of a short runway before any page
+                changed.
+              </p>
+              <div class="cards">
+                <div>
+                  <img
+                    src="assets/dandelion/color.svg"
+                    alt=""
+                    loading="lazy"
+                    width="711"
+                    height="383"
+                  />
+                  <h3>Color</h3>
+                  <p>Every pairing checked for contrast.</p>
+                </div>
+                <div>
+                  <img
+                    src="assets/dandelion/typography.svg"
+                    alt=""
+                    loading="lazy"
+                    width="771"
+                    height="422"
+                  />
+                  <h3>Typography</h3>
+                  <p>Stories and shopping, one scale.</p>
+                </div>
+                <div>
+                  <img
+                    src="assets/dandelion/spacing.svg"
+                    alt=""
+                    loading="lazy"
+                    width="496"
+                    height="302"
+                  />
+                  <h3>Spacing</h3>
+                  <p>Matched to code variables.</p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Decision: I built on Material’s coded system so I could spend my time on the brand -->
+            <section class="section" id="material">
+              <h2>I built on Material’s coded system so I could spend my time on the brand</h2>
+              <div class="decision">
+                <div>
+                  <h3>Constraint</h3>
+                  <p>I had a few weeks, and I was the only one designing and coding.</p>
+                </div>
+                <div>
+                  <h3>What I did</h3>
+                  <p>
+                    I adopted Material’s coded components, then designed our own tokens and small
+                    parts in Figma that made larger pieces easier to build.
+                  </p>
+                </div>
+                <div>
+                  <h3>What changed</h3>
+                  <p>22+ components, each with hover, focus, error and empty states.</p>
+                </div>
+              </div>
+              <p class="tradeoff">
+                <strong>The tradeoff:</strong> We took on Material’s structure along with its speed.
+              </p>
+              <figure class="figure">
+                <img
+                  src="assets/dandelion/components.webp"
+                  alt="Small parts combining into larger components"
+                  loading="lazy"
+                  width="2400"
+                  height="1549"
+                />
+              </figure>
+              <figure class="figure video-box">
+                <video
+                  data-loop
+                  muted
+                  playsinline
+                  preload="metadata"
+                  aria-label="Recording of the redesigned pages"
+                >
+                  <source src="assets/dandelion/redesign-demo.mp4" type="video/mp4" />
+                </video>
+                <figcaption>New pages built from the system.</figcaption>
+              </figure>
+            </section>
+
+            <!-- Outcome -->
+            <section class="section" id="outcome">
+              <h2>Online sales grew right after the new store shipped</h2>
+              <p>
+                The design system didn’t drive every dollar on its own, but the redesign changed how
+                people bought.
+              </p>
+              <div class="compare">
+                <img
+                  src="assets/dandelion/storefront-before.svg"
+                  alt="Dandelion storefront before"
+                  loading="lazy"
+                  width="13730"
+                  height="6636"
+                />
+                <div class="compare__after">
+                  <img
+                    src="assets/dandelion/storefront-after.webp"
+                    alt="Dandelion storefront after"
+                    loading="lazy"
+                    width="2400"
+                    height="1161"
+                  />
+                </div>
+                <span class="compare__line"></span>
+                <span class="compare__label compare__label--before">Before</span>
+                <span class="compare__label compare__label--after">After</span>
+                <input
+                  type="range"
+                  min="0"
+                  max="100"
+                  value="50"
+                  aria-label="Drag to compare: Before, After"
+                />
+              </div>
+              <div class="metrics metrics--two">
+                <div>
+                  <b>300%</b> <span>increase in online sales after two design sprints</span>
+                </div>
+                <div><b>$1M</b> <span>record month of online revenue</span></div>
+              </div>
+              <blockquote class="pull-quote">
+                “She’s such a talented coder.”<cite>Dandelion CXO</cite>
+              </blockquote>
+              <a
+                class="button"
+                href="https://store.dandelionchocolate.com/pages/home"
+                rel="noopener"
+                >Visit Dandelion’s store</a
+              >
+            </section>
+
+            <!-- What comes next -->
+            <section class="section" id="next-up">
+              <h2>What comes next</h2>
+              <div class="two-columns">
+                <div>
+                  <h3>Since then</h3>
+                  <p>
+                    The digital associate used the design system to make small updates and launch
+                    new product pages.
+                  </p>
+                </div>
+                <div>
+                  <h3>What I’d do next</h3>
+                  <p>
+                    I’d move the design system into Claude Code, so new pages could be built faster
+                    than coding each one from scratch.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Gallery -->
+            <section class="section" id="gallery">
+              <h2>More of the system</h2>
+              <div class="gallery">
+                <figure class="figure">
+                  <img
+                    src="assets/dandelion/checkbox-states.svg"
+                    alt="Checkbox states"
+                    loading="lazy"
+                    width="794"
+                    height="504"
+                  />
+                  <figcaption>Every state, designed and coded.</figcaption>
+                </figure>
+                <figure class="figure figure--tall">
+                  <img
+                    src="assets/dandelion/shop-page.webp"
+                    alt="Shop page on a phone"
+                    loading="lazy"
+                    width="1104"
+                    height="2400"
+                  />
+                  <figcaption>The shop page.</figcaption>
+                </figure>
+                <figure class="figure figure--tall">
+                  <img
+                    src="assets/dandelion/visit-page.webp"
+                    alt="Visit us page on a phone"
+                    loading="lazy"
+                    width="1104"
+                    height="2400"
+                  />
+                  <figcaption>The visit page.</figcaption>
+                </figure>
+              </div>
+            </section>
+
+            <!-- Thank you -->
+            <section class="section" id="thanks">
+              <h2>Thank you to the Dandelion team</h2>
+              <ul class="partner-list">
+                <li>CXO</li>
+                <li>Head of brand</li>
+                <li>Digital associate</li>
+              </ul>
+            </section>
+            <div class="next-link">
+              <span class="muted">Back to the start</span>
+              <a href="paytient-admin.html">Paytient agent console →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer page-padding">
+      <div class="container">
+        <p>
+          Blanca Diaz · I design zero-to-one, mission-critical products where money and trust are on
+          the line.
+        </p>
+        <nav aria-label="Contact">
+          <a href="mailto:bdiaz@alumni.stanford.edu">bdiaz@alumni.stanford.edu</a>
+          <a href="https://www.linkedin.com/in/blancainux/" rel="noopener">LinkedIn</a>
+          <a href="assets/blanca-diaz-resume.pdf">Résumé</a>
+        </nav>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
 </html>

@@ -1,8 +1,9 @@
 # bdiaz.us
 
-Blanca Diaz's portfolio. Plain HTML and CSS, no build step, served by GitHub Pages.
+Blanca Diaz's portfolio. Plain HTML, CSS and JavaScript. There is no framework and no build step: edit a file,
+refresh the browser, push, and GitHub Pages publishes it.
 
-## Preview locally
+## Run it locally
 
 ```bash
 python3 -m http.server 8000
@@ -10,17 +11,57 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000.
 
-## Files
+## Where things are
 
-- `index.html` home: a quiet intro column with links, beside one column of work
-- `paytient.html` short overview linking the two Paytient case studies
-- `paytient-admin.html`, `paytient-member.html`, `carrot.html`, `color.html`, `dandelion.html` case studies
-- `about.html`
-- `style.css` every style, with the colour and type tokens at the top
-- `site.js` small extras: before/after sliders, video pause buttons, callouts that draw in, the case study side list
-- `assets/` images (WebP), videos and icons
+```
+index.html               Home
+about.html               About
+paytient-admin.html      Case study: agent console
+paytient-member.html     Case study: member portal
+paytient.html            Short program overview, linked from the two Paytient studies
+color.html               Case study
+carrot.html              Case study
+dandelion.html           Case study
 
-## The case study structure
+css/base.css             Colors, fonts, navigation and footer. Every page.
+css/components.css       Device frames, callouts, video button, project tiles. Every page.
+css/home.css             Home only
+css/case-study.css       Case studies and the program overview
+css/about.css            About only
+
+js/main.js               Before/after sliders, video pause buttons, callout fade, side list highlight
+
+assets/<project>/        Images and videos, one folder per project
+assets/blanca-diaz-resume.pdf
+```
+
+## Common changes
+
+| To change | Edit |
+| --- | --- |
+| A color, in light or dark mode | The tokens at the top of `css/base.css`. Each is `light-dark(light, dark)`. |
+| A project's background gradient | The `.theme-…` classes in `css/base.css` |
+| Text on a page | That page's HTML. Comments mark every case study section. |
+| The résumé | Replace `assets/blanca-diaz-resume.pdf`, keeping the same name. Leave off your phone number and city. |
+| The navigation or footer | All 8 pages repeat the navigation, and all but Home repeat the footer. Use find and replace across files. |
+
+### Add a case study
+
+1. Copy `carrot.html` and rename it.
+2. Add a `.theme-…` class in `css/base.css` and use it on the `.case-hero`.
+3. Put its images in a new `assets/<project>/` folder.
+4. Keep each `id` in the side list (`.section-nav`) matched to a `<section id="…">`.
+5. Add a `.project-card` to `index.html`, and update the `.next-link` on the study before it.
+
+### Building blocks
+
+- **Before/after slider:** copy a `.compare` block. The second image goes in `.compare__after`. Use two images of the
+  same size.
+- **Looping video:** put `<video data-loop>` inside a `.video-box`. The script adds the pause button.
+- **Callout:** a `.callout` inside `.hero-visual`. The inline `left`, `right` and `top` values pin it to the picture.
+- **Extra depth:** a `<details class="go-deeper">` panel.
+
+## Case study structure
 
 Every case study has the same parts in the same order:
 
@@ -36,5 +77,13 @@ Every case study has the same parts in the same order:
 10. Gallery
 11. Thank you
 
-Rules: no small label above a heading. Headings state the finding in sentence case. Each number belongs to one
-case study. Extra depth goes in a `<details class="deep">` panel. Orange is only for callouts and key numbers.
+Writing rules: no small label above a heading. Headings state the finding in sentence case. Green is only for callouts,
+markers and key numbers.
+
+## Conventions
+
+- Class names say what a thing is, in lowercase with hyphens. `block__part` is a piece of a block, and
+  `block--variant` is a version of it.
+- Images are WebP or SVG, with `width`, `height` and `alt` set so the page doesn't jump while loading.
+- Text needs a contrast of at least 4.5 to 1. Motion respects `prefers-reduced-motion`.
+- Code is formatted with Prettier: `npx prettier --write "**/*.{html,css,js}"`.

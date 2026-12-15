@@ -1,126 +1,680 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Paytient agent console · Blanca Diaz</title>
-  <meta name="description" content="Case study: designing the agent console for the Medicare Prescription Payment Plan at Paytient.">
-  <link rel="icon" href="assets/bd-blk-1-.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Paytient agent console · Blanca Diaz</title>
+    <meta
+      name="description"
+      content="Case study: designing the agent console for the Medicare Prescription Payment Plan at Paytient."
+    />
+    <link rel="icon" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/case-study.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-<nav class="float" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a></nav>
-
-<main id="main">
-  <section class="cs-hero pad" style="--field:var(--paytient)">
-    <div class="wrap">
-      <h1>An agent console that takes a Medicare payment while the member is still on the phone</h1>
-      <p class="lead">Medicare members can now spread prescription costs across the year. Most of them call to do it, so I designed the tool their agents use before the portal members see.</p>
-      <ul class="chips"><li>0→1</li><li>B2B SaaS</li><li>Healthcare</li><li>Fintech</li><li>Internal tools</li><li>Design system</li><li>Accessibility</li><li>AI-assisted</li></ul>
-      <dl class="facts"><div><dt>Role</dt><dd>Lead product designer</dd></div><div><dt>Team</dt><dd>4 PMs, 4 engineering teams, content, legal</dd></div><div><dt>Timeline</dt><dd>10 months</dd></div><div><dt>Part of</dt><dd><a href="paytient.html">The Paytient Medicare program</a></dd></div></dl>
-      <div class="stage">
-        <div class="mon vc"><video data-loop muted playsinline preload="metadata" aria-label="Recording of the agent console"><source src="assets/PaytientCRM.mp4" type="video/mp4"></video></div>
-        <span class="cl" style="right:4%;top:-14px"><b>1</b><span>Action adapts to member state</span></span>
-        <span class="cl" style="left:-1%;top:38%"><b>2</b><span>Sections map to 4 product domains</span></span>
-      </div>
-    </div>
-  </section>
-
-  <div class="pad"><div class="wrap cs">
-    <nav class="toc" aria-label="Case study sections">
-      <a href="#short">Short version</a><a href="#role">Role and team</a><a href="#constraints">Constraints</a><a href="#research">Research</a><a href="#agents-first">Agents first</a><a href="#full-pages">Modals to full pages</a><a href="#two-actions">Eight links to two actions</a><a href="#outcome">Outcome</a><a href="#next-up">What comes next</a><a href="#gallery">Gallery</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a> <a href="about.html">About</a>
     </nav>
-    <article>
-      <section class="sec" id="short">
-        <div class="tldr">
-          <h2>The short version</h2>
-          <p>I led research and design for the console that Humana, Express Scripts and CarePlus agents use to enroll Medicare members and take their payments. I moved it ahead of the member portal, took its workflows out of modals, and cut eight competing links to two.</p>
-          <div class="kpis"><div><b>$297M</b><span>in payments, at a 95% success rate</span></div><div><b>8%</b><span>shorter calls on average</span></div><div><b>42%</b><span>less time to add a payment method</span></div></div>
-        </div>
-        <h2 class="callsh">The hardest calls I made</h2>
-        <ol class="calls"><li><a href="#agents-first">Design for agents before members</a><p>The team expected members to pay online. My call shadowing said otherwise.</p></li><li><a href="#full-pages">Replace modals the team had already approved</a><p>They were fast to build, and they failed on real calls.</p></li><li><a href="#two-actions">Give four product teams two actions, not eight links</a><p>Each team saw its own request as the top priority.</p></li></ol>
-      </section>
-      <section class="sec" id="role">
-        <h2>I owned the console from the first research session to the coded handoff</h2>
-        <p>I was the lead designer across four product teams: Growth, Payments, Claims and Accounts. Each had its own PM and engineers. I planned and ran the research, designed every workflow, set up the shared design backlog in Jira, and worked with engineering through build and QA.</p><p>I worked with another designer on the white-label design system.</p><ol class="phases"><li><h3>Understand</h3><p>Discovery research and end-to-end workflow maps</p></li><li><h3>Design</h3><p>First design system and first designs</p></li><li><h3>Validate</h3><p>Design sprints and usability tests</p></li><li><h3>Design again</h3><p>Design system in code, revised designs</p></li><li><h3>Build</h3><p>Prototype walkthroughs, build and QA</p></li></ol><p class="cap">Stakeholder alignment ran through every phase.</p>
-      </section>
-      <section class="sec" id="constraints">
-        <h2>Three things made this hard</h2>
-        <div class="cards"><div><span class="n">1</span><h3>Agents work on a live call</h3><p>They move between several tools while a member waits, and they are interrupted constantly.</p></div><div><span class="n">2</span><h3>Four teams owned slices of one page</h3><p>Every PM had requests, and no shared place to weigh them.</p></div><div><span class="n">3</span><h3>The rules kept growing</h3><p>Legal and the health plans added requirements to every workflow as the program took shape.</p></div></div>
-      </section>
-      <section class="sec" id="research">
-        <h2>I sat in on real calls, then kept going back every week</h2>
-        <div class="rs"><div><h3>Questions</h3><ul><li>Where and how do members pay medical bills today?</li><li>What does an agent juggle during a live call?</li></ul></div><div><h3>Participants</h3><ul><li>Admin teams at Humana and Express Scripts</li><li>5 agents, shadowed on real calls</li><li>1 client team, weekly for the rest of the project</li></ul></div><div><h3>Methods</h3><ul><li>Interviews</li><li>Call shadowing</li><li>Weekly working sessions</li></ul></div></div><h3>Who I designed for</h3><div class="personas"><div><h3>The agent</h3><p>A fast, repeat expert on a live call</p><ul><li>Juggles multiple tools and tabs at once</li><li>Is interrupted constantly and can’t lose pace</li><li>Does the same tasks hundreds of times, so every extra click costs time</li><li>Needs the full picture visible at once</li></ul></div><div><h3>The member on the line</h3><p>An older adult paying for prescriptions</p><ul><li>Is twice as likely to give up on a digital task</li><li>Finds distractions harder to ignore</li><li>Hears the payment terms read aloud, then says yes</li></ul></div></div><h3>What I learned, and what it decided</h3><table class="tbl"><thead><tr><th scope="col">What I learned</th><th scope="col">What it decided</th></tr></thead><tbody><tr><td>62% of members called in to pay</td><td>Design the agent console first</td></tr><tr><td>Modals covered the details agents needed mid-call</td><td>Every workflow became a full page</td></tr><tr><td>Agents repeat the same tasks all day</td><td>One primary action, chosen by the member’s status</td></tr><tr><td>Agents need the full picture visible</td><td>Amount and due date stay beside the payment form</td></tr></tbody></table><details class="deep"><summary>Go deeper: how I used Claude to plan the research</summary><div><p>I wrote a research skill that helps me choose a method from our open questions and constraints, then used it to draft the research plan.</p><figure class="fig"><img src="assets/m3p-uxr.webp" alt="Research plan for member and agent discovery" loading="lazy"></figure></div></details>
-      </section>
-      <section class="sec" id="agents-first">
-        <h2>Most members were going to call, so I moved the agent tool to the front</h2>
-        <div class="cd">
-          <div><h3>Constraint</h3><p>I was asked to design both products, and the team assumed most members would pay on their own.</p></div>
-          <div><h3>What I did</h3><p>I brought the shadowing data to the product team and proposed designing the agent tool first.</p></div>
-          <div><h3>What changed</h3><p>The team reprioritized around the tool that would carry most payments.</p></div>
-        </div>
-        <p class="trade"><strong>The tradeoff:</strong> Member self-serve moved to a later release. Both products share one structure, so the work carried over.</p>
-        <div class="big"><div class="n">62%</div><div><p>62% of members called in to pay.</p><div class="split" role="img" aria-label="62 percent of members paid by phone through an agent"><div style="width:62%;background:var(--acc-fill);color:#fff">Called an agent</div><div style="width:38%;background:var(--line)"></div></div></div></div>
-      </section>
-      <section class="sec" id="full-pages">
-        <h2>Modals covered what agents needed, so I pushed for full pages</h2>
-        <p>My own first version used modals, like the rest of Paytient’s internal tools. PMs and engineering had signed off. Two weeks of shadowing changed my mind.</p><div class="cd">
-          <div><h3>Constraint</h3><p>Modals were the house pattern: fast to build and already approved.</p></div>
-          <div><h3>What I did</h3><p>I redesigned enrollment and payment as full pages. The amount due stays in view, and the script agents read aloud sits right above the button.</p></div>
-          <div><h3>What changed</h3><p>Clients approved the new approach, and another Paytient product added full-page workflows to its backlog.</p></div>
-        </div>
-        <p class="trade"><strong>The tradeoff:</strong> Full pages meant more design work and much more engineering work. To PMs, I argued that frustrating calls put enrollment, and so revenue, at risk. To engineering, I argued that modals would cost more with every new requirement.</p>
-        <figure class="fig vc"><video data-loop muted playsinline preload="metadata" aria-label="First version: taking a payment in a modal"><source src="assets/paytientv0.mp4" type="video/mp4"></video><figcaption>First version: taking a payment in a modal.</figcaption></figure><figure class="fig"><img src="assets/console-pay.webp" alt="Full-page payment workflow with amount, method, due date and a script to read to the member" loading="lazy"><figcaption>Final version: amount, method, due date and the script to read aloud, all on one page.</figcaption></figure><details class="deep"><summary>Go deeper: what went wrong in the modals</summary><div><figure class="fig"><img src="assets/ModalPainPointsDark.svg" alt="Pain points of the modal workflow" loading="lazy"><figcaption>As legal and client requirements came in, the modals got longer and covered more of the screen.</figcaption></figure><figure class="fig"><img src="assets/ModalvPageDark.svg" alt="Modal workflow compared with the full-page workflow" loading="lazy"></figure><figure class="fig vc"><video data-loop muted playsinline preload="metadata" aria-label="The first full-page workflow shared with clients"><source src="assets/V1.mp4" type="video/mp4"></video><figcaption>The first full-page version I shared with clients.</figcaption></figure></div></details>
-      </section>
-      <section class="sec" id="two-actions">
-        <h2>Eight equal links became two actions that follow the member</h2>
-        <div class="cd">
-          <div><h3>Constraint</h3><p>Four PMs sent requests through Slack, each as a top priority. I had given every team a quick link, so the page ranked nothing.</p></div>
-          <div><h3>What I did</h3><p>I replaced four standups with one design sprint in Jira and ranked every request in the open, next to client requests and what agents told me.</p></div>
-          <div><h3>What changed</h3><p>Not enrolled? The page leads with enrollment. Enrolled? It leads with a payment. The agent sees the next step for the person on the phone.</p></div>
-        </div>
-        <p class="trade"><strong>The tradeoff:</strong> Every team gave up its own spot at the top of the page. Ranking the work together made that a shared decision, not mine alone.</p>
-        <div class="compare ">
-          <img src="assets/console-v0.webp" alt="First version of the payments page with status cards and quick links" loading="lazy">
-          <div class="compare__after"><img src="assets/console-v2.webp" alt="Final payments page with two actions at the top" loading="lazy"></div>
-          <span class="compare__line"></span>
-          <span class="compare__label compare__label--before">First version</span>
-          <span class="compare__label compare__label--after">Final</span>
-          <input type="range" min="0" max="100" value="50" aria-label="Drag to compare: First version, Final">
-        </div><p class="cap">The payments page. The links gave way to two actions at the top right.</p><details class="deep"><summary>Go deeper: how four PMs got to one backlog</summary><div><figure class="fig"><img src="assets/m3p-slack.webp" alt="Design requests arriving through Slack" loading="lazy"><figcaption>Before: requests arrived in Slack.</figcaption></figure><figure class="fig"><img src="assets/m3p-8links.webp" alt="Quick links section with eight equal links" loading="lazy"><figcaption>The result: eight equal links.</figcaption></figure><figure class="fig"><img src="assets/m3p-jira.webp" alt="Shared design backlog in Jira" loading="lazy"><figcaption>After: one shared sprint, ranked in the open.</figcaption></figure></div></details>
-      </section>
-      <section class="sec" id="outcome">
-        <h2>Payments go through, and almost none are disputed</h2>
-        <div class="kpis two"><div><b>95%</b><span>payment success</span></div><div><b>0.08%</b><span>of payments disputed, a sign that members know what they agreed to</span></div></div><p class="after">The work also changed how we build. I documented the design system in markdown, prototyped in our real components, and handed engineers a coded spec panel with annotations in place of static redlines.</p><figure class="fig vc"><div class="trim"><video data-loop muted playsinline preload="metadata" aria-label="Coded prototype of the final console"><source src="assets/Advocate-prototype.mp4" type="video/mp4"></video></div><figcaption>The final design, handed off as a coded prototype.</figcaption></figure>
-      </section>
-      <section class="sec" id="next-up">
-        <h2>What comes next</h2>
-        <div class="grid2"><div><h3>Now</h3><p>I still own the console, and new requirements go through the shared backlog.</p></div><div><h3>Next</h3><p>I’d research how agents bring up autopay on a call, and what would help more members say yes. Autopay has proven to be the best way to keep members from falling behind.</p></div></div>
-      </section>
-      <section class="sec" id="gallery">
-        <h2>More of the console</h2>
-        <div class="gal"><figure class="fig"><img src="assets/console-v2.webp" alt="Payments page with schedule, log and saved methods" loading="lazy"><figcaption>Payments: schedule, log and saved methods.</figcaption></figure><figure class="fig"><img src="assets/console-claims.webp" alt="Claims page with out-of-pocket spend" loading="lazy"><figcaption>Claims: out-of-pocket spend and status.</figcaption></figure><figure class="fig"><img src="assets/console-humana.webp" alt="Eligibility and participation page" loading="lazy"><figcaption>Eligibility and participation.</figcaption></figure><figure class="fig"><img src="assets/m3p-aids.webp" alt="Coded spec panel over the member search page" loading="lazy"><figcaption>The coded spec panel.</figcaption></figure></div>
-      </section>
-      <section class="sec" id="thanks">
-        <h2>Thank you to my thought partners</h2>
-        <ul class="partners"><li>Product managers</li><li>Engineers</li><li>Product designers</li><li>Content strategist</li><li>Legal and compliance</li><li>Client partners</li></ul><figure class="fig"><img src="assets/paytient-team.webp" alt="The Paytient team" loading="lazy"></figure>
-      </section>
-      <div class="next"><span class="mute">Next case study</span><a href="paytient-member.html">Paytient member portal →</a></div>
-    </article>
-  </div></div>
-</main>
 
-<footer class="site pad">
-  <div class="wrap">
-    <p>Blanca Diaz · I design zero-to-one, mission-critical products where money and trust are on the line.</p>
-    <nav aria-label="Contact"><a href="mailto:bdiaz@alumni.stanford.edu">bdiaz@alumni.stanford.edu</a><a href="https://www.linkedin.com/in/blancainux/" rel="noopener">LinkedIn</a><a href="assets/blanca-diaz-resume.pdf">Résumé</a></nav>
-  </div>
-</footer>
-<script src="site.js"></script>
-</body>
+    <main id="main">
+      <section class="case-hero page-padding theme-paytient">
+        <div class="container">
+          <h1>
+            An agent console that takes a Medicare payment while the member is still on the phone
+          </h1>
+          <p class="lead">
+            Medicare members can now spread prescription costs across the year. Most of them call to
+            do it, so I designed the tool their agents use before the portal members see.
+          </p>
+          <ul class="tags">
+            <li>0→1</li>
+            <li>B2B SaaS</li>
+            <li>Healthcare</li>
+            <li>Fintech</li>
+            <li>Internal tools</li>
+            <li>Design system</li>
+            <li>Accessibility</li>
+            <li>AI-assisted</li>
+          </ul>
+          <dl class="project-facts">
+            <div>
+              <dt>Role</dt>
+              <dd>Lead product designer</dd>
+            </div>
+            <div>
+              <dt>Team</dt>
+              <dd>4 PMs, 4 engineering teams, content, legal</dd>
+            </div>
+            <div>
+              <dt>Timeline</dt>
+              <dd>10 months</dd>
+            </div>
+            <div>
+              <dt>Part of</dt>
+              <dd><a href="paytient.html">The Paytient Medicare program</a></dd>
+            </div>
+          </dl>
+          <div class="hero-visual">
+            <div class="monitor video-box">
+              <video
+                data-loop
+                muted
+                playsinline
+                preload="metadata"
+                aria-label="Recording of the agent console"
+              >
+                <source src="assets/paytient/console-demo.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <span class="callout" style="right: 4%; top: -14px"
+              ><b>1</b> <span>Action adapts to member state</span></span
+            >
+            <span class="callout" style="left: -1%; top: 38%"
+              ><b>2</b> <span>Sections map to 4 product domains</span></span
+            >
+          </div>
+        </div>
+      </section>
+
+      <div class="page-padding">
+        <div class="container case-layout">
+          <nav class="section-nav" aria-label="Case study sections">
+            <a href="#short">Short version</a>
+            <a href="#role">Role and team</a>
+            <a href="#constraints">Constraints</a>
+            <a href="#research">Research</a>
+            <a href="#agents-first">Agents first</a>
+            <a href="#full-pages">Modals to full pages</a>
+            <a href="#two-actions">Eight links to two actions</a>
+            <a href="#outcome">Outcome</a>
+            <a href="#next-up">What comes next</a>
+            <a href="#gallery">Gallery</a>
+          </nav>
+          <article>
+            <!-- The short version -->
+            <section class="section" id="short">
+              <div class="short-version">
+                <h2>The short version</h2>
+                <p>
+                  I led research and design for the console that Humana, Express Scripts and
+                  CarePlus agents use to enroll Medicare members and take their payments. I moved it
+                  ahead of the member portal, took its workflows out of modals, and cut eight
+                  competing links to two.
+                </p>
+                <div class="metrics">
+                  <div><b>$297M</b> <span>in payments, at a 95% success rate</span></div>
+                  <div><b>8%</b> <span>shorter calls on average</span></div>
+                  <div><b>42%</b> <span>less time to add a payment method</span></div>
+                </div>
+              </div>
+              <h2 class="key-calls-title">The hardest calls I made</h2>
+              <ol class="key-calls">
+                <li>
+                  <a href="#agents-first">Design for agents before members</a>
+                  <p>The team expected members to pay online. My call shadowing said otherwise.</p>
+                </li>
+                <li>
+                  <a href="#full-pages">Replace modals the team had already approved</a>
+                  <p>They were fast to build, and they failed on real calls.</p>
+                </li>
+                <li>
+                  <a href="#two-actions">Give four product teams two actions, not eight links</a>
+                  <p>Each team saw its own request as the top priority.</p>
+                </li>
+              </ol>
+            </section>
+
+            <!-- Role and team -->
+            <section class="section" id="role">
+              <h2>I owned the console from the first research session to the coded handoff</h2>
+              <p>
+                I was the lead designer across four product teams: Growth, Payments, Claims and
+                Accounts. Each had its own PM and engineers. I planned and ran the research,
+                designed every workflow, set up the shared design backlog in Jira, and worked with
+                engineering through build and QA.
+              </p>
+              <p>I worked with another designer on the white-label design system.</p>
+              <ol class="timeline">
+                <li>
+                  <h3>Understand</h3>
+                  <p>Discovery research and end-to-end workflow maps</p>
+                </li>
+                <li>
+                  <h3>Design</h3>
+                  <p>First design system and first designs</p>
+                </li>
+                <li>
+                  <h3>Validate</h3>
+                  <p>Design sprints and usability tests</p>
+                </li>
+                <li>
+                  <h3>Design again</h3>
+                  <p>Design system in code, revised designs</p>
+                </li>
+                <li>
+                  <h3>Build</h3>
+                  <p>Prototype walkthroughs, build and QA</p>
+                </li>
+              </ol>
+              <p class="caption">Stakeholder alignment ran through every phase.</p>
+            </section>
+
+            <!-- Constraints -->
+            <section class="section" id="constraints">
+              <h2>Three things made this hard</h2>
+              <div class="cards">
+                <div>
+                  <span class="card-number">1</span>
+                  <h3>Agents work on a live call</h3>
+                  <p>
+                    They move between several tools while a member waits, and they are interrupted
+                    constantly.
+                  </p>
+                </div>
+                <div>
+                  <span class="card-number">2</span>
+                  <h3>Four teams owned slices of one page</h3>
+                  <p>Every PM had requests, and no shared place to weigh them.</p>
+                </div>
+                <div>
+                  <span class="card-number">3</span>
+                  <h3>The rules kept growing</h3>
+                  <p>
+                    Legal and the health plans added requirements to every workflow as the program
+                    took shape.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Research -->
+            <section class="section" id="research">
+              <h2>I sat in on real calls, then kept going back every week</h2>
+              <div class="research-grid">
+                <div>
+                  <h3>Questions</h3>
+                  <ul>
+                    <li>Where and how do members pay medical bills today?</li>
+                    <li>What does an agent juggle during a live call?</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3>Participants</h3>
+                  <ul>
+                    <li>Admin teams at Humana and Express Scripts</li>
+                    <li>5 agents, shadowed on real calls</li>
+                    <li>1 client team, weekly for the rest of the project</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3>Methods</h3>
+                  <ul>
+                    <li>Interviews</li>
+                    <li>Call shadowing</li>
+                    <li>Weekly working sessions</li>
+                  </ul>
+                </div>
+              </div>
+              <h3>Who I designed for</h3>
+              <div class="personas">
+                <div>
+                  <h3>The agent</h3>
+                  <p>A fast, repeat expert on a live call</p>
+                  <ul>
+                    <li>Juggles multiple tools and tabs at once</li>
+                    <li>Is interrupted constantly and can’t lose pace</li>
+                    <li>Does the same tasks hundreds of times, so every extra click costs time</li>
+                    <li>Needs the full picture visible at once</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3>The member on the line</h3>
+                  <p>An older adult paying for prescriptions</p>
+                  <ul>
+                    <li>Is twice as likely to give up on a digital task</li>
+                    <li>Finds distractions harder to ignore</li>
+                    <li>Hears the payment terms read aloud, then says yes</li>
+                  </ul>
+                </div>
+              </div>
+              <h3>What I learned, and what it decided</h3>
+              <table class="findings-table">
+                <thead>
+                  <tr>
+                    <th scope="col">What I learned</th>
+                    <th scope="col">What it decided</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>62% of members called in to pay</td>
+                    <td>Design the agent console first</td>
+                  </tr>
+                  <tr>
+                    <td>Modals covered the details agents needed mid-call</td>
+                    <td>Every workflow became a full page</td>
+                  </tr>
+                  <tr>
+                    <td>Agents repeat the same tasks all day</td>
+                    <td>One primary action, chosen by the member’s status</td>
+                  </tr>
+                  <tr>
+                    <td>Agents need the full picture visible</td>
+                    <td>Amount and due date stay beside the payment form</td>
+                  </tr>
+                </tbody>
+              </table>
+              <details class="go-deeper">
+                <summary>Go deeper: how I used Claude to plan the research</summary>
+                <div>
+                  <p>
+                    I wrote a research skill that helps me choose a method from our open questions
+                    and constraints, then used it to draft the research plan.
+                  </p>
+                  <figure class="figure">
+                    <img
+                      src="assets/paytient/research-plan.webp"
+                      alt="Research plan for member and agent discovery"
+                      loading="lazy"
+                      width="2400"
+                      height="725"
+                    />
+                  </figure>
+                </div>
+              </details>
+            </section>
+
+            <!-- Decision: Most members were going to call, so I moved the agent tool to the front -->
+            <section class="section" id="agents-first">
+              <h2>Most members were going to call, so I moved the agent tool to the front</h2>
+              <div class="decision">
+                <div>
+                  <h3>Constraint</h3>
+                  <p>
+                    I was asked to design both products, and the team assumed most members would pay
+                    on their own.
+                  </p>
+                </div>
+                <div>
+                  <h3>What I did</h3>
+                  <p>
+                    I brought the shadowing data to the product team and proposed designing the
+                    agent tool first.
+                  </p>
+                </div>
+                <div>
+                  <h3>What changed</h3>
+                  <p>The team reprioritized around the tool that would carry most payments.</p>
+                </div>
+              </div>
+              <p class="tradeoff">
+                <strong>The tradeoff:</strong> Member self-serve moved to a later release. Both
+                products share one structure, so the work carried over.
+              </p>
+              <div class="big-stat">
+                <div class="big-stat__number">62%</div>
+                <div>
+                  <p>62% of members called in to pay.</p>
+                  <div
+                    class="split-bar"
+                    role="img"
+                    aria-label="62 percent of members paid by phone through an agent"
+                  >
+                    <div class="split-bar__fill" style="--share: 62%">Called an agent</div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Decision: Modals covered what agents needed, so I pushed for full pages -->
+            <section class="section" id="full-pages">
+              <h2>Modals covered what agents needed, so I pushed for full pages</h2>
+              <p>
+                My own first version used modals, like the rest of Paytient’s internal tools. PMs
+                and engineering had signed off. Two weeks of shadowing changed my mind.
+              </p>
+              <div class="decision">
+                <div>
+                  <h3>Constraint</h3>
+                  <p>Modals were the house pattern: fast to build and already approved.</p>
+                </div>
+                <div>
+                  <h3>What I did</h3>
+                  <p>
+                    I redesigned enrollment and payment as full pages. The amount due stays in view,
+                    and the script agents read aloud sits right above the button.
+                  </p>
+                </div>
+                <div>
+                  <h3>What changed</h3>
+                  <p>
+                    Clients approved the new approach, and another Paytient product added full-page
+                    workflows to its backlog.
+                  </p>
+                </div>
+              </div>
+              <p class="tradeoff">
+                <strong>The tradeoff:</strong> Full pages meant more design work and much more
+                engineering work. To PMs, I argued that frustrating calls put enrollment, and so
+                revenue, at risk. To engineering, I argued that modals would cost more with every
+                new requirement.
+              </p>
+              <figure class="figure video-box">
+                <video
+                  data-loop
+                  muted
+                  playsinline
+                  preload="metadata"
+                  aria-label="First version: taking a payment in a modal"
+                >
+                  <source src="assets/paytient/console-first-modal.mp4" type="video/mp4" />
+                </video>
+                <figcaption>First version: taking a payment in a modal.</figcaption>
+              </figure>
+              <figure class="figure">
+                <img
+                  src="assets/paytient/console-make-payment.webp"
+                  alt="Full-page payment workflow with amount, method, due date and a script to read to the member"
+                  loading="lazy"
+                  width="1490"
+                  height="1040"
+                />
+                <figcaption>
+                  Final version: amount, method, due date and the script to read aloud, all on one
+                  page.
+                </figcaption>
+              </figure>
+              <details class="go-deeper">
+                <summary>Go deeper: what went wrong in the modals</summary>
+                <div>
+                  <figure class="figure">
+                    <img
+                      src="assets/paytient/modal-pain-points.svg"
+                      alt="Pain points of the modal workflow"
+                      loading="lazy"
+                      width="3992"
+                      height="2156"
+                    />
+                    <figcaption>
+                      As legal and client requirements came in, the modals got longer and covered
+                      more of the screen.
+                    </figcaption>
+                  </figure>
+                  <figure class="figure">
+                    <img
+                      src="assets/paytient/modal-vs-page.svg"
+                      alt="Modal workflow compared with the full-page workflow"
+                      loading="lazy"
+                      width="3325"
+                      height="1501"
+                    />
+                  </figure>
+                  <figure class="figure video-box">
+                    <video
+                      data-loop
+                      muted
+                      playsinline
+                      preload="metadata"
+                      aria-label="The first full-page workflow shared with clients"
+                    >
+                      <source src="assets/paytient/console-first-full-page.mp4" type="video/mp4" />
+                    </video>
+                    <figcaption>The first full-page version I shared with clients.</figcaption>
+                  </figure>
+                </div>
+              </details>
+            </section>
+
+            <!-- Decision: Eight equal links became two actions that follow the member -->
+            <section class="section" id="two-actions">
+              <h2>Eight equal links became two actions that follow the member</h2>
+              <div class="decision">
+                <div>
+                  <h3>Constraint</h3>
+                  <p>
+                    Four PMs sent requests through Slack, each as a top priority. I had given every
+                    team a quick link, so the page ranked nothing.
+                  </p>
+                </div>
+                <div>
+                  <h3>What I did</h3>
+                  <p>
+                    I replaced four standups with one design sprint in Jira and ranked every request
+                    in the open, next to client requests and what agents told me.
+                  </p>
+                </div>
+                <div>
+                  <h3>What changed</h3>
+                  <p>
+                    Not enrolled? The page leads with enrollment. Enrolled? It leads with a payment.
+                    The agent sees the next step for the person on the phone.
+                  </p>
+                </div>
+              </div>
+              <p class="tradeoff">
+                <strong>The tradeoff:</strong> Every team gave up its own spot at the top of the
+                page. Ranking the work together made that a shared decision, not mine alone.
+              </p>
+              <div class="compare">
+                <img
+                  src="assets/paytient/console-payments-first.webp"
+                  alt="First version of the payments page with status cards and quick links"
+                  loading="lazy"
+                  width="992"
+                  height="1050"
+                />
+                <div class="compare__after">
+                  <img
+                    src="assets/paytient/console-payments-final.webp"
+                    alt="Final payments page with two actions at the top"
+                    loading="lazy"
+                    width="992"
+                    height="1050"
+                  />
+                </div>
+                <span class="compare__line"></span>
+                <span class="compare__label compare__label--before">First version</span>
+                <span class="compare__label compare__label--after">Final</span>
+                <input
+                  type="range"
+                  min="0"
+                  max="100"
+                  value="50"
+                  aria-label="Drag to compare: First version, Final"
+                />
+              </div>
+              <p class="caption">
+                The payments page. The links gave way to two actions at the top right.
+              </p>
+              <details class="go-deeper">
+                <summary>Go deeper: how four PMs got to one backlog</summary>
+                <div>
+                  <figure class="figure">
+                    <img
+                      src="assets/paytient/slack-requests.webp"
+                      alt="Design requests arriving through Slack"
+                      loading="lazy"
+                      width="2400"
+                      height="1022"
+                    />
+                    <figcaption>Before: requests arrived in Slack.</figcaption>
+                  </figure>
+                  <figure class="figure">
+                    <img
+                      src="assets/paytient/eight-quick-links.webp"
+                      alt="Quick links section with eight equal links"
+                      loading="lazy"
+                      width="2400"
+                      height="1281"
+                    />
+                    <figcaption>The result: eight equal links.</figcaption>
+                  </figure>
+                  <figure class="figure">
+                    <img
+                      src="assets/paytient/jira-backlog.webp"
+                      alt="Shared design backlog in Jira"
+                      loading="lazy"
+                      width="2378"
+                      height="1448"
+                    />
+                    <figcaption>After: one shared sprint, ranked in the open.</figcaption>
+                  </figure>
+                </div>
+              </details>
+            </section>
+
+            <!-- Outcome -->
+            <section class="section" id="outcome">
+              <h2>Payments go through, and almost none are disputed</h2>
+              <div class="metrics metrics--two">
+                <div><b>95%</b> <span>payment success</span></div>
+                <div>
+                  <b>0.08%</b>
+                  <span>of payments disputed, a sign that members know what they agreed to</span>
+                </div>
+              </div>
+              <p class="spaced-text">
+                The work also changed how we build. I documented the design system in markdown,
+                prototyped in our real components, and handed engineers a coded spec panel with
+                annotations in place of static redlines.
+              </p>
+              <figure class="figure video-box">
+                <div class="trim-browser-bar">
+                  <video
+                    data-loop
+                    muted
+                    playsinline
+                    preload="metadata"
+                    aria-label="Coded prototype of the final console"
+                  >
+                    <source src="assets/paytient/console-prototype.mp4" type="video/mp4" />
+                  </video>
+                </div>
+                <figcaption>The final design, handed off as a coded prototype.</figcaption>
+              </figure>
+            </section>
+
+            <!-- What comes next -->
+            <section class="section" id="next-up">
+              <h2>What comes next</h2>
+              <div class="two-columns">
+                <div>
+                  <h3>Now</h3>
+                  <p>
+                    I still own the console, and new requirements go through the shared backlog.
+                  </p>
+                </div>
+                <div>
+                  <h3>Next</h3>
+                  <p>
+                    I’d research how agents bring up autopay on a call, and what would help more
+                    members say yes. Autopay has proven to be the best way to keep members from
+                    falling behind.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Gallery -->
+            <section class="section" id="gallery">
+              <h2>More of the console</h2>
+              <div class="gallery">
+                <figure class="figure">
+                  <img
+                    src="assets/paytient/console-payments-final.webp"
+                    alt="Payments page with schedule, log and saved methods"
+                    loading="lazy"
+                    width="992"
+                    height="1050"
+                  />
+                  <figcaption>Payments: schedule, log and saved methods.</figcaption>
+                </figure>
+                <figure class="figure">
+                  <img
+                    src="assets/paytient/console-claims.webp"
+                    alt="Claims page with out-of-pocket spend"
+                    loading="lazy"
+                    width="1490"
+                    height="900"
+                  />
+                  <figcaption>Claims: out-of-pocket spend and status.</figcaption>
+                </figure>
+                <figure class="figure">
+                  <img
+                    src="assets/paytient/console-humana.webp"
+                    alt="Eligibility and participation page"
+                    loading="lazy"
+                    width="1490"
+                    height="1130"
+                  />
+                  <figcaption>Eligibility and participation.</figcaption>
+                </figure>
+                <figure class="figure">
+                  <img
+                    src="assets/paytient/coded-spec-panel.webp"
+                    alt="Coded spec panel over the member search page"
+                    loading="lazy"
+                    width="2400"
+                    height="1183"
+                  />
+                  <figcaption>The coded spec panel.</figcaption>
+                </figure>
+              </div>
+            </section>
+
+            <!-- Thank you -->
+            <section class="section" id="thanks">
+              <h2>Thank you to my thought partners</h2>
+              <ul class="partner-list">
+                <li>Product managers</li>
+                <li>Engineers</li>
+                <li>Product designers</li>
+                <li>Content strategist</li>
+                <li>Legal and compliance</li>
+                <li>Client partners</li>
+              </ul>
+              <figure class="figure">
+                <img
+                  src="assets/paytient/team.webp"
+                  alt="The Paytient team"
+                  loading="lazy"
+                  width="1350"
+                  height="1011"
+                />
+              </figure>
+            </section>
+            <div class="next-link">
+              <span class="muted">Next case study</span>
+              <a href="paytient-member.html">Paytient member portal →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer page-padding">
+      <div class="container">
+        <p>
+          Blanca Diaz · I design zero-to-one, mission-critical products where money and trust are on
+          the line.
+        </p>
+        <nav aria-label="Contact">
+          <a href="mailto:bdiaz@alumni.stanford.edu">bdiaz@alumni.stanford.edu</a>
+          <a href="https://www.linkedin.com/in/blancainux/" rel="noopener">LinkedIn</a>
+          <a href="assets/blanca-diaz-resume.pdf">Résumé</a>
+        </nav>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
 </html>
