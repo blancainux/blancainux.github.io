@@ -38,14 +38,15 @@
   margin: 0 0 16px;
 }
 
-.home-intro__text img {
+/* The clip of Blanca waving, beside her name. main.js plays it. */
+.wave {
   display: inline-block;
-  width: 28px;
-  height: 28px;
+  width: 48px;
+  height: 48px;
+  margin-block: -6px; /* keeps the line from growing as tall as the clip */
   border-radius: 50%;
   object-fit: cover;
-  object-position: 50% 12%;
-  vertical-align: -7px;
+  vertical-align: middle;
   background: var(--line);
 }
 

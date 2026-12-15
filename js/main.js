@@ -61,6 +61,19 @@ function setUpLoopingVideos() {
   });
 }
 
+// Home: Blanca waves once when the page opens, and again on hover. The clip is
+// about four seconds long, so it stops by itself and needs no pause button.
+function setUpWave() {
+  const wave = document.querySelector('.wave');
+  if (!wave || prefersReducedMotion) return;
+
+  // If the browser refuses to play, the poster image stays in place.
+  const play = () => wave.play().catch(() => {});
+
+  play();
+  wave.addEventListener('mouseenter', play);
+}
+
 // Callouts fade in when their visual scrolls into view.
 function setUpCallouts() {
   const observer = new IntersectionObserver(
@@ -98,5 +111,6 @@ function setUpSectionNav() {
 document.documentElement.classList.add('has-js'); // lets CSS hide callouts until they fade in
 setUpCompareSliders();
 setUpLoopingVideos();
+setUpWave();
 setUpCallouts();
 setUpSectionNav();

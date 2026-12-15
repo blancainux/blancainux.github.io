@@ -29,7 +29,7 @@ css/home.css             Home only
 css/case-study.css       Case studies and the program overview
 css/about.css            About only
 
-js/main.js               Before/after sliders, video pause buttons, callout fade, side list highlight
+js/main.js               Before/after sliders, video pause buttons, home page wave, callout fade, side list highlight
 
 assets/<project>/        Images and videos, one folder per project
 assets/blanca-diaz-resume.pdf
