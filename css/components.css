@@ -164,6 +164,7 @@
   border: 0;
   cursor: pointer;
   background: rgba(0, 0, 0, 0.55);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.4); /* visible on black device frames */
   color: #fff;
   display: grid;
   place-items: center;

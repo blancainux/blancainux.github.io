@@ -29,6 +29,7 @@
 }
 .theme-paytient-member {
   --field: linear-gradient(160deg, #2f7fc0, #0d3c66);
+  --lead-opacity: 1;
 }
 .theme-color {
   --field: linear-gradient(160deg, #6a50b8, #2c1f57);
@@ -70,10 +71,17 @@ h3 {
   letter-spacing: -0.02em;
   line-height: 1.1;
   margin: 0;
+  text-wrap: balance;
 }
 
 p {
   margin: 0 0 14px;
+}
+
+p,
+li,
+figcaption {
+  text-wrap: pretty;
 }
 
 a {

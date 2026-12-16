@@ -125,7 +125,6 @@
   top: 32px;
   align-self: start;
   display: grid;
-  gap: 2px;
   font-size: 14px;
 }
 
@@ -152,28 +151,26 @@
 }
 
 .section {
-  padding-block: 40px;
-  border-top: 1px solid var(--line);
+  padding-block: 52px;
 }
 
 .section:first-child {
-  border: 0;
   padding-top: 0;
 }
 
 .section h2 {
-  font-size: clamp(26px, 3vw, 36px);
+  font-size: clamp(27px, 3vw, 38px);
   max-width: 26ch;
-  margin-bottom: 14px;
+  margin-bottom: 20px;
 }
 
 .section h3 {
   font-size: 19px;
-  margin: 26px 0 10px;
+  margin: 40px 0 14px;
 }
 
 .section > p {
-  max-width: 66ch;
+  max-width: 56ch;
 }
 
 /* ---------- Figures ---------- */
@@ -183,7 +180,7 @@ figure {
 }
 
 .figure {
-  margin-top: 22px;
+  margin-top: 32px;
 }
 
 .figure img,
@@ -201,7 +198,7 @@ figure {
 .figure figcaption {
   font-size: 14px;
   color: var(--muted);
-  margin-top: 8px;
+  margin-top: 12px;
 }
 
 .figure .monitor {
@@ -215,11 +212,11 @@ figure {
 .caption {
   font-size: 14px;
   color: var(--muted);
-  margin: 8px 0 0;
+  margin: 12px 0 0;
 }
 
 .spaced-text {
-  margin-top: 24px;
+  margin-top: 32px;
 }
 
 .trim-browser-bar {
@@ -242,12 +239,12 @@ figure {
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 14px;
-  padding: 24px;
+  padding: clamp(20px, 3vw, 32px);
 }
 
 .short-version > p {
   font-size: 19px;
-  max-width: 62ch;
+  max-width: 54ch;
   margin: 0;
 }
 
@@ -259,10 +256,10 @@ figure {
 .metrics {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-  margin-top: 18px;
-  border-top: 2px solid var(--ink);
-  padding-top: 14px;
+  gap: 24px;
+  margin-top: 28px;
+  border-top: 1px solid var(--ink);
+  padding-top: 20px;
 }
 
 .metrics--two {
@@ -271,14 +268,20 @@ figure {
 
 .metrics b {
   display: block;
-  font: 500 clamp(28px, 4vw, 44px)/1 var(--mono);
+  font-size: clamp(30px, 4vw, 44px);
+  font-weight: 600;
+  line-height: 1;
   letter-spacing: -0.03em;
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 
 .metrics span {
-  font-size: 14px;
+  display: block;
+  font-size: 15px;
+  line-height: 1.4;
   color: var(--muted);
+  max-width: 36ch;
+  text-wrap: pretty;
 }
 
 @media (max-width: 520px) {
@@ -290,29 +293,34 @@ figure {
 
 .section .key-calls-title {
   font-size: 22px;
-  margin: 36px 0 0;
+  margin: 56px 0 0;
 }
 
 .key-calls {
   list-style: none;
   counter-reset: c;
-  margin: 12px 0 0;
+  margin: 16px 0 0;
   padding: 0;
-  border-top: 2px solid var(--ink);
+  border-top: 1px solid var(--ink);
 }
 
 .key-calls li {
   counter-increment: c;
   display: grid;
   grid-template-columns: 32px minmax(0, 1fr);
-  padding: 14px 0;
+  padding: 18px 0;
   border-bottom: 1px solid var(--line);
+}
+
+.key-calls li:last-child {
+  border-bottom: 0;
 }
 
 .key-calls li::before {
   content: counter(c);
   color: var(--accent);
-  font: 500 17px/1.6 var(--mono);
+  font-weight: 600;
+  font-size: 18px;
   grid-row: span 2;
 }
 
@@ -339,8 +347,8 @@ figure {
 .partner-portraits {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-  margin-top: 18px;
+  gap: 24px;
+  margin-top: 28px;
 }
 
 .partner-portraits img {
@@ -387,27 +395,28 @@ figure {
 
 .timeline {
   list-style: none;
-  margin: 22px 0 0;
+  margin: 40px 0 0;
   padding: 0;
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 12px;
+  gap: 16px;
 }
 
 .timeline li {
-  border-top: 2px solid var(--ink);
-  padding-top: 14px;
+  border-top: 1px solid var(--ink);
+  padding-top: 16px;
   position: relative;
-  font-size: 14px;
+  font-size: 15px;
+  line-height: 1.45;
 }
 
 .timeline li::before {
   content: '';
   position: absolute;
-  top: -7px;
+  top: -6px;
   left: 0;
-  width: 12px;
-  height: 12px;
+  width: 11px;
+  height: 11px;
   border-radius: 50%;
   background: var(--accent);
 }
@@ -429,59 +438,46 @@ figure {
   }
   .timeline li {
     border-top: 0;
-    border-left: 2px solid var(--ink);
-    padding: 0 0 16px 18px;
+    border-left: 1px solid var(--ink);
+    padding: 0 0 20px 20px;
   }
   .timeline li::before {
     top: 5px;
-    left: -7px;
+    left: -6px;
   }
 }
 
-/* ---------- Constraint cards ---------- */
+/* ---------- Constraints: open columns, no boxes ---------- */
 
-.cards {
+.points {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
-  gap: 14px;
-  margin-top: 18px;
+  gap: 28px 36px;
+  margin-top: 28px;
 }
 
-.cards > div {
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 18px;
-}
-
-.cards .card-number {
-  display: grid;
-  place-items: center;
-  width: 24px;
-  height: 24px;
-  border-radius: 50%;
-  background: var(--accent-fill);
-  color: #fff;
-  font: 500 12px var(--mono);
-  margin-bottom: 10px;
-}
-
-.cards h3 {
-  font-size: 17px;
+.points h3 {
+  font-size: 18px;
   margin: 0 0 8px;
   line-height: 1.3;
 }
 
-.cards p {
-  font-size: 15px;
+.points p {
+  font-size: 16px;
+  line-height: 1.55;
   color: var(--muted);
   margin: 0;
 }
 
-.cards img {
-  margin-bottom: 12px;
-  max-height: 140px;
-  width: auto;
+.points img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px;
+  margin-bottom: 16px;
 }
 
 /* ---------- Research ---------- */
@@ -489,21 +485,31 @@ figure {
 .research-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-  border-top: 2px solid var(--ink);
-  padding-top: 12px;
-  margin-top: 18px;
+  gap: 24px 36px;
+  border-top: 1px solid var(--ink);
+  padding-top: 18px;
+  margin-top: 28px;
 }
 
 .research-grid h3 {
   font-size: 16px;
-  margin: 0 0 6px;
+  margin: 0 0 10px;
 }
 
 .research-grid ul {
   margin: 0;
   padding-left: 18px;
-  font-size: 15px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.research-grid li + li,
+.personas li + li {
+  margin-top: 6px;
+}
+
+.research-grid + p {
+  margin-top: 28px;
 }
 
 @media (max-width: 700px) {
@@ -522,7 +528,7 @@ figure {
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 14px;
-  padding: 18px;
+  padding: 24px;
 }
 
 .section .personas h3 {
@@ -538,14 +544,16 @@ figure {
 .personas ul {
   margin: 0;
   padding-left: 18px;
-  font-size: 15px;
+  font-size: 16px;
+  line-height: 1.5;
 }
 
 .findings-table {
   width: 100%;
   border-collapse: collapse;
   font-size: 16px;
-  border-top: 2px solid var(--ink);
+  line-height: 1.5;
+  border-top: 1px solid var(--ink);
 }
 
 .findings-table th {
@@ -558,7 +566,7 @@ figure {
 .findings-table td {
   width: 50%;
   vertical-align: top;
-  padding: 10px 16px 10px 0;
+  padding: 13px 24px 13px 0;
   border-bottom: 1px solid var(--line);
 }
 
@@ -571,18 +579,20 @@ figure {
 .decision {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  border-top: 2px solid var(--ink);
-  margin: 18px 0 0;
+  gap: 0 36px;
+  border-top: 1px solid var(--ink);
+  margin: 28px 0 0;
 }
 
 .decision div {
-  padding: 12px 18px 12px 0;
-  font-size: 15px;
+  padding: 18px 0 22px;
+  font-size: 16px;
+  line-height: 1.55;
 }
 
 .section .decision h3 {
   font-size: 16px;
-  margin: 0 0 4px;
+  margin: 0 0 8px;
   letter-spacing: -0.01em;
 }
 
@@ -594,11 +604,12 @@ figure {
   margin: 0;
 }
 
-.tradeoff {
-  max-width: 66ch;
-  margin: 14px 0 0;
-  padding-left: 16px;
-  border-left: 2px solid var(--accent);
+/* The tradeoff closes the decision above it: full-width rule, readable text. */
+.section > .tradeoff {
+  max-width: none;
+  margin: 0;
+  padding: 18px max(0px, 100% - 56ch) 0 0;
+  border-top: 1px solid var(--line);
 }
 
 @media (max-width: 700px) {
@@ -606,7 +617,10 @@ figure {
     grid-template-columns: 1fr;
   }
   .decision div {
-    border-bottom: 1px solid var(--line);
+    padding-bottom: 18px;
+  }
+  .decision div + div {
+    border-top: 1px solid var(--line);
   }
 }
 
@@ -618,13 +632,15 @@ figure {
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 14px;
-  padding: 24px;
-  margin-top: 18px;
+  padding: clamp(20px, 3vw, 32px);
+  margin-top: 32px;
 }
 
 .big-stat .big-stat__number {
-  font: 500 clamp(64px, 10vw, 120px)/0.9 var(--mono);
-  letter-spacing: -0.05em;
+  font-size: clamp(64px, 10vw, 120px);
+  font-weight: 600;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
   color: var(--accent);
 }
 
@@ -669,6 +685,7 @@ figure {
   aspect-ratio: auto;
   border-bottom: 6px solid #111;
   border-radius: 30px;
+  box-shadow: 0 0 0 1px var(--line); /* keeps the outline visible in dark mode */
 }
 
 .annotated-phone .phone img {
@@ -696,13 +713,18 @@ figure {
 .action-screens {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 14px;
+  grid-template-rows: auto 1fr;
+  gap: 24px 20px;
+  margin-top: 32px;
 }
 
 .action-screens .figure:last-child {
   grid-column: 2;
   grid-row: 1 / 3;
-  margin-top: 22px;
+}
+
+.action-screens .figure {
+  margin: 0;
 }
 
 @media (max-width: 640px) {
@@ -728,8 +750,7 @@ figure {
 /* ---------- Go deeper panels ---------- */
 
 .go-deeper {
-  margin-top: 20px;
-  border-top: 1px solid var(--line);
+  margin-top: 24px;
 }
 
 .go-deeper summary {
@@ -770,14 +791,17 @@ figure {
   max-width: 66ch;
 }
 
-/* ---------- Before and after slider ---------- */
+/* ---------- Before and after slider ----------
+   The labels sit in a bar above the screens, so they never cover the work. */
 
 .compare {
+  --bar: 40px;
   position: relative;
-  margin-top: 22px;
+  margin-top: 32px;
+  padding-top: var(--bar);
   border-radius: 12px;
   overflow: hidden;
-  background: #fff;
+  background: var(--card);
   border: 1px solid var(--line);
   user-select: none;
 }
@@ -788,7 +812,7 @@ figure {
 
 .compare__after {
   position: absolute;
-  inset: 0;
+  inset: var(--bar) 0 0;
   clip-path: inset(0 0 0 var(--pos, 50%));
 }
 
@@ -800,7 +824,7 @@ figure {
 
 .compare__line {
   position: absolute;
-  top: 0;
+  top: var(--bar);
   bottom: 0;
   left: var(--pos, 50%);
   width: 2px;
@@ -834,21 +858,19 @@ figure {
 
 .compare__label {
   position: absolute;
-  top: 10px;
-  padding: 3px 10px;
-  border-radius: 99px;
-  background: rgba(20, 20, 20, 0.8);
-  color: #fff;
-  font: 500 12px var(--mono);
+  top: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: var(--bar);
   pointer-events: none;
 }
 
 .compare__label--before {
-  left: 10px;
+  left: 16px;
 }
 
 .compare__label--after {
-  right: 10px;
+  right: 16px;
 }
 
 .compare:has(input:focus-visible) {
@@ -860,13 +882,30 @@ figure {
   max-width: 620px;
 }
 
+/* Hides the white strip saved into the bottom of the claim page screens. */
+.compare--trim img,
+.compare--trim .compare__after img {
+  height: auto;
+  aspect-ratio: 2052 / 1094;
+  object-fit: cover;
+  object-position: top;
+}
+
 /* ---------- Outcome, next steps and gallery ---------- */
 
 .two-columns {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 24px;
-  margin-top: 18px;
+  gap: 28px 36px;
+  margin-top: 28px;
+}
+
+.section .two-columns h3 {
+  margin: 0 0 8px;
+}
+
+.two-columns p {
+  margin: 0;
 }
 
 @media (max-width: 640px) {
@@ -876,26 +915,27 @@ figure {
 }
 
 .pull-quote {
-  font-size: clamp(20px, 2.2vw, 26px);
-  line-height: 1.35;
-  letter-spacing: -0.01em;
-  max-width: 36ch;
-  border-left: 2px solid var(--accent);
-  padding-left: 18px;
-  margin: 24px 0 0;
+  font-size: clamp(22px, 2.6vw, 30px);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  max-width: 32ch;
+  margin: 48px 0 0;
 }
 
 .pull-quote cite {
   display: block;
-  font: 14px var(--mono);
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0;
   color: var(--muted);
-  margin-top: 10px;
+  margin-top: 14px;
   font-style: normal;
 }
 
 .button {
   display: inline-block;
-  margin-top: 16px;
+  margin-top: 28px;
   text-decoration: none;
   border: 1px solid var(--ink);
   border-radius: 99px;
@@ -914,8 +954,8 @@ figure {
   align-items: center;
   gap: 16px;
   flex-wrap: wrap;
-  border-top: 2px solid var(--ink);
-  padding: 22px 0;
+  border-top: 1px solid var(--ink);
+  padding: 28px 0;
   margin-top: 24px;
 }
 
@@ -936,13 +976,19 @@ figure {
   column-gap: 20px;
 }
 
-.gallery .figure {
-  break-inside: avoid;
-  margin: 0 0 20px;
+.gallery {
+  margin-top: 28px;
 }
 
+.gallery .figure {
+  break-inside: avoid;
+  margin: 0 0 28px;
+}
+
+/* Phone screens sit centred on a tile, so they fill the column like the rest. */
 .gallery .figure--tall img {
-  max-width: 240px;
+  padding: 28px calc(50% - 120px);
+  background: var(--card);
 }
 
 @media (max-width: 640px) {
