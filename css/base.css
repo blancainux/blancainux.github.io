@@ -17,9 +17,14 @@
 
 /* ---------- Project colour themes ---------- */
 
-/* Set --field on any hero or project tile with one of these classes. */
+/* Each class sets the background of a hero or project tile. Hero text is white
+   unless the theme also sets --field-text. */
 .theme-paytient {
   --field: linear-gradient(160deg, #0b6fba, #06345a);
+}
+.theme-paytient-console {
+  --field: #5c9a1b;
+  --field-text: #141414; /* white is too faint on this green: 3.4 to 1 */
 }
 .theme-paytient-member {
   --field: linear-gradient(160deg, #2f7fc0, #0d3c66);
