@@ -112,9 +112,12 @@
 /* ---------- Project list ---------- */
 
 .project-list {
+  padding: 40px 0 110px;
+}
+
+.project-deck {
   display: grid;
   gap: 56px;
-  padding: 40px 0 110px;
 }
 
 .project-list .project-visual {
@@ -190,5 +193,80 @@
     display: inline;
     font-size: 18px;
     margin: 0;
+  }
+}
+
+/* ---------- Project deck ----------
+   main.js adds .is-deck to the project list, unless the visitor prefers reduced
+   motion or the window is very short. Without it, the projects are a plain list.
+
+   main.js sets these on each card as the page scrolls:
+     --depth  how far back in the stack: 0 is the front card, 1 is the next one
+     --exit   how far the card has dropped out of the way, from 0 to 1 */
+
+.project-list.is-deck {
+  --visual-width: min(100%, (100svh - 380px) * 1.6);
+  --lean: 14deg; /* how far the cards behind tip back */
+  --slant: -3deg; /* how far they turn */
+  --peek: 44px; /* how much of each card shows above the one in front */
+  height: calc(100svh + (var(--cards) - 1) * 75svh);
+  padding: 0;
+}
+
+.is-deck .project-deck {
+  position: sticky;
+  top: 0;
+  display: block;
+  height: 100svh;
+  overflow: visible clip;
+  perspective: 1400px;
+}
+
+.is-deck .project-card {
+  --tilt: min(var(--depth), 1);
+  position: absolute;
+  inset: 200px 0 auto;
+  width: var(--visual-width);
+  margin-inline: auto;
+  transform-origin: 50% 0;
+  transform: translateY(calc(var(--depth) * var(--peek) * -1 + var(--exit) * 95svh))
+    scale(calc(1 - var(--depth) * 0.07))
+    rotateX(calc(var(--tilt) * var(--lean) - var(--exit) * 20deg))
+    rotateZ(calc(var(--tilt) * var(--slant) - var(--exit) * var(--slant)));
+}
+
+.is-deck .project-visual {
+  aspect-ratio: 16 / 10;
+  box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.18);
+}
+
+.is-deck .phone {
+  width: 29%;
+}
+
+/* The text and pause button belong to the front card only. */
+.is-deck .project-summary {
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 0.25s,
+    transform 0.25s;
+}
+
+.is-deck .is-front .project-summary {
+  opacity: 1;
+  transform: none;
+}
+
+.is-deck .project-card:not(.is-front) .video-toggle {
+  visibility: hidden;
+}
+
+@media (max-width: 860px) {
+  .project-list.is-deck {
+    --peek: 28px;
+  }
+  .is-deck .project-card {
+    top: 24svh;
   }
 }

@@ -29,7 +29,7 @@ css/home.css             Home only
 css/case-study.css       Case studies and the program overview
 css/about.css            About only
 
-js/main.js               Before/after sliders, video pause buttons, home page wave, callout fade, side list highlight
+js/main.js               Before/after sliders, video pause buttons, home page wave and card stack, callout fade, side list highlight
 
 assets/<project>/        Images and videos, one folder per project
 assets/blanca-diaz-resume.pdf
@@ -59,6 +59,8 @@ assets/blanca-diaz-resume.pdf
   same size.
 - **Looping video:** put `<video data-loop>` inside a `.video-box`. The script adds the pause button.
 - **Callout:** a `.callout` inside `.hero-visual`. The inline `left`, `right` and `top` values pin it to the picture.
+- **Home page card stack:** the angle, turn and spacing are `--lean`, `--slant` and `--peek` in `css/home.css`. Each
+  project is still a normal `.project-card`, so adding one needs no script changes.
 - **Extra depth:** a `<details class="go-deeper">` panel.
 
 ## Case study structure

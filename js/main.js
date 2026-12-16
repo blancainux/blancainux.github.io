@@ -74,6 +74,72 @@ function setUpWave() {
   wave.addEventListener('mouseenter', play);
 }
 
+// Home: the projects are a stack of cards. Scrolling drops the front card out of
+// the way and brings the next one forward. This only works out each card's
+// position; css/home.css decides what that looks like.
+function setUpProjectDeck() {
+  const list = document.querySelector('.project-list');
+  if (!list) return;
+
+  const deck = list.querySelector('.project-deck');
+  const cards = [...deck.querySelectorAll('.project-card')];
+  const canStack = window.matchMedia(
+    '(prefers-reduced-motion: no-preference) and (min-height: 600px)',
+  );
+  list.style.setProperty('--cards', cards.length);
+
+  const listTop = () => list.getBoundingClientRect().top + window.scrollY;
+  const scrollPerCard = () => (list.offsetHeight - deck.offsetHeight) / (cards.length - 1);
+
+  // Each card rests at the front for a while, then moves during the middle of
+  // its stretch of scrolling.
+  const withRest = (progress) => {
+    const card = Math.floor(progress);
+    const moved = Math.min(Math.max((progress - card - 0.3) / 0.4, 0), 1);
+    return card + moved * moved * (3 - 2 * moved);
+  };
+
+  function update() {
+    if (!canStack.matches) return;
+    const scrolled = (window.scrollY - listTop()) / scrollPerCard();
+    const position = withRest(Math.min(Math.max(scrolled, 0), cards.length - 1));
+    cards.forEach((card, index) => {
+      const distance = index - position;
+      card.style.setProperty('--depth', Math.max(distance, 0));
+      card.style.setProperty('--exit', Math.min(Math.max(-distance, 0), 1));
+      card.style.zIndex = cards.length - index;
+      card.classList.toggle('is-front', Math.abs(distance) < 0.4);
+    });
+  }
+
+  function bringForward(index) {
+    window.scrollTo({ top: listTop() + index * scrollPerCard(), behavior: 'smooth' });
+  }
+
+  cards.forEach((card, index) => {
+    // Clicking a card in the back brings it forward. Keyboard clicks have no
+    // detail, and always open the project.
+    card.addEventListener('click', (event) => {
+      if (!canStack.matches || event.detail === 0 || card.classList.contains('is-front')) return;
+      event.preventDefault();
+      bringForward(index);
+    });
+    card.addEventListener('focus', () => {
+      if (canStack.matches && card.matches(':focus-visible')) bringForward(index);
+    });
+  });
+
+  function chooseLayout() {
+    list.classList.toggle('is-deck', canStack.matches);
+    update();
+  }
+
+  canStack.addEventListener('change', chooseLayout);
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  chooseLayout();
+}
+
 // Callouts fade in when their visual scrolls into view.
 function setUpCallouts() {
   const observer = new IntersectionObserver(
@@ -112,5 +178,6 @@ document.documentElement.classList.add('has-js'); // lets CSS hide callouts unti
 setUpCompareSliders();
 setUpLoopingVideos();
 setUpWave();
+setUpProjectDeck();
 setUpCallouts();
 setUpSectionNav();
