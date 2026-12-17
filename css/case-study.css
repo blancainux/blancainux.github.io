@@ -648,6 +648,129 @@ figure {
   }
 }
 
+/* Two journeys side by side. Each row belongs to a team, which sets --team
+   (text and borders) and --team-fill (behind white text). */
+.journey-map {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+.journey-map th,
+.journey-map td {
+  padding: 6px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.journey-map th:first-child {
+  width: 120px;
+  padding-left: 0;
+}
+
+.journey-map th:last-child,
+.journey-map td:last-child {
+  padding-right: 0;
+}
+
+.journey-map thead th {
+  padding-bottom: 10px;
+  font-weight: 600;
+}
+
+.journey-map .journey-map__divider {
+  padding: 28px 0 10px;
+  font-weight: 600;
+}
+
+.team-growth {
+  --team: var(--accent);
+  --team-fill: var(--accent-fill);
+}
+
+.team-accounts {
+  --team: light-dark(#76600f, #d3bd6c);
+  --team-fill: light-dark(#76600f, #7d681c);
+}
+
+.team-payments {
+  --team: light-dark(#2b6391, #93bbdc);
+  --team-fill: light-dark(#2b6391, #386f9d);
+}
+
+.team-claims {
+  --team: light-dark(#8a3d5c, #dba0b8);
+  --team-fill: light-dark(#8a3d5c, #98496a);
+}
+
+.team-tag {
+  display: block;
+  padding: 11px 0;
+  font-weight: 600;
+  color: var(--team);
+}
+
+.steps {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.steps li {
+  position: relative;
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--team);
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* The line that joins a step to the one above it. */
+.steps li + li::before {
+  content: '';
+  position: absolute;
+  bottom: calc(100% + 1px);
+  left: 50%;
+  height: 12px;
+  border-left: 2px solid var(--team);
+}
+
+.steps--shared li {
+  border-color: var(--team-fill);
+  background: var(--team-fill);
+  color: #fff;
+  font-weight: 500;
+}
+
+.steps--start li {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--bg);
+}
+
+@media (max-width: 700px) {
+  .journey-map {
+    font-size: 14px;
+  }
+
+  .journey-map th,
+  .journey-map td {
+    padding: 4px;
+  }
+
+  .journey-map th:first-child {
+    width: 72px;
+  }
+
+  .steps li {
+    padding: 9px 6px;
+  }
+}
+
 /* A percentage, with a row of ten people filled in to match. */
 .people-stat {
   display: grid;
