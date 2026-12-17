@@ -640,18 +640,8 @@ figure {
   border-top: 1px solid var(--ink);
 }
 
-.decision--stacked .figure,
-.decision--stacked .image-placeholder {
+.decision--stacked .figure {
   margin-top: 24px;
-}
-
-.image-placeholder {
-  display: grid;
-  place-items: center;
-  aspect-ratio: 1490 / 1040;
-  border: 2px dashed var(--line);
-  border-radius: 12px;
-  color: var(--muted);
 }
 
 /* The tradeoff closes the decision above it: full-width rule, readable text. */

@@ -489,7 +489,7 @@
               <h2>Challenge #2: Modals covered what agents needed, so I pushed for full pages</h2>
               <p>
                 My own first version used modals, like the rest of Paytient’s internal tools. PMs
-                and engineering had signed off. Two weeks of shadowing changed my mind.
+                and engineering had signed off. Two shadowing sessions changed my mind.
               </p>
               <div class="decision decision--stacked">
                 <div>
@@ -511,11 +511,22 @@
                 <div>
                   <h3>Obstacle</h3>
                   <p>
-                    Two weeks after my first designs, shadowing showed the modal hid what agents
-                    needed, and grew with every legal requirement.
+                    Two weeks after my first designs, two shadowing sessions showed that the modal
+                    hid what agents needed, and it grew with every legal requirement.
                   </p>
-                  <!-- TODO before publishing: replace this box with Blanca's modal image. -->
-                  <div class="image-placeholder">Modal image goes here</div>
+                  <figure class="figure">
+                    <img
+                      src="assets/paytient/console-enroll-modal.webp"
+                      alt="Enrollment modal filled with a long script, legal terms and a form, covering the member’s account behind it"
+                      loading="lazy"
+                      width="2400"
+                      height="1809"
+                    />
+                    <figcaption>
+                      Enrolling a member: the script and legal terms filled the modal and covered
+                      the member’s account.
+                    </figcaption>
+                  </figure>
                 </div>
                 <div>
                   <h3>What I changed</h3>
@@ -527,66 +538,28 @@
                     around cost: clients and legal kept adding requirements to every workflow, and
                     modals would get harder and more expensive to maintain.
                   </p>
-                  <figure class="figure">
-                    <img
-                      src="assets/paytient/console-make-payment.webp"
-                      alt="Full-page payment workflow with amount, method, due date and a script to read to the member"
-                      loading="lazy"
-                      width="1490"
-                      height="1040"
-                    />
-                    <figcaption>
-                      Final version: amount, method, due date and the script to read aloud, all on
-                      one page.
-                    </figcaption>
-                  </figure>
-                </div>
-              </div>
-              <p class="tradeoff">
-                <strong>The tradeoff:</strong> Full pages meant more design work and much more
-                engineering work. To PMs, I argued that frustrating calls put enrollment, and so
-                revenue, at risk. To engineering, I argued that modals would cost more with every
-                new requirement.
-              </p>
-              <details class="go-deeper">
-                <summary>Go deeper: what went wrong in the modals</summary>
-                <div>
-                  <figure class="figure">
-                    <img
-                      src="assets/paytient/modal-pain-points.svg"
-                      alt="Pain points of the modal workflow"
-                      loading="lazy"
-                      width="3992"
-                      height="2156"
-                    />
-                    <figcaption>
-                      As legal and client requirements came in, the modals got longer and covered
-                      more of the screen.
-                    </figcaption>
-                  </figure>
-                  <figure class="figure">
-                    <img
-                      src="assets/paytient/modal-vs-page.svg"
-                      alt="Modal workflow compared with the full-page workflow"
-                      loading="lazy"
-                      width="3325"
-                      height="1501"
-                    />
-                  </figure>
                   <figure class="figure video-box">
                     <video
                       data-loop
                       muted
                       playsinline
                       preload="metadata"
-                      aria-label="The first full-page workflow shared with clients"
+                      aria-label="Taking a payment on a full page"
                     >
                       <source src="assets/paytient/console-first-full-page.mp4" type="video/mp4" />
                     </video>
-                    <figcaption>The first full-page version I shared with clients.</figcaption>
+                    <figcaption>
+                      Full-page version: amount, method, due date and the script to read aloud, all
+                      on one page.
+                    </figcaption>
                   </figure>
                 </div>
-              </details>
+              </div>
+              <p class="tradeoff">
+                <strong>The tradeoff:</strong> Full pages meant more design work and much more
+                engineering work up front. It paid off: clients approved the new approach, and
+                another Paytient product added full-page workflows to its backlog.
+              </p>
             </section>
 
             <!-- Challenge 3: Eight equal links became two actions that follow the member -->
