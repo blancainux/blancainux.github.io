@@ -138,7 +138,7 @@ video {
   z-index: 20;
   display: flex;
   gap: 4px;
-  padding: 0 8px;
+  padding: 6px;
   border-radius: 32px;
   background: light-dark(rgba(255, 255, 255, 0.75), rgba(44, 44, 42, 0.8));
   backdrop-filter: blur(12px);
@@ -147,16 +147,22 @@ video {
 }
 
 .site-nav a {
-  padding: 16px;
+  padding: 10px 20px;
+  border-radius: 32px;
   font-size: 17px;
   font-weight: 500;
   text-decoration: none;
+  transition: background-color 0.15s;
 }
 
-.site-nav a:hover,
+.site-nav a:hover {
+  background: light-dark(rgba(0, 0, 0, 0.06), rgba(255, 255, 255, 0.1));
+}
+
+/* The current page shows as a filled pill. */
 .site-nav a[aria-current='page'] {
-  text-decoration: underline;
-  text-underline-offset: 6px;
+  background: var(--ink);
+  color: var(--bg);
 }
 
 @media (max-width: 860px) {
@@ -166,7 +172,7 @@ video {
     bottom: 16px;
   }
   .site-nav a {
-    padding: 14px 16px;
+    padding: 10px 18px;
   }
 }
 
