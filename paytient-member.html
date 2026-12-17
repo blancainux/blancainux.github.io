@@ -253,39 +253,33 @@
                     that drive the interactive components. Layout, content and interaction stay the
                     same for every plan.
                   </p>
-                  <figure class="figure">
-                    <div
-                      class="ds-demo"
-                      role="img"
-                      aria-label="The same M3P button in each client’s 600 brand color: CarePlus blue #0062A6, Express Scripts teal #035C67 and Humana purple #612166."
-                    >
-                      <div class="ds-demo__item">
-                        <span class="ds-button ds-button--m3p" style="--brand: #0062a6"
-                          ><svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M4 12.5l5 5L20 6.5" /></svg
-                          >Button label<svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M4 12.5l5 5L20 6.5" /></svg
-                        ></span>
-                        <p><b>CarePlus</b> 600 · #0062A6</p>
-                      </div>
-                      <div class="ds-demo__item">
-                        <span class="ds-button ds-button--m3p" style="--brand: #035c67"
-                          ><svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M4 12.5l5 5L20 6.5" /></svg
-                          >Button label<svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M4 12.5l5 5L20 6.5" /></svg
-                        ></span>
-                        <p><b>Express Scripts</b> 600 · #035C67</p>
-                      </div>
-                      <div class="ds-demo__item">
-                        <span class="ds-button ds-button--m3p" style="--brand: #612166"
-                          ><svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M4 12.5l5 5L20 6.5" /></svg
-                          >Button label<svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M4 12.5l5 5L20 6.5" /></svg
-                        ></span>
-                        <p><b>Humana</b> 600 · #612166</p>
-                      </div>
+                  <figure class="figure ds-switch">
+                    <fieldset>
+                      <legend>Pick a client</legend>
+                      <label
+                        ><input type="radio" name="client" value="humana" checked /> Humana</label
+                      >
+                      <label><input type="radio" name="client" value="careplus" /> CarePlus</label>
+                      <label
+                        ><input type="radio" name="client" value="express" /> Express Scripts</label
+                      >
+                    </fieldset>
+                    <div class="ds-switch__stage">
+                      <span class="ds-button ds-button--m3p"
+                        ><svg viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M4 12.5l5 5L20 6.5" /></svg
+                        >Button label<svg viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M4 12.5l5 5L20 6.5" /></svg
+                      ></span>
+                      <p class="ds-switch__token" data-client="humana">
+                        <b>Humana</b> <code>brand-600</code> · <code>#612166</code>
+                      </p>
+                      <p class="ds-switch__token" data-client="careplus">
+                        <b>CarePlus</b> <code>brand-600</code> · <code>#0062A6</code>
+                      </p>
+                      <p class="ds-switch__token" data-client="express">
+                        <b>Express Scripts</b> <code>brand-600</code> · <code>#035C67</code>
+                      </p>
                     </div>
                     <figcaption>
                       One button, three brands. Only the color token changes, and white text passes

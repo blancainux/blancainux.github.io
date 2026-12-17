@@ -1270,11 +1270,7 @@ figure {
   align-items: flex-end;
   justify-content: center;
   gap: 40px 56px;
-  padding: 48px 24px 40px;
-  border-radius: 12px;
-  border: 1px solid var(--line);
-  background: #fff;
-  color: #1d1d1b;
+  padding: 24px 0;
 }
 
 .ds-demo__item {
@@ -1287,14 +1283,14 @@ figure {
 .ds-demo__item p {
   margin: 0;
   font-size: 14px;
-  color: #5c5c58;
+  color: var(--muted);
   text-align: center;
 }
 
 .ds-demo__item b {
   display: block;
   font-weight: 600;
-  color: #1d1d1b;
+  color: var(--ink);
 }
 
 .ds-button {
@@ -1305,6 +1301,7 @@ figure {
   color: #fff;
   font-weight: 600;
   white-space: nowrap;
+  transition: background-color 0.25s;
 }
 
 .ds-button svg {
@@ -1347,4 +1344,84 @@ figure {
   inset: 20px 24px;
   border: 1px dashed rgba(255, 255, 255, 0.7);
   pointer-events: none;
+}
+
+/* Client switcher: radio buttons pick the brand color, with no JavaScript. */
+.ds-switch fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.ds-switch legend {
+  width: 100%;
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.ds-switch label {
+  padding: 8px 16px;
+  border-radius: 32px;
+  border: 1px solid var(--line);
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.ds-switch input {
+  position: absolute;
+  opacity: 0;
+}
+
+.ds-switch label:has(input:checked) {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg);
+}
+
+.ds-switch label:has(input:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.ds-switch__stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 32px 0 8px;
+  --brand: #612166;
+}
+
+.ds-switch:has([value='careplus']:checked) .ds-switch__stage {
+  --brand: #0062a6;
+}
+
+.ds-switch:has([value='express']:checked) .ds-switch__stage {
+  --brand: #035c67;
+}
+
+.ds-switch__token {
+  display: none;
+  margin: 0;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.ds-switch__token b {
+  color: var(--ink);
+  font-weight: 600;
+  margin-right: 4px;
+}
+
+.ds-switch:has([value='humana']:checked) [data-client='humana'],
+.ds-switch:has([value='careplus']:checked) [data-client='careplus'],
+.ds-switch:has([value='express']:checked) [data-client='express'] {
+  display: block;
 }
