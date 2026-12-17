@@ -248,6 +248,14 @@ figure {
   margin: 0;
 }
 
+/* The same block without the card, straight on the page background. */
+.short-version--plain {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+}
+
 .section .short-version h2 {
   font-size: 22px;
   margin-bottom: 8px;
