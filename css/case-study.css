@@ -1067,6 +1067,37 @@ figure {
   max-width: 620px;
 }
 
+/* Screens on the project's colour field. Both images keep the same padding,
+   so the frame stays one size and the screens line up as you drag. */
+.compare--framed {
+  --pad: clamp(12px, 5%, 48px);
+  background: var(--field);
+  border: 0;
+}
+
+.compare--framed img,
+.compare--framed .compare__after img {
+  padding: 0 var(--pad) var(--pad);
+  object-fit: contain;
+  object-position: top;
+}
+
+.compare--framed .compare__label {
+  color: #fff;
+}
+
+.compare--framed .compare__label--before {
+  left: var(--pad);
+}
+
+.compare--framed .compare__label--after {
+  right: var(--pad);
+}
+
+.compare--framed .compare__line {
+  background: #fff;
+}
+
 /* Hides the white strip saved into the bottom of the claim page screens. */
 .compare--trim img,
 .compare--trim .compare__after img {
