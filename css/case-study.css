@@ -648,53 +648,6 @@ figure {
   }
 }
 
-.big-stat {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: 28px;
-  align-items: center;
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: clamp(20px, 3vw, 32px);
-  margin-top: 32px;
-}
-
-.big-stat .big-stat__number {
-  font-size: clamp(64px, 10vw, 120px);
-  font-weight: 600;
-  line-height: 0.9;
-  letter-spacing: -0.04em;
-  color: var(--accent);
-}
-
-.big-stat p {
-  margin: 0;
-}
-
-.split-bar {
-  display: flex;
-  height: 40px;
-  border-radius: 6px;
-  overflow: hidden;
-  font-size: 14px;
-  font-weight: 500;
-  margin-top: 12px;
-}
-
-.split-bar div {
-  display: flex;
-  align-items: center;
-  padding: 0 12px;
-  white-space: nowrap;
-}
-
-@media (max-width: 600px) {
-  .big-stat {
-    grid-template-columns: 1fr;
-  }
-}
-
 .annotated-phone {
   display: grid;
   grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
@@ -759,16 +712,6 @@ figure {
     grid-column: auto;
     grid-row: auto;
   }
-}
-
-.split-bar {
-  background: var(--line);
-}
-
-.split-bar__fill {
-  width: var(--share);
-  background: var(--accent-fill);
-  color: #fff;
 }
 
 /* ---------- Go deeper panels ---------- */
