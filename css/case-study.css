@@ -608,7 +608,7 @@ figure {
   margin: 28px 0 0;
 }
 
-.decision div {
+.decision > div {
   padding: 18px 0 22px;
   font-size: 16px;
   line-height: 1.55;
@@ -620,7 +620,7 @@ figure {
   letter-spacing: -0.01em;
 }
 
-.section .decision div:last-child h3 {
+.section .decision > div:last-child h3 {
   color: var(--accent);
 }
 
@@ -640,8 +640,14 @@ figure {
   border-top: 1px solid var(--ink);
 }
 
-.decision--stacked .figure {
+.decision--stacked .figure,
+.decision--stacked .compare {
   margin-top: 24px;
+}
+
+.decision--stacked .caption {
+  margin-top: 12px;
+  font-size: 14px;
 }
 
 /* The tradeoff closes the decision above it: full-width rule, readable text. */
@@ -656,10 +662,10 @@ figure {
   .decision {
     grid-template-columns: 1fr;
   }
-  .decision div {
+  .decision > div {
     padding-bottom: 18px;
   }
-  .decision div + div {
+  .decision > div + div {
     border-top: 1px solid var(--line);
   }
 }

@@ -562,16 +562,28 @@
               </p>
             </section>
 
-            <!-- Challenge 3: Eight equal links became two actions that follow the member -->
+            <!-- Challenge 3: Unclear priorities became one ranked backlog, then two actions instead of eight links -->
             <section class="section" id="two-actions">
-              <h2>Challenge #3: Eight equal links became two actions that follow the member</h2>
-              <div class="decision">
+              <h2>
+                Challenge #3: The lack of clear prioritization started to impact the hierarchy of
+                actions in designs
+              </h2>
+              <div class="decision decision--stacked">
                 <div>
                   <h3>Constraint</h3>
                   <p>
                     Four PMs sent requests through Slack, each as a top priority. I had given every
                     team a quick link, so the page ranked nothing.
                   </p>
+                  <figure class="figure figure--cutout">
+                    <img
+                      src="assets/paytient/slack-requests.webp"
+                      alt="Four Slack messages from product managers, each asking for time at short notice"
+                      loading="lazy"
+                      width="2400"
+                      height="1022"
+                    />
+                  </figure>
                 </div>
                 <div>
                   <h3>What I did</h3>
@@ -579,12 +591,57 @@
                     I replaced four standups with one design sprint in Jira and ranked every request
                     in the open, next to client requests and what agents told me.
                   </p>
+                  <figure class="figure">
+                    <img
+                      src="assets/paytient/jira-backlog.webp"
+                      alt="Shared design backlog in Jira, with requests from several product managers in one list"
+                      loading="lazy"
+                      width="2378"
+                      height="1448"
+                    />
+                  </figure>
                 </div>
                 <div>
                   <h3>What changed</h3>
                   <p>
-                    Not enrolled? The page leads with enrollment. Enrolled? It leads with a payment.
-                    The agent sees the next step for the person on the phone.
+                    <strong
+                      >With clear priorities, I cut eight links to two actions that change based on
+                      the member.</strong
+                    >
+                    The page leads with enrollment. Once they’re enrolled, it becomes “Make a
+                    payment.” The agent always sees the next most important step for the person on
+                    the phone.
+                  </p>
+                  <div class="compare">
+                    <img
+                      src="assets/paytient/console-payments-first.webp"
+                      alt="First version of the payments page with status cards and quick links"
+                      loading="lazy"
+                      width="992"
+                      height="1050"
+                    />
+                    <div class="compare__after">
+                      <img
+                        src="assets/paytient/console-payments-final.webp"
+                        alt="Final payments page with two actions at the top"
+                        loading="lazy"
+                        width="992"
+                        height="1050"
+                      />
+                    </div>
+                    <span class="compare__line"></span>
+                    <span class="compare__label compare__label--before">First version</span>
+                    <span class="compare__label compare__label--after">Final</span>
+                    <input
+                      type="range"
+                      min="0"
+                      max="100"
+                      value="50"
+                      aria-label="Drag to compare: First version, Final"
+                    />
+                  </div>
+                  <p class="caption">
+                    The payments page. The links gave way to two actions at the top right.
                   </p>
                 </div>
               </div>
@@ -592,72 +649,6 @@
                 <strong>The tradeoff:</strong> Every team gave up its own spot at the top of the
                 page. Ranking the work together made that a shared decision, not mine alone.
               </p>
-              <div class="compare">
-                <img
-                  src="assets/paytient/console-payments-first.webp"
-                  alt="First version of the payments page with status cards and quick links"
-                  loading="lazy"
-                  width="992"
-                  height="1050"
-                />
-                <div class="compare__after">
-                  <img
-                    src="assets/paytient/console-payments-final.webp"
-                    alt="Final payments page with two actions at the top"
-                    loading="lazy"
-                    width="992"
-                    height="1050"
-                  />
-                </div>
-                <span class="compare__line"></span>
-                <span class="compare__label compare__label--before">First version</span>
-                <span class="compare__label compare__label--after">Final</span>
-                <input
-                  type="range"
-                  min="0"
-                  max="100"
-                  value="50"
-                  aria-label="Drag to compare: First version, Final"
-                />
-              </div>
-              <p class="caption">
-                The payments page. The links gave way to two actions at the top right.
-              </p>
-              <details class="go-deeper">
-                <summary>Go deeper: how four PMs got to one backlog</summary>
-                <div>
-                  <figure class="figure">
-                    <img
-                      src="assets/paytient/slack-requests.webp"
-                      alt="Design requests arriving through Slack"
-                      loading="lazy"
-                      width="2400"
-                      height="1022"
-                    />
-                    <figcaption>Before: requests arrived in Slack.</figcaption>
-                  </figure>
-                  <figure class="figure">
-                    <img
-                      src="assets/paytient/eight-quick-links.webp"
-                      alt="Quick links section with eight equal links"
-                      loading="lazy"
-                      width="2400"
-                      height="1281"
-                    />
-                    <figcaption>The result: eight equal links.</figcaption>
-                  </figure>
-                  <figure class="figure">
-                    <img
-                      src="assets/paytient/jira-backlog.webp"
-                      alt="Shared design backlog in Jira"
-                      loading="lazy"
-                      width="2378"
-                      height="1448"
-                    />
-                    <figcaption>After: one shared sprint, ranked in the open.</figcaption>
-                  </figure>
-                </div>
-              </details>
             </section>
 
             <!-- Outcome -->
