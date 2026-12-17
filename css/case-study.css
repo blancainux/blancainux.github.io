@@ -195,6 +195,13 @@ figure {
   max-width: 760px;
 }
 
+/* A picture with a see-through background, placed straight on the page. */
+.figure.figure--cutout img {
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
 .figure figcaption {
   font-size: 14px;
   color: var(--muted);
