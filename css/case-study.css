@@ -304,6 +304,10 @@ figure {
   margin: 56px 0 0;
 }
 
+.section .key-calls-title:first-child {
+  margin-top: 0; /* when the list is a section of its own */
+}
+
 .key-calls {
   list-style: none;
   counter-reset: c;
