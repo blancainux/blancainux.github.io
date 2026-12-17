@@ -355,15 +355,6 @@ figure {
   font-size: 16px;
 }
 
-/* The same list without the numbers. */
-.key-calls--plain li {
-  display: block;
-}
-
-.key-calls--plain li::before {
-  content: none;
-}
-
 /* ---------- Role and team ---------- */
 
 .partner-portraits {
