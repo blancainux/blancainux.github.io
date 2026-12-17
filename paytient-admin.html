@@ -491,27 +491,55 @@
                 My own first version used modals, like the rest of Paytient’s internal tools. PMs
                 and engineering had signed off. Two weeks of shadowing changed my mind.
               </p>
-              <div class="decision">
+              <div class="decision decision--stacked">
                 <div>
                   <h3>Constraint</h3>
-                  <p>
-                    Modals were the house pattern: fast to build and already approved. But legal and
-                    the health plans kept adding requirements, so the modals kept getting longer.
-                  </p>
+                  <p>Modals were the house pattern: fast to build and already approved.</p>
+                  <figure class="figure video-box">
+                    <video
+                      data-loop
+                      muted
+                      playsinline
+                      preload="metadata"
+                      aria-label="First version: taking a payment in a modal"
+                    >
+                      <source src="assets/paytient/console-first-modal.mp4" type="video/mp4" />
+                    </video>
+                    <figcaption>First version: taking a payment in a modal.</figcaption>
+                  </figure>
                 </div>
                 <div>
-                  <h3>What I did</h3>
+                  <h3>Obstacle</h3>
                   <p>
-                    I redesigned enrollment and payment as full pages. The amount due stays in view,
-                    and the script agents read aloud sits right above the button.
+                    Two weeks after my first designs, shadowing showed the modal hid what agents
+                    needed, and grew with every legal requirement.
                   </p>
+                  <!-- TODO before publishing: replace this box with Blanca's modal image. -->
+                  <div class="image-placeholder">Modal image goes here</div>
                 </div>
                 <div>
-                  <h3>What changed</h3>
+                  <h3>What I changed</h3>
                   <p>
-                    Clients approved the new approach, and another Paytient product added full-page
-                    workflows to its backlog.
+                    I convinced my team to align on a new full-page design direction with two
+                    arguments. To PMs, I framed it around trust and revenue: this was a new program
+                    for members and agents alike, our revenue depended on how many members used it,
+                    and frustrating calls risked people dropping out. To engineering, I framed it
+                    around cost: clients and legal kept adding requirements to every workflow, and
+                    modals would get harder and more expensive to maintain.
                   </p>
+                  <figure class="figure">
+                    <img
+                      src="assets/paytient/console-make-payment.webp"
+                      alt="Full-page payment workflow with amount, method, due date and a script to read to the member"
+                      loading="lazy"
+                      width="1490"
+                      height="1040"
+                    />
+                    <figcaption>
+                      Final version: amount, method, due date and the script to read aloud, all on
+                      one page.
+                    </figcaption>
+                  </figure>
                 </div>
               </div>
               <p class="tradeoff">
@@ -520,31 +548,6 @@
                 revenue, at risk. To engineering, I argued that modals would cost more with every
                 new requirement.
               </p>
-              <figure class="figure video-box">
-                <video
-                  data-loop
-                  muted
-                  playsinline
-                  preload="metadata"
-                  aria-label="First version: taking a payment in a modal"
-                >
-                  <source src="assets/paytient/console-first-modal.mp4" type="video/mp4" />
-                </video>
-                <figcaption>First version: taking a payment in a modal.</figcaption>
-              </figure>
-              <figure class="figure">
-                <img
-                  src="assets/paytient/console-make-payment.webp"
-                  alt="Full-page payment workflow with amount, method, due date and a script to read to the member"
-                  loading="lazy"
-                  width="1490"
-                  height="1040"
-                />
-                <figcaption>
-                  Final version: amount, method, due date and the script to read aloud, all on one
-                  page.
-                </figcaption>
-              </figure>
               <details class="go-deeper">
                 <summary>Go deeper: what went wrong in the modals</summary>
                 <div>

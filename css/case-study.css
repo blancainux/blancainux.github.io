@@ -628,6 +628,32 @@ figure {
   margin: 0;
 }
 
+/* The same parts stacked at full width, each with its own picture. */
+.decision.decision--stacked {
+  grid-template-columns: 1fr;
+  gap: 40px;
+  border-top: 0;
+}
+
+.decision--stacked > div {
+  padding: 18px 0 0;
+  border-top: 1px solid var(--ink);
+}
+
+.decision--stacked .figure,
+.decision--stacked .image-placeholder {
+  margin-top: 24px;
+}
+
+.image-placeholder {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1490 / 1040;
+  border: 2px dashed var(--line);
+  border-radius: 12px;
+  color: var(--muted);
+}
+
 /* The tradeoff closes the decision above it: full-width rule, readable text. */
 .section > .tradeoff {
   max-width: none;
