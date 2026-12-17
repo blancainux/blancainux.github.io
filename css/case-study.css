@@ -818,7 +818,8 @@ figure {
 }
 
 /* Space between a picture's caption and the line above the next note. */
-.figure + .tradeoff {
+.figure + .tradeoff,
+.decision--stacked + .tradeoff {
   margin-top: 24px;
 }
 
