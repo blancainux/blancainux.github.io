@@ -1321,14 +1321,14 @@ figure {
   background: #493182;
 }
 
-.ds-button--m3p {
+.ds-button--program {
   padding: 20px 24px;
   font-size: 17px;
   line-height: 24px;
   background: var(--brand);
 }
 
-.ds-button--m3p svg {
+.ds-button--program svg {
   width: 20px;
   height: 20px;
 }
