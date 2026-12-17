@@ -174,6 +174,63 @@ function setUpSectionNav() {
   document.querySelectorAll('.section[id]').forEach((section) => observer.observe(section));
 }
 
+// Main navigation: a pill marks the current page. Clicking another link slides
+// the pill there first, then opens the page.
+function setUpSiteNav() {
+  const nav = document.querySelector('.site-nav');
+  if (!nav) return;
+  const links = [...nav.querySelectorAll('a')];
+  const pill = document.createElement('span');
+  pill.className = 'site-nav__pill';
+  pill.setAttribute('aria-hidden', 'true');
+  nav.prepend(pill);
+
+  const pageLink = nav.querySelector('[aria-current="page"]');
+  const SLIDE_MS = 320;
+
+  const placePill = (link) => {
+    pill.style.width = `${link.offsetWidth}px`;
+    pill.style.transform = `translateX(${link.offsetLeft}px)`;
+  };
+  const markCurrent = (link) => {
+    links.forEach((a) => a.classList.toggle('is-active', a === link));
+  };
+  const reset = () => {
+    pill.classList.add('no-slide');
+    if (pageLink) placePill(pageLink);
+    pill.classList.toggle('is-hidden', !pageLink);
+    markCurrent(pageLink);
+    pill.offsetWidth; // apply the position before sliding is allowed again
+    pill.classList.remove('no-slide');
+  };
+
+  reset();
+  nav.classList.add('has-pill'); // after reset, so the current label starts light
+  window.addEventListener('resize', reset);
+  window.addEventListener('pageshow', reset); // coming back with the browser's back button
+
+  links.forEach((link) => {
+    link.addEventListener('click', (event) => {
+      const newTab = event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0;
+      if (newTab || link === pageLink || prefersReducedMotion) return;
+      event.preventDefault();
+      if (pill.classList.contains('is-hidden')) {
+        // No current page here, so the pill appears on the link instead of sliding.
+        pill.classList.add('no-slide');
+        placePill(link);
+        pill.offsetWidth;
+        pill.classList.remove('no-slide', 'is-hidden');
+      } else {
+        placePill(link);
+      }
+      markCurrent(link);
+      setTimeout(() => {
+        window.location.href = link.href;
+      }, SLIDE_MS);
+    });
+  });
+}
+
 document.documentElement.classList.add('has-js'); // lets CSS hide callouts until they fade in
 setUpCompareSliders();
 setUpLoopingVideos();
@@ -181,3 +238,4 @@ setUpWave();
 setUpProjectDeck();
 setUpCallouts();
 setUpSectionNav();
+setUpSiteNav();

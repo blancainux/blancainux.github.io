@@ -159,10 +159,57 @@ video {
   background: light-dark(rgba(0, 0, 0, 0.06), rgba(255, 255, 255, 0.1));
 }
 
-/* The current page shows as a filled pill. */
+/* The current page shows as a filled pill. Without JavaScript the link itself
+   is filled; with it, main.js adds .site-nav__pill, which slides between links. */
 .site-nav a[aria-current='page'] {
   background: var(--ink);
   color: var(--bg);
+}
+
+.site-nav.has-pill {
+  position: fixed;
+}
+
+.site-nav__pill {
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  left: 0;
+  border-radius: 32px;
+  background: var(--ink);
+  transition:
+    transform 0.32s cubic-bezier(0.3, 0.7, 0.2, 1),
+    width 0.32s cubic-bezier(0.3, 0.7, 0.2, 1),
+    opacity 0.2s;
+}
+
+.site-nav__pill.no-slide {
+  transition: none;
+}
+
+.site-nav__pill.is-hidden {
+  opacity: 0;
+}
+
+.site-nav.has-pill a {
+  position: relative;
+  transition: color 0.32s;
+}
+
+.site-nav.has-pill a[aria-current='page'] {
+  background: none;
+}
+
+.site-nav.has-pill a[aria-current='page']:not(.is-active) {
+  color: inherit;
+}
+
+.site-nav.has-pill a.is-active {
+  color: var(--bg);
+}
+
+.site-nav.has-pill a.is-active:hover {
+  background: none;
 }
 
 @media (max-width: 860px) {
