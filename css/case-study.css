@@ -771,6 +771,11 @@ figure {
   }
 }
 
+/* Space between a picture's caption and the line above the next note. */
+.figure + .tradeoff {
+  margin-top: 24px;
+}
+
 /* A percentage, with a row of ten people filled in to match. */
 .people-stat {
   display: grid;
