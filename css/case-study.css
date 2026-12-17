@@ -648,6 +648,53 @@ figure {
   }
 }
 
+/* A percentage, with a row of ten people filled in to match. */
+.people-stat {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: clamp(28px, 5vw, 64px);
+  align-items: center;
+}
+
+.people-stat .people-stat__number {
+  margin: 0;
+  font-size: clamp(72px, 10vw, 128px);
+  font-weight: 600;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  color: var(--accent);
+}
+
+.people-stat svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.people-stat__called {
+  fill: var(--accent);
+}
+
+.people-stat__rest {
+  fill: none;
+  stroke: var(--muted);
+  stroke-width: 4;
+  opacity: 0.5;
+}
+
+.people-stat__bracket {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 4;
+}
+
+@media (max-width: 700px) {
+  .people-stat {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
 .annotated-phone {
   display: grid;
   grid-template-columns: minmax(0, 280px) minmax(0, 1fr);

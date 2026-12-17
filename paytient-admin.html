@@ -241,51 +241,90 @@
               </figure>
             </section>
 
-            <!-- Challenge 1: Most members call in to pay, so I moved the agent tool to the front -->
+            <!-- Challenge 1: Most members call to pay, so I made the case for the agent tool first -->
             <section class="section" id="agents-first">
               <h2>
-                Challenge #1: This research showed most members call in to pay, so I moved the agent
-                tool to the front
+                Challenge #1: Research showed most members call to pay, so I made the case for
+                building the agent tool first
               </h2>
-              <figure class="figure figure--cutout">
-                <img
-                  src="assets/paytient/members-who-call.webp"
-                  alt="62%, shown as a row of ten people with about six filled in"
-                  loading="lazy"
-                  width="1988"
-                  height="402"
-                />
-                <figcaption>62% of members called in to pay.</figcaption>
+              <figure class="figure">
+                <div class="people-stat">
+                  <p class="people-stat__number">62%</p>
+                  <!-- Ten people, 131 units apart. The fill and the bracket both stop at 807.6:
+                       six people, plus 20% of the seventh. -->
+                  <svg viewBox="-3 -3 1293 306" aria-hidden="true">
+                    <defs>
+                      <g id="person">
+                        <circle cx="54" cy="28" r="28" />
+                        <path
+                          d="M34 64H74A34 34 0 0 1 108 98V156a9.5 9.5 0 0 1-19 0V104a3 3 0 0 0-6 0V246a13 13 0 0 1-26 0V170a3 3 0 0 0-6 0V246a13 13 0 0 1-26 0V104a3 3 0 0 0-6 0V156a9.5 9.5 0 0 1-19 0V98A34 34 0 0 1 34 64Z"
+                        />
+                      </g>
+                      <g id="people">
+                        <use href="#person" x="0" />
+                        <use href="#person" x="131" />
+                        <use href="#person" x="262" />
+                        <use href="#person" x="393" />
+                        <use href="#person" x="524" />
+                        <use href="#person" x="655" />
+                        <use href="#person" x="786" />
+                        <use href="#person" x="917" />
+                        <use href="#person" x="1048" />
+                        <use href="#person" x="1179" />
+                      </g>
+                      <clipPath id="called">
+                        <rect x="-3" y="-3" width="810.6" height="280" />
+                      </clipPath>
+                      <clipPath id="not-called">
+                        <rect x="807.6" y="-3" width="490" height="280" />
+                      </clipPath>
+                    </defs>
+                    <g clip-path="url(#not-called)">
+                      <use class="people-stat__rest" href="#people" />
+                    </g>
+                    <g clip-path="url(#called)">
+                      <use class="people-stat__called" href="#people" />
+                    </g>
+                    <path class="people-stat__bracket" d="M2 280V300H807.6V280" />
+                  </svg>
+                </div>
+                <figcaption>
+                  62% of members called in to pay, based on our clients’ payment data.
+                </figcaption>
               </figure>
               <div class="decision">
                 <div>
                   <h3>Constraint</h3>
                   <p>
-                    We had a tight timeline, the team assumed most members would pay on their own
-                    and asked me to design the member app first to make the most use of our time.
+                    We had a tight timeline, and the team assumed most members would pay on their
+                    own. They asked me to design the member app first.
                   </p>
                 </div>
                 <div>
                   <h3>What I did</h3>
                   <p>
-                    I brought the shadowing data to the product team, it showed most actions would
-                    happen through calls &amp; proposed designing the agent tool first.
+                    I showed the product team that 62% of members called in to pay, and proposed
+                    designing the agent tool first.
                   </p>
                 </div>
                 <div>
                   <h3>What changed</h3>
-                  <p>The team reprioritized around the tool that would carry most payments.</p>
+                  <p>
+                    The team changed course and built the agent console first. It went on to take
+                    $297M in payments at a 95% success rate.
+                  </p>
                 </div>
               </div>
               <p class="tradeoff">
-                <strong>The tradeoff:</strong> Member self-serve would be designed afterwards. Both
-                products share one structure, so the work carried over.
+                <strong>The tradeoff:</strong> Members who wanted to pay on their own had to wait
+                longer. To shorten that wait, I gave both products one structure, so the member
+                portal didn’t start from zero.
               </p>
             </section>
 
-            <!-- Decision: Modals covered what agents needed, so I pushed for full pages -->
+            <!-- Challenge 2: Modals covered what agents needed, so I pushed for full pages -->
             <section class="section" id="full-pages">
-              <h2>Modals covered what agents needed, so I pushed for full pages</h2>
+              <h2>Challenge #2: Modals covered what agents needed, so I pushed for full pages</h2>
               <p>
                 My own first version used modals, like the rest of Paytient’s internal tools. PMs
                 and engineering had signed off. Two weeks of shadowing changed my mind.
@@ -385,9 +424,9 @@
               </details>
             </section>
 
-            <!-- Decision: Eight equal links became two actions that follow the member -->
+            <!-- Challenge 3: Eight equal links became two actions that follow the member -->
             <section class="section" id="two-actions">
-              <h2>Eight equal links became two actions that follow the member</h2>
+              <h2>Challenge #3: Eight equal links became two actions that follow the member</h2>
               <div class="decision">
                 <div>
                   <h3>Constraint</h3>
