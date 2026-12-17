@@ -301,6 +301,7 @@ figure {
 
 .section .key-calls-title {
   font-size: 22px;
+  max-width: none;
   margin: 56px 0 0;
 }
 
@@ -352,6 +353,15 @@ figure {
   margin: 0;
   color: var(--muted);
   font-size: 16px;
+}
+
+/* The same list without the numbers. */
+.key-calls--plain li {
+  display: block;
+}
+
+.key-calls--plain li::before {
+  content: none;
 }
 
 /* ---------- Role and team ---------- */
