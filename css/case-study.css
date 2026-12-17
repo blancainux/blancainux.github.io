@@ -819,44 +819,6 @@ figure {
   margin-top: 24px;
 }
 
-/* Chat messages, each with an initial in place of a photo. */
-.messages {
-  display: grid;
-  gap: 12px;
-  justify-items: start;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.messages li {
-  display: flex;
-  gap: 14px;
-  margin: 0;
-  padding: 14px 20px 14px 14px;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  background: var(--card);
-}
-
-.message__initial {
-  display: grid;
-  flex: none;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 8px;
-  background: var(--accent-fill);
-  color: #fff;
-  font-weight: 600;
-}
-
-.message__time {
-  margin-left: 6px;
-  font-size: 14px;
-  color: var(--muted);
-}
-
 /* A percentage, with a row of ten people filled in to match. */
 .people-stat {
   display: grid;
