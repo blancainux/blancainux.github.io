@@ -1229,6 +1229,15 @@ figure {
   margin: 0 0 28px;
 }
 
+/* Desktop recordings need the full width to stay readable. */
+.gallery--wide {
+  columns: 1;
+}
+
+.gallery--wide .figure {
+  margin-bottom: 48px;
+}
+
 /* Phone screens sit centred on a tile, so they fill the column like the rest. */
 .gallery .figure--tall img {
   padding: 28px calc(50% - 120px);
