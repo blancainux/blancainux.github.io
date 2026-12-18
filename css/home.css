@@ -6,6 +6,7 @@
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
   padding: 0 40px;
+  overflow-x: clip; /* the slanted cards reach just past a phone screen */
 }
 
 /* ---------- Intro column ---------- */
@@ -129,6 +130,40 @@
   right: 9%;
   top: 19%;
   bottom: 19%;
+}
+
+/* A close-up of a desktop screen that runs off the bottom of the card. */
+.project-list .project-visual--close-up {
+  aspect-ratio: 16 / 10;
+}
+
+.project-visual--close-up .monitor {
+  position: absolute;
+  inset: 13% 6% auto;
+  margin: 0;
+  transition: transform 0.4s;
+}
+
+.project-visual--close-up .monitor::after {
+  content: none;
+}
+
+/* Narrower than the recording, so its empty side margins are cropped off. */
+.project-visual--close-up video {
+  display: block;
+  aspect-ratio: 1050 / 718;
+  object-fit: cover;
+  object-position: top;
+}
+
+.project-card:hover .monitor {
+  transform: translateY(-6px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-visual--close-up .monitor {
+    transition: none;
+  }
 }
 
 .project-list .phone {
