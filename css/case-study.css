@@ -628,6 +628,10 @@ figure {
   margin: 0;
 }
 
+.decision p + p {
+  margin-top: 12px;
+}
+
 /* The same parts stacked at full width, each with its own picture. */
 .decision.decision--stacked {
   grid-template-columns: 1fr;
@@ -1096,6 +1100,12 @@ figure {
 
 .compare--framed .compare__line {
   background: #fff;
+}
+
+/* A phone screen in the slider: narrow and centred. */
+.compare--phone {
+  max-width: 380px;
+  margin-inline: auto;
 }
 
 /* Hides the white strip saved into the bottom of the claim page screens. */
