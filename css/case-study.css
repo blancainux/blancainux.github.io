@@ -1102,10 +1102,28 @@ figure {
   background: #fff;
 }
 
-/* A phone screen in the slider: narrow and centred. */
-.compare--phone {
-  max-width: 380px;
-  margin-inline: auto;
+/* A phone screen in the slider, in the same outline as the static phones. */
+.phone-compare {
+  max-width: 280px;
+  margin: 32px auto 0;
+}
+
+.phone-compare__labels {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.compare.compare--phone {
+  --bar: 0px;
+  margin-top: 0;
+  border: 6px solid #111;
+  border-bottom-width: 6px;
+  border-radius: 30px;
+  background: #fff;
+  box-shadow: 0 0 0 1px var(--line);
 }
 
 /* Hides the white strip saved into the bottom of the claim page screens. */
