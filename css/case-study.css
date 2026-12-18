@@ -114,8 +114,8 @@
 
 .case-layout {
   display: grid;
-  grid-template-columns: 190px minmax(0, 1fr);
-  gap: 56px;
+  grid-template-columns: 210px minmax(0, 1fr); /* fits “Challenge #2: Accessibility” on one line */
+  gap: 36px;
   padding-block: 48px 24px;
 }
 
