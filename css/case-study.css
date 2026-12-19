@@ -245,6 +245,12 @@ figure {
   top: 10px;
 }
 
+/* For recordings with controls in the top right corner. */
+.figure.video-box--toggle-left .video-toggle {
+  right: auto;
+  left: 10px;
+}
+
 /* ---------- The short version and key calls ---------- */
 
 .short-version {
@@ -1302,6 +1308,37 @@ figure {
   margin-bottom: 48px;
 }
 
+/* Phone recordings already include the device, so the corners are clipped to its outline. */
+.phone-videos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px clamp(32px, 8vw, 96px);
+  margin: 28px 0 48px;
+}
+
+.figure.phone-video {
+  width: 280px;
+  margin: 0;
+}
+
+.figure.phone-video video {
+  border: 0;
+  border-radius: 15% / 7.1%;
+  box-shadow: 0 0 0 1px var(--line);
+}
+
+/* Beside the phone, so it doesn't cover the screen. */
+.figure.phone-video .video-toggle {
+  right: -42px;
+}
+
+@media (max-width: 640px) {
+  .figure.phone-video {
+    width: 260px;
+  }
+}
+
 /* Phone screens sit centred on a tile, so they fill the column like the rest. */
 .gallery .figure--tall img {
   padding: 28px calc(50% - 120px);
@@ -1544,4 +1581,65 @@ figure {
 .ds-switch:has([value='careplus']:checked) [data-client='careplus'],
 .ds-switch:has([value='express']:checked) [data-client='express'] {
   display: block;
+}
+
+/* ---------- Plan strip: home with one plan, and with more than one ---------- */
+
+.plan-home {
+  width: 340px;
+  max-width: 100%;
+  padding: 16px;
+  border: 1px solid #d4d4d8;
+  border-radius: 14px;
+  background: #fff;
+  color: #18181b;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.plan-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 64px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #d4d4d8;
+}
+
+.plan-strip b {
+  display: inline;
+  font-weight: 600;
+  color: inherit;
+}
+
+.plan-strip .plan-strip__state {
+  color: #15803d;
+}
+
+.plan-strip .plan-strip__name {
+  display: block;
+}
+
+.plan-strip__link {
+  flex: none;
+  font-weight: 600;
+  color: #612166;
+}
+
+.plan-home__due {
+  padding: 20px 0 8px;
+  text-align: center;
+}
+
+.plan-home__due strong {
+  display: block;
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+/* A paragraph that follows a figure inside the same block. */
+.decision p.decision__after-figure,
+.section > p.decision__after-figure {
+  margin-top: 32px;
 }

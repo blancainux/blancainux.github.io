@@ -98,10 +98,11 @@
             <a href="#role">Role and team</a>
             <a href="#calls">Hardest decisions</a>
             <a href="#research">Research</a>
-            <a href="#brands">Challenge #1: One build</a>
-            <a href="#defaults">Challenge #2: Accessibility</a>
-            <a href="#components">Challenge #3: Components</a>
+            <a href="#next-step">Challenge #1: Next step</a>
+            <a href="#plans">Challenge #2: Multiple plans</a>
+            <a href="#white-label">Challenge #3: White label</a>
             <a href="#outcome">Outcome</a>
+            <a href="#ai">How I work with AI</a>
             <a href="#next-up">What comes next</a>
             <a href="#gallery">Gallery</a>
           </nav>
@@ -163,16 +164,16 @@
               <h2 class="key-calls-title">The hardest challenges &amp; decisions I made</h2>
               <ol class="key-calls">
                 <li>
-                  <a href="#brands">Make one build feel like three health plans</a>
-                  <p>Every plan wanted the portal to look like its own product.</p>
+                  <a href="#next-step">Change the one link every member tapped</a>
+                  <p>They took it as the main thing to do, ready or not.</p>
                 </li>
                 <li>
-                  <a href="#defaults">Build accessibility in for members who wouldn’t ask for it</a>
-                  <p>Most didn’t see themselves as needing it.</p>
+                  <a href="#plans">Fit several plans into a home built for one</a>
+                  <p>The client requirement came in after the design.</p>
                 </li>
                 <li>
-                  <a href="#components">Pause new screens to rebuild the components</a>
-                  <p>The ones we borrowed to move fast weren’t accessible.</p>
+                  <a href="#white-label">Build one accessible system for three brands</a>
+                  <p>Every plan wanted its own look, and members wouldn’t ask for help.</p>
                 </li>
               </ol>
             </section>
@@ -245,18 +246,195 @@
               </p>
             </section>
 
-            <!-- Challenge 1: One build, three brands -->
-            <section class="section" id="brands">
+            <!-- Challenge 1: The next step -->
+            <section class="section" id="next-step">
               <h2>
-                Challenge #1: Every plan wanted its own product, so I let brand color change and
-                kept layout fixed
+                Challenge #1: Members always tapped the top link, so I made it the step they needed
+                first
+              </h2>
+              <div class="decision decision--stacked">
+                <div>
+                  <h3>Constraint</h3>
+                  <p>
+                    Four product teams had something to show members, who leave sooner when a page
+                    asks too much of them. The first version of home led with “Enroll in Autopay.”
+                  </p>
+                </div>
+                <div>
+                  <h3>What I did</h3>
+                  <p>
+                    <strong>I watched where members tapped, then changed what sat there.</strong> In
+                    every session they went for the top link, even before they had added a payment
+                    method. They treated it as the main thing to do, so it had to be a step they
+                    could actually take.
+                  </p>
+                  <div class="phone-compare">
+                    <p class="phone-compare__labels" aria-hidden="true">
+                      <span>Before research</span> <span>Final</span>
+                    </p>
+                    <div class="compare compare--phone">
+                      <img
+                        src="assets/paytient/member-home-autopay-first.webp"
+                        alt="First version of home: Enroll in Autopay in the card, with Add payment method and See payment schedule below as next steps"
+                        loading="lazy"
+                        width="750"
+                        height="1708"
+                      />
+                      <div class="compare__after">
+                        <img
+                          src="assets/paytient/member-home-humana.webp"
+                          alt="Final home: Add payment method in the card, with See payment schedule below"
+                          loading="lazy"
+                          width="750"
+                          height="1708"
+                        />
+                      </div>
+                      <span class="compare__line"></span>
+                      <input
+                        type="range"
+                        min="0"
+                        max="100"
+                        value="50"
+                        aria-label="Drag to compare: Before research, Final"
+                      />
+                    </div>
+                  </div>
+
+                  <p class="caption">
+                    The top link now asks for a payment method. Once one is saved, Autopay takes its
+                    place.
+                  </p>
+                </div>
+                <div>
+                  <h3>What changed</h3>
+                  <p>
+                    Home does one job: pay what’s due. A member can read one number and one date,
+                    and know what to do next.
+                  </p>
+                  <div class="annotated-phone">
+                    <div class="phone">
+                      <img
+                        src="assets/paytient/member-home-humana.webp"
+                        alt="Final member portal home screen for a Humana member"
+                        loading="lazy"
+                        width="750"
+                        height="1708"
+                      />
+                    </div>
+                    <ul>
+                      <li><strong>The amount due</strong> is the largest thing on the screen.</li>
+                      <li>
+                        <strong>One next step</strong> sits in the same card: the one the member can
+                        take right now.
+                      </li>
+                      <li><strong>The payment schedule</strong> is one tap below.</li>
+                      <li>
+                        <strong>Help</strong> stays in the header for anyone who would rather call.
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <p class="tradeoff">
+                <strong>The tradeoff:</strong> Autopay is the best way to keep members from falling
+                behind, and it now waits one step. Claims, payment history and account details are
+                one tap away in the navigation, not on home.
+              </p>
+            </section>
+
+            <!-- Challenge 2: Multiple plans -->
+            <section class="section" id="plans">
+              <h2>
+                Challenge #2: A client needed multiple plans, so I kept home to one plan at a time
+              </h2>
+              <div class="decision decision--stacked">
+                <div>
+                  <h3>Constraint</h3>
+                  <p>
+                    The requirement came in from a client after home was designed around one plan
+                    and one amount due. Some members have more than one plan, and they needed a way
+                    to see each of them.
+                  </p>
+                </div>
+                <div>
+                  <h3>What I did</h3>
+                  <p>
+                    <strong
+                      >I used AI to explore different ways to show more than one plan, then made the
+                      call myself.</strong
+                    >
+                    I chose the quietest option: a strip above the amount due that names the plan
+                    you’re viewing, with a link to switch.
+                  </p>
+                  <figure class="figure">
+                    <div
+                      class="ds-demo"
+                      role="img"
+                      aria-label="The plan strip on home. With one plan it only names the plan. With more than one plan it adds a Switch plan link."
+                    >
+                      <div class="ds-demo__item">
+                        <div class="plan-home">
+                          <div class="plan-strip">
+                            <span
+                              >You’re viewing: <b class="plan-strip__state">Active plan</b
+                              ><b class="plan-strip__name">Gold Medicare Plan</b></span
+                            >
+                          </div>
+                          <div class="plan-home__due">
+                            <span>Minimum payment due</span><strong>$120.00</strong>
+                          </div>
+                        </div>
+                        <p><b>One plan</b></p>
+                      </div>
+                      <div class="ds-demo__item">
+                        <div class="plan-home">
+                          <div class="plan-strip">
+                            <span
+                              >You’re viewing: <b class="plan-strip__state">Active plan</b
+                              ><b class="plan-strip__name">Gold Medicare Plan</b></span
+                            ><span class="plan-strip__link">Switch plan</span>
+                          </div>
+                          <div class="plan-home__due">
+                            <span>Minimum payment due</span><strong>$120.00</strong>
+                          </div>
+                        </div>
+                        <p><b>More than one plan</b></p>
+                      </div>
+                    </div>
+                    <figcaption>
+                      The plan strip, redrawn. The switch link shows only for members who need it.
+                    </figcaption>
+                  </figure>
+                </div>
+                <div>
+                  <h3>What changed</h3>
+                  <p>
+                    Members with several plans can move between them, and everyone else sees the
+                    same simple home. The amount due stays the largest thing on the screen either
+                    way.
+                  </p>
+                </div>
+              </div>
+              <p class="tradeoff">
+                <strong>The tradeoff:</strong> Members with several plans see one amount at a time,
+                not a combined total.
+              </p>
+            </section>
+
+            <!-- Challenge 3: Accessible white label -->
+            <section class="section" id="white-label">
+              <h2>
+                Challenge #3: Every plan wanted its own brand, so I built one system that is
+                accessible by default
               </h2>
               <div class="decision decision--stacked">
                 <div>
                   <h3>Constraint</h3>
                   <p>
                     Humana, CarePlus &amp; Express Scripts each wanted the portal to feel like their
-                    own. A portal that looked like a stranger’s would cost members’ trust.
+                    own. The components we borrowed to move fast weren’t accessible, so every screen
+                    would carry that problem to all three. And members rarely turn on accessibility
+                    settings, or ask for them.
                   </p>
                 </div>
                 <div>
@@ -264,11 +442,28 @@
                   <p>
                     <strong
                       >With another designer, I built each plan’s logo and colors into a small set
-                      of tokens</strong
+                      of tokens.</strong
                     >
-                    that drive the interactive components. Layout, content and interaction stay the
-                    same for every plan.
+                    Layout, content and interaction stay the same for every plan.
                   </p>
+                  <figure class="figure video-box video-box--toggle-left">
+                    <video
+                      data-loop
+                      muted
+                      playsinline
+                      preload="none"
+                      width="1600"
+                      height="1064"
+                      poster="assets/paytient/member-white-label-poster.webp"
+                      aria-label="Switching the member portal prototype from Humana to Express Scripts to CarePlus. The logo and colors change and the layout stays the same"
+                    >
+                      <source src="assets/paytient/member-white-label.mp4" type="video/mp4" />
+                    </video>
+                    <figcaption>
+                      One prototype, three plans. The logo and colors change, and nothing else
+                      moves.
+                    </figcaption>
+                  </figure>
                   <figure class="figure ds-switch">
                     <fieldset>
                       <legend>Pick a client</legend>
@@ -302,176 +497,16 @@
                       WCAG AA contrast on all three.
                     </figcaption>
                   </figure>
-                  <figure class="figure">
-                    <img
-                      src="assets/paytient/white-label-tokens.webp"
-                      alt="Brand tokens for Humana, CarePlus and Express Scripts applied to the same layout"
-                      loading="lazy"
-                      width="2400"
-                      height="903"
-                    />
-                    <figcaption>Five brand tokens per plan. Everything else is shared.</figcaption>
-                  </figure>
                 </div>
                 <div>
-                  <h3>What changed</h3>
+                  <h3>How I made it accessible</h3>
                   <p>
-                    One build serves every plan. A new brand is a set of tokens, not a redesign.
-                  </p>
-                  <figure class="figure">
-                    <img
-                      src="assets/paytient/design-system.webp"
-                      alt="Components in the white-label design system"
-                      loading="lazy"
-                      width="2400"
-                      height="1080"
-                    />
-                    <figcaption>Components with a brand property.</figcaption>
-                  </figure>
-                </div>
-              </div>
-              <p class="tradeoff">
-                <strong>The tradeoff:</strong> Plans don’t get custom layouts. In return, a fix or
-                an accessibility improvement reaches every plan at once.
-              </p>
-            </section>
-
-            <!-- Challenge 2: Accessibility by default -->
-            <section class="section" id="defaults">
-              <h2>
-                Challenge #2: Members wouldn’t ask for accessibility, so I made it the default
-              </h2>
-              <div class="decision decision--stacked">
-                <div>
-                  <h3>Constraint</h3>
-                  <p>
-                    Four product teams had something to show members, who leave sooner when a page
-                    asks too much of them, and rarely turn on accessibility settings.
-                  </p>
-                </div>
-                <div>
-                  <h3>What I did</h3>
-                  <p>
-                    <strong>I kept home to one task: pay what’s due.</strong> Touch targets are at
-                    least 44 px, anything irreversible asks to confirm, and contrast and clear
-                    labels are built in, with no settings to find.
-                  </p>
-                  <div class="annotated-phone">
-                    <div class="phone">
-                      <img
-                        src="assets/paytient/member-home-humana.webp"
-                        alt="Final member portal home screen for a Humana member"
-                        loading="lazy"
-                        width="750"
-                        height="1708"
-                      />
-                    </div>
-                    <ul>
-                      <li><strong>The amount due</strong> is the largest thing on the screen.</li>
-                      <li>
-                        <strong>One next step</strong> sits in the same card: the one the member can
-                        take right now.
-                      </li>
-                      <li><strong>The payment schedule</strong> is one tap below.</li>
-                      <li>
-                        <strong>Help</strong> stays in the header for anyone who would rather call.
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-                <div>
-                  <h3>What changed</h3>
-                  <p>
-                    A member can open the portal, read one number and one date, and know what to do,
-                    without changing a single setting.
-                  </p>
-                  <p>
-                    <strong>Research also changed the next step.</strong> The first version led with
-                    “Enroll in Autopay.” In every session, members tapped that top link, even before
-                    they had added a payment method. So the card now leads with the step they can
-                    actually take: add a payment method.
-                  </p>
-                  <div class="phone-compare">
-                    <p class="phone-compare__labels" aria-hidden="true">
-                      <span>Before research</span> <span>Final</span>
-                    </p>
-                    <div class="compare compare--phone">
-                      <img
-                        src="assets/paytient/member-home-autopay-first.webp"
-                        alt="First version of home: Enroll in Autopay in the card, with Add payment method and See payment schedule below as next steps"
-                        loading="lazy"
-                        width="750"
-                        height="1708"
-                      />
-                      <div class="compare__after">
-                        <img
-                          src="assets/paytient/member-home-humana.webp"
-                          alt="Final home: Add payment method in the card, with See payment schedule below"
-                          loading="lazy"
-                          width="750"
-                          height="1708"
-                        />
-                      </div>
-                      <span class="compare__line"></span>
-                      <input
-                        type="range"
-                        min="0"
-                        max="100"
-                        value="50"
-                        aria-label="Drag to compare: Before research, Final"
-                      />
-                    </div>
-                  </div>
-                  <p class="caption">
-                    Members always tapped the top link, so it now asks for the step that comes
-                    first.
-                  </p>
-                </div>
-              </div>
-              <p class="tradeoff">
-                <strong>The tradeoff:</strong> Claims, payment history and account details are one
-                tap away in the navigation, not on home.
-              </p>
-            </section>
-
-            <!-- Challenge 3: Components first -->
-            <section class="section" id="components">
-              <h2>
-                Challenge #3: I paused new screens to rebuild the components, with accessibility
-                documented in each one
-              </h2>
-              <div class="decision decision--stacked">
-                <div>
-                  <h3>Constraint</h3>
-                  <p>
-                    We borrowed components to move fast, and they weren’t accessible. Every screen
-                    built on them would carry the problem to all three plans.
-                  </p>
-                </div>
-                <div>
-                  <h3>What I did</h3>
-                  <p>
-                    <strong>I got certified through Deque and rebuilt the components.</strong> Each
-                    one documents its ARIA labels, keyboard behavior and screen reader behavior. I
-                    also wrote a checklist for color, motion, touch targets and irreversible
-                    actions.
-                  </p>
-                  <figure class="figure">
-                    <img
-                      src="assets/paytient/accessibility-checklist.webp"
-                      alt="Accessibility checklist and guidance on color blindness"
-                      loading="lazy"
-                      width="2400"
-                      height="1113"
-                    />
-                    <figcaption>The checklist and guidance I wrote for designers.</figcaption>
-                  </figure>
-                </div>
-                <div>
-                  <h3>What changed</h3>
-                  <p>
-                    Engineers build accessible behavior from the component itself, and the team
-                    makes accessibility choices while exploring ideas, not at QA.
+                    <strong
+                      >I got certified through Deque, paused new screens and rebuilt the
+                      components.</strong
+                    >
+                    Text and spacing are bigger by default, with no setting to find. Touch targets
+                    are at least 44 px, and anything irreversible asks to confirm.
                   </p>
                   <figure class="figure">
                     <div
@@ -508,11 +543,34 @@
                       text and more padding for a larger touch target.
                     </figcaption>
                   </figure>
+                  <p class="decision__after-figure">
+                    Each component documents its ARIA labels, keyboard behavior and screen reader
+                    behavior. I also wrote a checklist and a guide, so designers make these choices
+                    while exploring ideas, not at QA.
+                  </p>
+                  <figure class="figure">
+                    <img
+                      src="assets/paytient/accessibility-checklist.webp"
+                      alt="Accessibility checklist and guidance on color blindness"
+                      loading="lazy"
+                      width="2400"
+                      height="1113"
+                    />
+                    <figcaption>The checklist and guidance I wrote for designers.</figcaption>
+                  </figure>
+                </div>
+                <div>
+                  <h3>What changed</h3>
+                  <p>
+                    One build serves every plan. A new brand is a set of tokens, not a redesign, and
+                    engineers build accessible behavior from the component itself.
+                  </p>
                 </div>
               </div>
               <p class="tradeoff">
-                <strong>The tradeoff:</strong> It cost design time up front, on a tight launch. In
-                return, every plan got the fixes at once, and new screens start accessible.
+                <strong>The tradeoff:</strong> Plans don’t get custom layouts, and rebuilding cost
+                design time on a tight launch. In return, an accessibility fix reaches every plan at
+                once.
               </p>
             </section>
 
@@ -539,6 +597,67 @@
               </blockquote>
             </section>
 
+            <!-- How I work with AI -->
+            <section class="section" id="ai">
+              <h2>How I work with AI: I wrote the design system down, so AI designs with it</h2>
+              <p>
+                AI explores quickly, but left alone it makes up its own buttons, colors and copy. So
+                I turned the design system into a skill: plain Markdown files that AI reads before
+                it designs anything. Writing them also gave our patterns one documented home.
+              </p>
+              <figure class="figure">
+                <img
+                  src="assets/paytient/skill-folder.webp"
+                  alt="The skill folder on GitHub, with Markdown files for color, components, layout patterns, and tone and voice"
+                  loading="lazy"
+                  width="2000"
+                  height="720"
+                />
+                <figcaption>
+                  One file each for color, components, layout, and tone and voice, plus one that
+                  ties them together. “M3P” is our short name for the Medicare Prescription Payment
+                  Plan.
+                </figcaption>
+              </figure>
+              <figure class="figure">
+                <img
+                  src="assets/paytient/skill-rules.webp"
+                  alt="The skill’s rules: select existing components, apply semantic color tokens, review copy against tone and voice, check client brand usage, and respect experience boundaries"
+                  loading="lazy"
+                  width="2000"
+                  height="1182"
+                />
+                <figcaption>
+                  The rules come first: never invent a pattern that already exists, and never
+                  hardcode a client’s color.
+                </figcaption>
+              </figure>
+              <p class="decision__after-figure">
+                <strong>Then I made it something the team can build with.</strong> The prototyping
+                kit has starter screens, all the client brands and a handoff checklist. Anything
+                that isn’t in the system gets marked as new, so engineers can tell it apart from a
+                component they already have.
+              </p>
+              <figure class="figure video-box">
+                <video
+                  data-loop
+                  muted
+                  playsinline
+                  preload="none"
+                  width="1600"
+                  height="1228"
+                  poster="assets/paytient/design-system-kit-poster.webp"
+                  aria-label="Scrolling through the prototyping kit: its files, the workflow, theme and brand switches, and the handoff checklist"
+                >
+                  <source src="assets/paytient/design-system-kit.mp4" type="video/mp4" />
+                </video>
+                <figcaption>
+                  The kit’s workflow, from a starter screen to a handoff that maps to production
+                  components.
+                </figcaption>
+              </figure>
+            </section>
+
             <!-- What comes next -->
             <section class="section" id="next-up">
               <h2>What comes next</h2>
@@ -560,6 +679,44 @@
             <!-- Gallery -->
             <section class="section" id="gallery">
               <h2>Gallery</h2>
+              <div class="phone-videos">
+                <figure class="figure video-box phone-video">
+                  <video
+                    data-loop
+                    muted
+                    playsinline
+                    preload="none"
+                    width="798"
+                    height="1678"
+                    poster="assets/paytient/member-opt-in-poster.webp"
+                    aria-label="A member’s representative opting in: checking eligibility, agreeing to the terms, adding their details, then landing on home"
+                  >
+                    <source src="assets/paytient/member-opt-in.mp4" type="video/mp4" />
+                  </video>
+                  <figcaption>
+                    <strong>Opt in.</strong> Eligibility, consent and a representative’s details,
+                    for anyone helping a parent or spouse.
+                  </figcaption>
+                </figure>
+                <figure class="figure video-box phone-video">
+                  <video
+                    data-loop
+                    muted
+                    playsinline
+                    preload="none"
+                    width="798"
+                    height="1678"
+                    poster="assets/paytient/member-make-payment-poster.webp"
+                    aria-label="A member paying the $120 minimum: choosing an amount and method, previewing, then confirming"
+                  >
+                    <source src="assets/paytient/member-make-payment.mp4" type="video/mp4" />
+                  </video>
+                  <figcaption>
+                    <strong>Make a payment.</strong> Three steps, with a preview before any money
+                    moves.
+                  </figcaption>
+                </figure>
+              </div>
               <div class="gallery">
                 <figure class="figure">
                   <img
@@ -580,6 +737,26 @@
                     height="976"
                   />
                   <figcaption>The four domains that became the navigation.</figcaption>
+                </figure>
+                <figure class="figure">
+                  <img
+                    src="assets/paytient/white-label-tokens.webp"
+                    alt="Brand tokens for Humana, CarePlus and Express Scripts applied to the same layout"
+                    loading="lazy"
+                    width="2400"
+                    height="903"
+                  />
+                  <figcaption>Five brand tokens per plan. Everything else is shared.</figcaption>
+                </figure>
+                <figure class="figure">
+                  <img
+                    src="assets/paytient/design-system.webp"
+                    alt="Components in the white-label design system"
+                    loading="lazy"
+                    width="2400"
+                    height="1080"
+                  />
+                  <figcaption>Components with a brand property.</figcaption>
                 </figure>
               </div>
             </section>
