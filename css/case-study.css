@@ -578,6 +578,79 @@ figure {
   line-height: 1.5;
 }
 
+/* ---------- Member profile: one person, one number, what they need ---------- */
+
+.member-profile {
+  margin-top: 28px;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+}
+
+.section .member-profile h3 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.member-profile p {
+  margin: 0;
+}
+
+.member-profile h3 + p {
+  color: var(--muted);
+}
+
+.member-profile__body {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 24px 36px;
+  margin: 24px 0;
+}
+
+.member-profile .member-profile__stat {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 24px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent) 10%, var(--card));
+}
+
+.member-profile__stat b {
+  font-size: 64px;
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  color: var(--accent);
+}
+
+.member-profile h4 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.member-profile ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.member-profile li + li {
+  margin-top: 8px;
+}
+
+.member-profile li::marker,
+.member-profile .member-profile__need {
+  color: var(--accent);
+}
+
+@media (max-width: 700px) {
+  .member-profile__body {
+    grid-template-columns: 1fr;
+  }
+}
+
 .findings-table {
   width: 100%;
   border-collapse: collapse;
