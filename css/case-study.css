@@ -2029,14 +2029,7 @@ figure {
 
 .states {
   display: grid;
-  gap: 20px;
-}
-
-.states__panel {
-  padding: clamp(18px, 2.5vw, 26px);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: var(--card);
+  gap: 36px;
 }
 
 .section .states h4 {
@@ -2068,7 +2061,7 @@ figure {
   height: 12px;
   border-radius: 50%;
   background: #e8492a;
-  box-shadow: 0 0 0 2px var(--card);
+  box-shadow: 0 0 0 2px var(--bg);
 }
 
 .state--new {
