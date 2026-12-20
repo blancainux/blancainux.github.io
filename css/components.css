@@ -58,6 +58,13 @@
   object-position: top;
 }
 
+/* A recording of the screen alone, shorter than the outline. The clip trims the
+   recorded phone's own rounded corners, and the white below continues the tab bar. */
+.phone--recording video {
+  height: auto;
+  clip-path: inset(0 round 0 0 6px 6px / 0 0 20px 20px);
+}
+
 .monitor {
   position: relative;
   background: #161616;

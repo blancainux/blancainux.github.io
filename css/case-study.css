@@ -110,6 +110,11 @@
   aspect-ratio: 9 / 18;
 }
 
+/* Beside the row, so it doesn't cover a phone on small screens. */
+.hero-visual--phones .video-toggle {
+  right: -10px;
+}
+
 /* ---------- Body layout and side list ---------- */
 
 .case-layout {
