@@ -58,10 +58,23 @@
   object-position: top;
 }
 
-/* A recording of the screen alone, shorter than the outline. The clip trims the
-   recorded phone's own rounded corners, and the white below continues the tab bar. */
-.phone--recording video {
+/* Phones cropped to a screen recording, so its tab bar sits on the bottom edge.
+   Still images beside the recording are cropped to the same height. */
+.phone--cropped {
+  top: auto;
+  bottom: 0;
+  aspect-ratio: auto;
+}
+
+.phone--cropped video,
+.phone--cropped img {
+  display: block;
   height: auto;
+  aspect-ratio: 564 / 1106;
+}
+
+/* Trims the rounded corners of the phone that was recorded. */
+.phone--cropped video {
   clip-path: inset(0 round 0 0 6px 6px / 0 0 20px 20px);
 }
 
