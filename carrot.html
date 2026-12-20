@@ -716,21 +716,21 @@
                     <strong>I gave every claim a status history.</strong> Processors see who changed
                     the claim and when, with notes and dated uploads, on the page they already use.
                   </p>
-                  <div class="compare compare--trim">
+                  <div class="compare compare--framed theme-carrot">
                     <img
-                      src="assets/carrot/claim-page-before.webp"
-                      alt="Claim page before"
+                      src="assets/carrot/claims-queue-before.webp"
+                      alt="Claims queue before: received date, country, type, company, name and disposition code"
                       loading="lazy"
-                      width="2047"
-                      height="1177"
+                      width="2000"
+                      height="1250"
                     />
                     <div class="compare__after">
                       <img
-                        src="assets/carrot/claim-page-after.webp"
-                        alt="Claim page with member notes, dated documents and a status history table"
+                        src="assets/carrot/claims-queue-after.webp"
+                        alt="Claims queue after: the same list with two new columns, Status updated and Updated by"
                         loading="lazy"
-                        width="2052"
-                        height="1177"
+                        width="2000"
+                        height="1250"
                       />
                     </div>
                     <span class="compare__line"></span>
@@ -741,10 +741,45 @@
                       min="0"
                       max="100"
                       value="50"
-                      aria-label="Drag to compare the processor claim page: Before, After"
+                      aria-label="Drag to compare the claims queue: Before, After"
                     />
                   </div>
-                  <p class="caption">The processor’s claim page.</p>
+                  <p class="caption">
+                    <strong>The queue.</strong> Two new columns, Status updated and Updated by, show
+                    who touched each claim last.
+                  </p>
+                  <div class="compare compare--framed theme-carrot">
+                    <img
+                      src="assets/carrot/claims-expense-before.webp"
+                      alt="Expense page before: one document, an empty state field, and a status history with a single Received row"
+                      loading="lazy"
+                      width="2000"
+                      height="1990"
+                    />
+                    <div class="compare__after">
+                      <img
+                        src="assets/carrot/claims-expense-after.webp"
+                        alt="Expense page after: the member’s dated notes, each document with its upload date, and a status history showing Received, Needs member uploads by the processor, then Received again from the member"
+                        loading="lazy"
+                        width="2000"
+                        height="1990"
+                      />
+                    </div>
+                    <span class="compare__line"></span>
+                    <span class="compare__label compare__label--before">Before</span>
+                    <span class="compare__label compare__label--after">After</span>
+                    <input
+                      type="range"
+                      min="0"
+                      max="100"
+                      value="50"
+                      aria-label="Drag to compare the expense page: Before, After"
+                    />
+                  </div>
+                  <p class="caption">
+                    <strong>The expense.</strong> The member’s notes and uploads are dated, and the
+                    status history shows each change and who made it.
+                  </p>
                   <figure class="figure video-box">
                     <video
                       data-loop
