@@ -171,6 +171,19 @@
   aspect-ratio: auto;
 }
 
+/* Three phones in a row: the first and last sit either side of the centred one. */
+.project-visual--phones .phone {
+  width: 29%;
+}
+
+.project-visual--phones .phone:first-of-type {
+  left: 18%;
+}
+
+.project-visual--phones .phone:last-of-type {
+  left: 82%;
+}
+
 .project-summary {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 150px;
