@@ -1108,7 +1108,7 @@ figure {
   position: static;
   transform: none;
   aspect-ratio: auto;
-  border-bottom: 6px solid #111;
+  border: 6px solid #111;
   border-radius: 30px;
   box-shadow: 0 0 0 1px var(--line); /* keeps the outline visible in dark mode */
 }
