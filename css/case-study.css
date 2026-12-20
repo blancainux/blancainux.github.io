@@ -1842,22 +1842,10 @@ figure {
   color: var(--muted);
 }
 
-/* ---------- Carrot: desktop screens side by side ---------- */
+/* ---------- Carrot: a run of before and after sliders ---------- */
 
-.explorations.explorations--desktop img {
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  box-shadow: 0 8px 24px rgb(0 0 0 / 0.08);
-}
-
-.explorations--desktop + .compare {
+.caption + .compare {
   margin-top: 40px;
-}
-
-@media (max-width: 700px) {
-  .explorations.explorations--desktop {
-    grid-template-columns: 1fr;
-  }
 }
 
 /* ---------- Carrot: survey answers as a bar chart ---------- */
