@@ -782,6 +782,16 @@ figure {
   transform: rotate(45deg);
 }
 
+/* Not ticked yet. */
+.checklist .is-open::before {
+  border: 1.5px solid var(--muted);
+  background: none;
+}
+
+.checklist .is-open::after {
+  content: none;
+}
+
 @media (max-width: 700px) {
   .checklist {
     grid-template-columns: 1fr;
