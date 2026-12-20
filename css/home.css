@@ -110,7 +110,14 @@
   stroke-linejoin: round;
 }
 
-/* The lighter strokes of the two-tone icons. */
+/* Solid logos look larger than line icons, so they get a little room around them. */
+.contact-links .logo {
+  padding: 3px;
+  fill: currentColor;
+  stroke: none;
+}
+
+/* The lighter strokes of the two-tone icon. */
 .contact-links .soft {
   opacity: 0.3;
 }
