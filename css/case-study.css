@@ -245,6 +245,57 @@ figure {
   top: 10px;
 }
 
+/* ---------- Explorations side by side, then the one that was chosen ---------- */
+
+.explorations {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px 28px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.explorations img,
+.figure.phone-video.phone-video--screen video {
+  width: 100%;
+  height: auto;
+  border: 5px solid #111;
+  border-radius: 12% / 6%;
+  box-shadow: 0 0 0 1px var(--line); /* keeps the outline visible in dark mode */
+}
+
+.section .decision .explorations p {
+  margin: 14px 0 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.final-screen {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px 80px;
+  align-items: center;
+  margin-top: 28px;
+}
+
+.final-screen ul {
+  flex: 1 1 280px;
+  margin: 0;
+  padding-left: 18px;
+}
+
+.final-screen li + li {
+  margin-top: 14px;
+}
+
+@media (max-width: 700px) {
+  .explorations {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 16px;
+  }
+}
+
 /* For recordings with controls in the top right corner. */
 .figure.video-box--toggle-left .video-toggle {
   right: auto;
@@ -1654,61 +1705,6 @@ figure {
 .ds-switch:has([value='careplus']:checked) [data-client='careplus'],
 .ds-switch:has([value='express']:checked) [data-client='express'] {
   display: block;
-}
-
-/* ---------- Plan strip: home with one plan, and with more than one ---------- */
-
-.plan-home {
-  width: 340px;
-  max-width: 100%;
-  padding: 16px;
-  border: 1px solid #d4d4d8;
-  border-radius: 14px;
-  background: #fff;
-  color: #18181b;
-  font-size: 15px;
-  line-height: 1.4;
-}
-
-.plan-strip {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  min-height: 64px;
-  padding-bottom: 12px;
-  border-bottom: 1px solid #d4d4d8;
-}
-
-.plan-strip b {
-  display: inline;
-  font-weight: 600;
-  color: inherit;
-}
-
-.plan-strip .plan-strip__state {
-  color: #15803d;
-}
-
-.plan-strip .plan-strip__name {
-  display: block;
-}
-
-.plan-strip__link {
-  flex: none;
-  font-weight: 600;
-  color: #612166;
-}
-
-.plan-home__due {
-  padding: 20px 0 8px;
-  text-align: center;
-}
-
-.plan-home__due strong {
-  display: block;
-  font-size: 34px;
-  line-height: 1.2;
 }
 
 /* A paragraph that follows a figure inside the same block. */

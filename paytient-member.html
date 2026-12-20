@@ -349,79 +349,156 @@
             <!-- Challenge 2: Multiple plans -->
             <section class="section" id="plans">
               <h2>
-                Challenge #2: A client needed multiple plans, so I kept home to one plan at a time
+                Challenge #2: Some members had more than one plan, so I made switching easy without
+                burying what they owe
               </h2>
               <div class="decision decision--stacked">
                 <div>
                   <h3>Constraint</h3>
                   <p>
-                    The requirement came in from a client after home was designed around one plan
-                    and one amount due. Some members have more than one plan, and they needed a way
-                    to see each of them.
+                    The requirement came in from a client after home was designed around one plan.
+                    An estimated 18% of members had more than one. They needed to know which plan
+                    and year they were looking at, switch between them, and check each balance.
                   </p>
                 </div>
                 <div>
-                  <h3>What I did</h3>
+                  <h3>What I explored</h3>
                   <p>
                     <strong
-                      >I used AI to explore different ways to show more than one plan, then made the
-                      call myself.</strong
+                      >My first design was a good start, but I was stuck. So I used AI to
+                      explore.</strong
                     >
-                    I chose the quietest option: a strip above the amount due that names the plan
-                    you’re viewing, with a link to switch.
+                    I had already set up my design system for it, so I could compare options in
+                    minutes instead of spending hours drawing screens by hand.
                   </p>
-                  <figure class="figure">
-                    <div
-                      class="ds-demo"
-                      role="img"
-                      aria-label="The plan strip on home. With one plan it only names the plan. With more than one plan it adds a Switch plan link."
-                    >
-                      <div class="ds-demo__item">
-                        <div class="plan-home">
-                          <div class="plan-strip">
-                            <span
-                              >You’re viewing: <b class="plan-strip__state">Active plan</b
-                              ><b class="plan-strip__name">Gold Medicare Plan</b></span
-                            >
-                          </div>
-                          <div class="plan-home__due">
-                            <span>Minimum payment due</span><strong>$120.00</strong>
-                          </div>
-                        </div>
-                        <p><b>One plan</b></p>
-                      </div>
-                      <div class="ds-demo__item">
-                        <div class="plan-home">
-                          <div class="plan-strip">
-                            <span
-                              >You’re viewing: <b class="plan-strip__state">Active plan</b
-                              ><b class="plan-strip__name">Gold Medicare Plan</b></span
-                            ><span class="plan-strip__link">Switch plan</span>
-                          </div>
-                          <div class="plan-home__due">
-                            <span>Minimum payment due</span><strong>$120.00</strong>
-                          </div>
-                        </div>
-                        <p><b>More than one plan</b></p>
-                      </div>
-                    </div>
-                    <figcaption>
-                      The plan strip, redrawn. The switch link shows only for members who need it.
-                    </figcaption>
-                  </figure>
+                  <ol class="explorations">
+                    <li>
+                      <img
+                        src="assets/paytient/plans-original.webp"
+                        alt="Home with a strip on top that names an inactive plan and its start date, with a Switch Plan link"
+                        loading="lazy"
+                        width="776"
+                        height="1550"
+                      />
+                      <p>
+                        <strong>My first design.</strong> It named the plan and let members switch,
+                        but the strip was tall and pushed the balance down.
+                      </p>
+                    </li>
+                    <li>
+                      <img
+                        src="assets/paytient/plans-list.webp"
+                        alt="Home that opens with a list of two plans, each with its own balance"
+                        loading="lazy"
+                        width="776"
+                        height="1550"
+                      />
+                      <p>
+                        <strong>A list of plans.</strong> Every plan was easy to reach, but paying a
+                        balance or adding a payment method was no longer the main action.
+                      </p>
+                    </li>
+                    <li>
+                      <img
+                        src="assets/paytient/plans-tabs.webp"
+                        alt="Home with two tabs on top, Current and Ended, each with its dates"
+                        loading="lazy"
+                        width="776"
+                        height="1550"
+                      />
+                      <p>
+                        <strong>Tabs.</strong> Clear with two plans. We expected members to have
+                        more over time, and tabs wouldn’t scale.
+                      </p>
+                    </li>
+                    <li>
+                      <img
+                        src="assets/paytient/plans-banner.webp"
+                        alt="Home with a gray banner that names the plan, with an Active badge and a Change button"
+                        loading="lazy"
+                        width="776"
+                        height="1550"
+                      />
+                      <p>
+                        <strong>A banner.</strong> Cleaner, with a button that was clear to tap. But
+                        banners already meant notices, like a past-due statement.
+                      </p>
+                    </li>
+                    <li>
+                      <img
+                        src="assets/paytient/plans-in-card.webp"
+                        alt="Home with the plan name and a Switch plan button inside the balance card"
+                        loading="lazy"
+                        width="776"
+                        height="1550"
+                      />
+                      <p>
+                        <strong>Inside the balance card.</strong> It pushed the balance down and
+                        gave one card too many competing actions.
+                      </p>
+                    </li>
+                    <li>
+                      <img
+                        src="assets/paytient/plans-own-card.webp"
+                        alt="Home with two white cards stacked on the green header, one for the plan and one for the balance"
+                        loading="lazy"
+                        width="776"
+                        height="1550"
+                      />
+                      <p>
+                        <strong>Its own card.</strong> Two white cards looked equally important, so
+                        the balance lost its place as the main one.
+                      </p>
+                    </li>
+                  </ol>
                 </div>
                 <div>
-                  <h3>What changed</h3>
+                  <h3>What I chose</h3>
                   <p>
-                    Members with several plans can move between them, and everyone else sees the
-                    same simple home. The amount due stays the largest thing on the screen either
-                    way.
+                    <strong
+                      >I went back to my first idea and improved it with what the others taught
+                      me.</strong
+                    >
                   </p>
+                  <div class="final-screen">
+                    <figure class="figure video-box phone-video phone-video--screen">
+                      <video
+                        data-loop
+                        muted
+                        playsinline
+                        preload="none"
+                        width="776"
+                        height="1550"
+                        poster="assets/paytient/member-plan-switch-poster.webp"
+                        aria-label="Final design: scrolling home while the plan name and the Change button stay at the top of the screen"
+                      >
+                        <source src="assets/paytient/member-plan-switch.mp4" type="video/mp4" />
+                      </video>
+                    </figure>
+                    <ul>
+                      <li>
+                        <strong>Always in reach.</strong> The plan and the way to change it stay at
+                        the top as members scroll.
+                      </li>
+                      <li>
+                        <strong>A clear button.</strong> “Change” comes from the banner exploration
+                        and replaces my text link.
+                      </li>
+                      <li>
+                        <strong>The year, in the name.</strong> Status, plan and year now read as
+                        one phrase, so the strip is shorter and the balance sits higher.
+                      </li>
+                      <li>
+                        <strong>One main card.</strong> The balance and the next step stay the focus
+                        of the page.
+                      </li>
+                    </ul>
+                  </div>
                 </div>
               </div>
               <p class="tradeoff">
-                <strong>The tradeoff:</strong> Members with several plans see one amount at a time,
-                not a combined total.
+                <strong>The tradeoff:</strong> Members see one plan’s balance at a time. To compare
+                plans, they have to switch.
               </p>
             </section>
 
