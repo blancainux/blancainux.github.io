@@ -2051,3 +2051,31 @@ figure {
     display: none;
   }
 }
+
+/* ---------- Carrot: the research plan, as a table ---------- */
+
+.section .research-plan h3 {
+  margin: 0 0 16px;
+  font-size: 18px;
+}
+
+.research-plan .findings-table th:first-child,
+.research-plan .findings-table td:first-child {
+  width: 64px;
+}
+
+.research-plan .findings-table th,
+.research-plan .findings-table td {
+  width: auto;
+  font-weight: 400;
+}
+
+.research-plan .findings-table th {
+  font-weight: 600;
+}
+
+.research-plan p {
+  margin: 16px 0 0;
+  font-size: 16px;
+  line-height: 1.55;
+}
