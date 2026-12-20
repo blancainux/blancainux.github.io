@@ -89,6 +89,7 @@
             <a href="#journey-map">End-to-end map</a>
             <a href="#full-pages">Challenge #2: Full pages</a>
             <a href="#two-actions">Challenge #3: Two actions</a>
+            <a href="#ai">How I work with AI</a>
             <a href="#outcome">Outcome</a>
             <a href="#next-up">What comes next</a>
             <a href="#gallery">Gallery</a>
@@ -693,6 +694,52 @@
               </p>
             </section>
 
+            <!-- How I work with AI -->
+            <section class="section" id="ai">
+              <h2>
+                How I work with AI: I handed engineers a working prototype, not static redlines
+              </h2>
+              <p>
+                I prototype with Claude in our real components, so a design already behaves like the
+                product when I hand it off. The team says it makes changes easier to ship.
+              </p>
+              <figure class="figure video-box">
+                <div class="trim-browser-bar">
+                  <video
+                    data-loop
+                    muted
+                    playsinline
+                    preload="metadata"
+                    aria-label="Coded prototype of the final console"
+                  >
+                    <source src="assets/paytient/console-prototype.mp4" type="video/mp4" />
+                  </video>
+                </div>
+                <figcaption>The final design, handed off as a coded prototype.</figcaption>
+              </figure>
+              <p class="decision__after-figure">
+                The prototype carries its own specs. I added a panel that shows engineers the size,
+                spacing and code of anything they click.
+              </p>
+              <figure class="figure">
+                <img
+                  src="assets/paytient/console-spec-panel.webp"
+                  alt="The spec panel open beside the console. The Make payment button is selected, with its distance to the page edges measured in red and its size, padding and gap listed in the panel"
+                  loading="lazy"
+                  width="1628"
+                  height="1520"
+                />
+                <figcaption>
+                  The spec panel, up close, measuring the Make payment button.
+                </figcaption>
+              </figure>
+              <p class="decision__after-figure">
+                Claude builds from
+                <a href="paytient-member.html#ai">the design system I wrote down for it</a>, so
+                prototypes stay consistent with our patterns.
+              </p>
+            </section>
+
             <!-- Outcome -->
             <section class="section" id="outcome">
               <h2>Payments the business could count on, with almost no disputes</h2>
@@ -733,39 +780,6 @@
                 <figcaption>
                   A disputed payment, then a failed one retried with another method.
                 </figcaption>
-              </figure>
-              <p class="spaced-text">
-                The work also changed how we build. I documented the design system in markdown,
-                prototyped in our real components, and handed engineers a coded spec panel with
-                annotations in place of static redlines. The team says it already makes changes
-                easier to ship.
-              </p>
-              <figure class="figure">
-                <img
-                  src="assets/paytient/console-spec-panel.webp"
-                  alt="The spec panel open beside the console. The Make payment button is selected, with its distance to the page edges measured in red and its size, padding and gap listed in the panel"
-                  loading="lazy"
-                  width="1628"
-                  height="1520"
-                />
-                <figcaption>
-                  The spec panel, up close. Engineers click any element to get its size, spacing and
-                  code.
-                </figcaption>
-              </figure>
-              <figure class="figure video-box">
-                <div class="trim-browser-bar">
-                  <video
-                    data-loop
-                    muted
-                    playsinline
-                    preload="metadata"
-                    aria-label="Coded prototype of the final console"
-                  >
-                    <source src="assets/paytient/console-prototype.mp4" type="video/mp4" />
-                  </video>
-                </div>
-                <figcaption>The final design, handed off as a coded prototype.</figcaption>
               </figure>
             </section>
 
