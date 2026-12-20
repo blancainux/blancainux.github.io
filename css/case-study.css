@@ -2024,3 +2024,103 @@ figure {
   font-size: 16px;
   line-height: 1.55;
 }
+
+/* ---------- Carrot: claim states, before and proposed ---------- */
+
+.states {
+  display: grid;
+  gap: 20px;
+}
+
+.states__panel {
+  padding: clamp(18px, 2.5vw, 26px);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+}
+
+.section .states h4 {
+  margin: 0 0 16px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.state {
+  position: relative;
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: #fff;
+  background: #555;
+}
+
+/* A dot on the corner marks a state a claim ends in. */
+.state--end::after {
+  content: '';
+  position: absolute;
+  right: -5px;
+  bottom: -5px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #e8492a;
+  box-shadow: 0 0 0 2px var(--card);
+}
+
+.state--new {
+  color: #0d3b1e;
+  background: #abf3c3;
+}
+
+.states__path {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 26px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.states__path li + li::before {
+  content: '→';
+  position: absolute;
+  left: -21px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+  font-weight: 400;
+}
+
+/* Branches leave from Received, the first state on the path. */
+.states__branches {
+  margin: 4px 0 0 22px;
+  padding: 0 0 0 18px;
+  list-style: none;
+  border-left: 1.5px solid var(--line);
+}
+
+.states__branches li {
+  position: relative;
+  padding-top: 18px;
+}
+
+.states__branches li::before {
+  content: '';
+  position: absolute;
+  left: -18px;
+  top: 35px;
+  width: 14px;
+  border-top: 1.5px solid var(--line);
+}
+
+.states__branches p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--muted);
+}
