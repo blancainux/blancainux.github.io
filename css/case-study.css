@@ -1808,3 +1808,246 @@ figure {
 .section > p.decision__after-figure {
   margin-top: 32px;
 }
+
+/* ---------- Carrot: one share as a big number and a bar ---------- */
+
+.share-stat {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 16px clamp(28px, 5vw, 64px);
+  align-items: center;
+}
+
+.share-stat .share-stat__number {
+  grid-row: span 2;
+  margin: 0;
+  font-size: clamp(72px, 10vw, 128px);
+  font-weight: 600;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  color: var(--accent);
+}
+
+.share-stat__bar {
+  height: 28px;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--muted) 18%, transparent);
+  overflow: hidden;
+}
+
+.share-stat__bar span {
+  display: block;
+  width: 78%;
+  height: 100%;
+  background: var(--accent);
+}
+
+.share-stat .share-stat__label {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+/* ---------- Carrot: what one interview costs ---------- */
+
+.cost-stat {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 28px;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+}
+
+.cost-stat p {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.cost-stat b {
+  font-size: clamp(40px, 6vw, 64px);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--accent);
+}
+
+.cost-stat span {
+  margin-top: 6px;
+  color: var(--muted);
+}
+
+.cost-stat .cost-stat__equals {
+  font-size: 40px;
+  color: var(--muted);
+}
+
+/* ---------- Carrot: desktop screens side by side ---------- */
+
+.explorations.explorations--desktop img {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.08);
+}
+
+.explorations--desktop + .compare {
+  margin-top: 40px;
+}
+
+@media (max-width: 700px) {
+  .explorations.explorations--desktop {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Carrot: survey answers as a bar chart ---------- */
+
+.rating-chart {
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+}
+
+.rating-chart .rating-chart__question {
+  margin: 0 0 24px;
+  font-weight: 500;
+}
+
+.rating-chart__bars {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+  align-items: end;
+  height: 200px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-bottom: 1px solid var(--line);
+}
+
+.rating-chart__bars li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  height: 100%;
+}
+
+.rating-chart__bars li::before {
+  content: '';
+  order: 1;
+  width: 100%;
+  height: calc(var(--share) * 100% * 0.8);
+  border-radius: 6px 6px 0 0;
+  background: var(--accent);
+}
+
+.rating-chart__bars b {
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.rating-chart__bars span {
+  position: absolute;
+  bottom: -28px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.rating-chart__bars {
+  margin-bottom: 28px;
+}
+
+/* ---------- Carrot: the brief at the top of a design review ---------- */
+
+.crit-brief {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.crit-brief__card {
+  padding: clamp(20px, 3vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+}
+
+.section .crit-brief h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+
+.crit-brief h3::before {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  flex: none;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.crit-brief__card--yes h3::before {
+  content: '✓';
+  background: #2f7d32;
+}
+
+.crit-brief__card--no h3::before {
+  content: '✕';
+  background: #b3261e;
+}
+
+.crit-brief ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.crit-brief li + li {
+  margin-top: 6px;
+}
+
+.crit-brief .crit-brief__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 18px;
+  padding: 0;
+  list-style: none;
+}
+
+.crit-brief__tags li,
+.crit-brief__tags li + li {
+  margin: 0;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  background: color-mix(in srgb, var(--muted) 14%, transparent);
+}
+
+@media (max-width: 700px) {
+  .crit-brief {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .cost-stat {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cost-stat .cost-stat__equals {
+    display: none;
+  }
+}
