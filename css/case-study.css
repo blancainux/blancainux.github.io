@@ -2117,3 +2117,14 @@ figure {
   line-height: 1.45;
   color: var(--muted);
 }
+
+/* ---------- A recording on the case study's own color ---------- */
+
+.figure.video-framed video {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding: clamp(12px, 4%, 40px);
+  border-radius: 12px;
+  background: var(--field);
+}
