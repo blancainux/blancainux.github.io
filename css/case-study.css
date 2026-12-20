@@ -1809,45 +1809,6 @@ figure {
   margin-top: 32px;
 }
 
-/* ---------- Carrot: one share as a big number and a bar ---------- */
-
-.share-stat {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: 16px clamp(28px, 5vw, 64px);
-  align-items: center;
-}
-
-.share-stat .share-stat__number {
-  grid-row: span 2;
-  margin: 0;
-  font-size: clamp(72px, 10vw, 128px);
-  font-weight: 600;
-  line-height: 0.9;
-  letter-spacing: -0.04em;
-  color: var(--accent);
-}
-
-.share-stat__bar {
-  height: 28px;
-  border-radius: 6px;
-  background: color-mix(in srgb, var(--muted) 18%, transparent);
-  overflow: hidden;
-}
-
-.share-stat__bar span {
-  display: block;
-  width: 78%;
-  height: 100%;
-  background: var(--accent);
-}
-
-.share-stat .share-stat__label {
-  margin: 0;
-  font-size: 17px;
-  line-height: 1.45;
-}
-
 /* ---------- Carrot: what one interview costs ---------- */
 
 .cost-stat {
