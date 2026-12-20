@@ -711,6 +711,83 @@ figure {
   }
 }
 
+/* ---------- Checklist: groups of ticked items in two columns ---------- */
+
+.checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px 48px;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+}
+
+.checklist h4 {
+  margin: 0 0 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.checklist ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.checklist ul + h4 {
+  margin-top: 28px;
+}
+
+.checklist li {
+  position: relative;
+  padding-left: 32px;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.checklist li + li {
+  margin-top: 14px;
+}
+
+.checklist li b {
+  display: block;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* The box, then the tick inside it. */
+.checklist li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 18px;
+  height: 18px;
+  border-radius: 5px;
+  background: var(--accent-fill);
+}
+
+.checklist li::after {
+  content: '';
+  position: absolute;
+  left: 6px;
+  top: 5px;
+  width: 6px;
+  height: 10px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+@media (max-width: 700px) {
+  .checklist {
+    grid-template-columns: 1fr;
+  }
+}
+
 .findings-table {
   width: 100%;
   border-collapse: collapse;
