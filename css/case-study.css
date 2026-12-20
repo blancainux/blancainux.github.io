@@ -909,6 +909,70 @@ figure {
   }
 }
 
+/* ---------- A screen with numbered dots, explained in the list below it ---------- */
+
+.callouts__screen {
+  position: relative;
+}
+
+.callouts__dot,
+.callouts__list li::before {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--card);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.callouts__dot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 3px var(--card);
+}
+
+.callouts__list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 32px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: callout;
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.callouts__list li {
+  position: relative;
+  padding-left: 40px;
+  counter-increment: callout;
+}
+
+.callouts__list li::before {
+  content: counter(callout);
+  position: absolute;
+  top: -2px;
+  left: 0;
+}
+
+@media (max-width: 700px) {
+  .callouts__list {
+    grid-template-columns: 1fr;
+  }
+  .callouts__dot {
+    width: 20px;
+    height: 20px;
+    font-size: 11px;
+    box-shadow: 0 0 0 2px var(--card);
+  }
+}
+
 .action-screens {
   display: grid;
   grid-template-columns: 1fr 1fr;

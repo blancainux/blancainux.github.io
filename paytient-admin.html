@@ -553,6 +553,48 @@
                       on one page.
                     </figcaption>
                   </figure>
+                  <figure class="figure callouts">
+                    <div class="callouts__screen">
+                      <img
+                        src="assets/paytient/console-payment-callouts.webp"
+                        alt="Final Make a payment page for Elise Lee, with the plan in the sidebar, the amount and method in the middle, the minimum due and due date on the right, and a script to read aloud above the Make payment button"
+                        loading="lazy"
+                        width="1800"
+                        height="1217"
+                      />
+                      <span class="callouts__dot" style="left: 41.5%; top: 6.7%" aria-hidden="true"
+                        >1</span
+                      >
+                      <span class="callouts__dot" style="left: 15.6%; top: 37.9%" aria-hidden="true"
+                        >2</span
+                      >
+                      <span class="callouts__dot" style="left: 97.6%; top: 11.1%" aria-hidden="true"
+                        >3</span
+                      >
+                      <span class="callouts__dot" style="left: 90.5%; top: 89%" aria-hidden="true"
+                        >4</span
+                      >
+                    </div>
+                    <figcaption>
+                      <ol class="callouts__list">
+                        <li>
+                          <strong>The member’s name</strong> appears on every action, so the payment
+                          goes to the right person’s balance.
+                        </li>
+                        <li>
+                          <strong>The plan being paid</strong> is always in view, to avoid mistakes.
+                        </li>
+                        <li>
+                          <strong>The amount and due date</strong> stay in view, to help agents
+                          prevent a past-due balance.
+                        </li>
+                        <li>
+                          <strong>The script</strong> prompts the agent to confirm the amount out
+                          loud before continuing.
+                        </li>
+                      </ol>
+                    </figcaption>
+                  </figure>
                 </div>
               </div>
               <p class="tradeoff">
@@ -671,11 +713,46 @@
                 </div>
               </div>
               <p class="spaced-text">
+                I designed for the payments that don’t go through, too. A disputed payment tells the
+                agent there’s nothing to do yet. A failed one gives them the words to say, and a
+                retry that already has the amount filled in.
+              </p>
+              <figure class="figure video-box">
+                <video
+                  data-loop
+                  muted
+                  playsinline
+                  preload="none"
+                  width="1600"
+                  height="878"
+                  poster="assets/paytient/console-failed-payment-poster.webp"
+                  aria-label="Opening a disputed payment, then a failed payment, and retrying it with another method"
+                >
+                  <source src="assets/paytient/console-failed-payment.mp4" type="video/mp4" />
+                </video>
+                <figcaption>
+                  A disputed payment, then a failed one retried with another method.
+                </figcaption>
+              </figure>
+              <p class="spaced-text">
                 The work also changed how we build. I documented the design system in markdown,
                 prototyped in our real components, and handed engineers a coded spec panel with
                 annotations in place of static redlines. The team says it already makes changes
                 easier to ship.
               </p>
+              <figure class="figure">
+                <img
+                  src="assets/paytient/console-spec-panel.webp"
+                  alt="The spec panel open beside the console. The Make payment button is selected, with its distance to the page edges measured in red and its size, padding and gap listed in the panel"
+                  loading="lazy"
+                  width="1628"
+                  height="1520"
+                />
+                <figcaption>
+                  The spec panel, up close. Engineers click any element to get its size, spacing and
+                  code.
+                </figcaption>
+              </figure>
               <figure class="figure video-box">
                 <div class="trim-browser-bar">
                   <video
@@ -733,6 +810,24 @@
                   <figcaption>
                     <strong>Opt in a member.</strong> The script, the consent and the
                     representative’s details are all on one page.
+                  </figcaption>
+                </figure>
+                <figure class="figure video-box">
+                  <video
+                    data-loop
+                    muted
+                    playsinline
+                    preload="none"
+                    width="1600"
+                    height="822"
+                    poster="assets/paytient/console-enrollment-record-poster.webp"
+                    aria-label="Opening an opt-out record from the participation log"
+                  >
+                    <source src="assets/paytient/console-enrollment-record.mp4" type="video/mp4" />
+                  </video>
+                  <figcaption>
+                    <strong>Look up an enrollment.</strong> Every opt in and opt out is logged, and
+                    each row opens the full record.
                   </figcaption>
                 </figure>
                 <figure class="figure video-box">
