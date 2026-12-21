@@ -2018,3 +2018,15 @@ figure {
     grid-template-columns: 1fr;
   }
 }
+
+/* A small detail, such as a note, shown at about its real size. */
+.figure.figure--small img {
+  max-width: 420px;
+}
+
+/* When the two numbers stack, the sign between them has nothing to point at. */
+@media (max-width: 560px) {
+  .cost-stat .cost-stat__equals {
+    display: none;
+  }
+}
