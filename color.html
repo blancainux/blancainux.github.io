@@ -234,6 +234,43 @@
                 />
                 <figcaption>Notes from my cognitive walkthrough of an existing report.</figcaption>
               </figure>
+              <h3 class="flagged-title">Things I flagged, and what I designed later</h3>
+              <table class="findings-table">
+                <thead>
+                  <tr>
+                    <th scope="col">What I flagged</th>
+                    <th scope="col">What I designed</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      The result was hidden, even though it’s the most important sentence on the
+                      page
+                    </td>
+                    <td>
+                      The result opens the report, in a highlighted header on its own tab.
+                      <a href="#structure">Challenge #1</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      The risk charts were hard to read, and there was no rule for bars or tables
+                    </td>
+                    <td>
+                      Risk cards, split by sex, that compare risk with a mutation to the U.S.
+                      average. <a href="#density">Challenge #2</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Long methodology text was hard to read</td>
+                    <td>
+                      Methodology moved to its own Details tab, out of the way of the result.
+                      <a href="#structure">Challenge #1</a>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
               <figure class="figure result-types">
                 <ol class="result-types__grid" aria-label="Types of genetic results">
                   <li>
@@ -477,6 +514,27 @@
                     />
                     <figcaption>After testing: icons, an introduction and a toggle.</figcaption>
                   </figure>
+                  <p>
+                    I turned the risk charts into cards. Each card compares the risk with a mutation
+                    to the average risk in the U.S., and a toggle splits them by sex, so people only
+                    read the numbers that apply to them.
+                  </p>
+                  <figure class="figure">
+                    <img
+                      src="assets/color/risk-cards.webp"
+                      alt="BRCA2 cancer risks as four cards, breast, ovarian, melanoma and pancreatic, each comparing risk with a BRCA2 mutation to average U.S. risk, with a Female and Male toggle"
+                      loading="lazy"
+                      width="2520"
+                      height="1554"
+                    />
+                    <figcaption>
+                      Risk as cards, split by sex, in place of the bar charts.
+                    </figcaption>
+                  </figure>
+                  <p>
+                    I also used illustrations to brand the report and break the content into smaller
+                    sections, so no screen is a wall of text.
+                  </p>
                 </div>
                 <div>
                   <h3>What changed</h3>
