@@ -1848,66 +1848,6 @@ figure {
   margin-top: 40px;
 }
 
-/* ---------- Carrot: survey answers as a bar chart ---------- */
-
-.rating-chart {
-  padding: clamp(20px, 3vw, 32px);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: var(--card);
-}
-
-.rating-chart .rating-chart__question {
-  margin: 0 0 24px;
-  font-weight: 500;
-}
-
-.rating-chart__bars {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 12px;
-  align-items: end;
-  height: 200px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  border-bottom: 1px solid var(--line);
-}
-
-.rating-chart__bars li {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  align-items: center;
-  height: 100%;
-}
-
-.rating-chart__bars li::before {
-  content: '';
-  order: 1;
-  width: 100%;
-  height: calc(var(--share) * 100% * 0.8);
-  border-radius: 6px 6px 0 0;
-  background: var(--accent);
-}
-
-.rating-chart__bars b {
-  margin-bottom: 6px;
-  font-weight: 600;
-}
-
-.rating-chart__bars span {
-  position: absolute;
-  bottom: -28px;
-  color: var(--muted);
-  font-size: 15px;
-}
-
-.rating-chart__bars {
-  margin-bottom: 28px;
-}
-
 /* ---------- Carrot: her design review templates ---------- */
 
 .crit-templates {
