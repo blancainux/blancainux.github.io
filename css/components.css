@@ -264,3 +264,86 @@
 .project-card:hover .phone {
   transform: translateX(-50%) scale(1.04);
 }
+
+/* ---------- Lightbox: click an image or diagram to see it larger ---------- */
+
+.zoomable {
+  cursor: zoom-in;
+}
+
+.zoomable:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.lightbox {
+  width: 100vw;
+  height: 100vh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: clamp(16px, 4vw, 48px);
+  border: 0;
+  background: transparent;
+  display: none;
+  place-items: center;
+  align-content: center;
+  gap: 12px;
+  cursor: zoom-out;
+}
+
+.lightbox[open] {
+  display: grid;
+}
+
+.lightbox::backdrop {
+  background: rgba(10, 10, 10, 0.9);
+}
+
+.lightbox img {
+  max-width: 100%;
+  max-height: calc(100vh - 2 * clamp(16px, 4vw, 48px) - 40px);
+  width: auto;
+  height: auto;
+  border-radius: 8px;
+  object-fit: contain;
+  background: var(--bg); /* cut-out pictures stay readable over the dark backdrop */
+}
+
+.lightbox__diagram {
+  width: min(1200px, 100%);
+  max-height: calc(100vh - 2 * clamp(16px, 4vw, 48px) - 40px);
+  overflow: auto;
+  margin: 0;
+  padding: clamp(16px, 3vw, 32px);
+  border-radius: 12px;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.lightbox__hint {
+  margin: 0;
+  font-size: 13px;
+  color: #e6e5e0;
+}
+
+.lightbox[open] > * {
+  animation: lightbox-in 0.2s ease-out;
+}
+
+@keyframes lightbox-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lightbox[open] > * {
+    animation: none;
+  }
+}
+
+html.lightbox-open {
+  overflow: hidden;
+}

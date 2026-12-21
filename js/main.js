@@ -231,6 +231,69 @@ function setUpSiteNav() {
   });
 }
 
+// Click an image or diagram in a case study to see it larger. Click anywhere,
+// or press Escape, to close.
+function setUpLightbox() {
+  const images = [...document.querySelectorAll('main img')].filter(
+    (img) =>
+      img.alt && !img.closest('a, .compare, .case-hero, .phone, .member-profile, .about-header'),
+  );
+  const diagrams = [
+    ...document.querySelectorAll('main .journey-map, main .ia-map, main .result-types'),
+  ];
+  const targets = [...images, ...diagrams];
+  if (!targets.length) return;
+
+  const dialog = document.createElement('dialog');
+  dialog.className = 'lightbox';
+  dialog.setAttribute('aria-label', 'Enlarged view');
+  document.body.append(dialog);
+
+  const close = () => dialog.close();
+  dialog.addEventListener('click', close);
+  dialog.addEventListener('close', () => {
+    dialog.replaceChildren();
+    document.documentElement.classList.remove('lightbox-open');
+  });
+
+  const open = (target) => {
+    let view;
+    if (target.tagName === 'IMG') {
+      view = document.createElement('img');
+      view.src = target.currentSrc || target.src;
+      view.alt = target.alt;
+    } else {
+      view = target.cloneNode(true);
+      view.querySelectorAll('[id]').forEach((el) => el.removeAttribute('id'));
+      view.removeAttribute('id');
+      view.classList.remove('zoomable');
+      view.classList.add('lightbox__diagram');
+      ['tabindex', 'role', 'aria-label'].forEach((name) => view.removeAttribute(name));
+    }
+    const hint = document.createElement('p');
+    hint.className = 'lightbox__hint';
+    hint.textContent = 'Click anywhere or press Esc to close';
+    dialog.replaceChildren(view, hint);
+    document.documentElement.classList.add('lightbox-open');
+    dialog.showModal();
+  };
+
+  targets.forEach((target) => {
+    const label = target.tagName === 'IMG' ? target.alt : 'diagram';
+    target.classList.add('zoomable');
+    target.tabIndex = 0;
+    target.setAttribute('role', 'button');
+    target.setAttribute('aria-label', `Enlarge: ${label}`);
+    target.addEventListener('click', () => open(target));
+    target.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        open(target);
+      }
+    });
+  });
+}
+
 document.documentElement.classList.add('has-js'); // lets CSS hide callouts until they fade in
 setUpCompareSliders();
 setUpLoopingVideos();
@@ -239,3 +302,4 @@ setUpProjectDeck();
 setUpCallouts();
 setUpSectionNav();
 setUpSiteNav();
+setUpLightbox();
