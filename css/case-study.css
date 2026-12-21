@@ -2031,17 +2031,6 @@ figure {
   }
 }
 
-/* Questions pulled from a walkthrough board, listed so they can be read. */
-.walkthrough-notes {
-  margin-top: 24px;
-}
-
-.walkthrough-notes ul {
-  margin: 8px 0 0;
-  padding-left: 20px;
-  max-width: 56ch;
-}
-
 .explorations-title {
   margin: 40px 0 0;
 }
