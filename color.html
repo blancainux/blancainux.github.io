@@ -498,18 +498,7 @@
                     </div>
                     <figcaption>The report’s structure before and after testing.</figcaption>
                   </figure>
-                  <figure class="figure figure--cutout">
-                    <img
-                      src="assets/color/navigation.webp"
-                      alt="Report on desktop and phone with tabs at the top and a More information block at the bottom"
-                      loading="lazy"
-                      width="1048"
-                      height="1080"
-                    />
-                    <figcaption>
-                      Tabs at the top and More information at the bottom, on desktop and phone.
-                    </figcaption>
-                  </figure>
+
                   <div class="compare compare--framed compare--narrow theme-color">
                     <img
                       src="assets/color/tabs-before.webp"
@@ -564,32 +553,31 @@
                 I tested the report with participants before launch and turned what we heard into
                 design changes.
               </p>
-              <figure class="figure figure--cutout">
-                <img
-                  src="assets/color/testing-notes.webp"
-                  alt="Test notes on the Disorders tab: the name was ambiguous, and the collapsible sections need visual design or supporting text, with two participant quotes"
-                  loading="lazy"
-                  width="1000"
-                  height="564"
-                />
-                <figcaption>From my test notes on the Disorders tab.</figcaption>
-              </figure>
-              <div class="two-columns">
-                <div>
+              <div class="test-findings">
+                <article class="test-finding">
+                  <p class="test-finding__label">Finding 1</p>
                   <h3>“Disorders” was unclear</h3>
-                  <p>Participants didn’t know what the tab held. It became “Health impacts.”</p>
-                </div>
-                <div>
-                  <h3>The accordions felt like a spec list</h3>
-                  <p>
-                    Each one got an icon and a clearer title, and the section got an introduction.
+                  <p>Participants didn’t know what the tab held.</p>
+                  <blockquote>
+                    “The name of this tab could be changed… Maybe ‘Learn More’ [or] ‘What your
+                    results mean.’”
+                  </blockquote>
+                  <p class="test-finding__change">
+                    <span>What I changed</span> Renamed the tab to Health impacts.
                   </p>
-                </div>
+                </article>
+                <article class="test-finding">
+                  <p class="test-finding__label">Finding 2</p>
+                  <h3>The accordions felt like a spec list</h3>
+                  <p>Plain one-word titles didn’t say what was inside, or why it mattered.</p>
+                  <blockquote>
+                    “Looks like I’m picking out specs for a car… it’s just collapse and expand.”
+                  </blockquote>
+                  <p class="test-finding__change">
+                    <span>What I changed</span> Added icons, clearer titles and an introduction.
+                  </p>
+                </article>
               </div>
-              <blockquote class="pull-quote">
-                “Looks like I’m picking out specs for a car… So it’s not a dropdown where I can pick
-                things, it’s just collapse and expand.”<cite>Usability test participant</cite>
-              </blockquote>
             </section>
 
             <!-- Challenge #2 -->
@@ -629,16 +617,30 @@
                     clear title to each one, an introduction above them, and a toggle so people see
                     only the guidelines that apply to them.
                   </p>
-                  <figure class="figure">
-                    <img
-                      src="assets/color/accordions-after-testing.webp"
-                      alt="BRCA2 screening guidelines with a Female and Male toggle and accordions with icons for breast, ovarian, melanoma and pancreatic"
-                      loading="lazy"
-                      width="1280"
-                      height="1080"
-                    />
-                    <figcaption>After testing: icons, an introduction and a toggle.</figcaption>
-                  </figure>
+                  <div class="iter-pair iter-pair--wide">
+                    <figure class="figure">
+                      <img
+                        src="assets/color/accordions-before.webp"
+                        alt="Original OTC disorders accordions: Risks, Symptoms, Diagnosis and Treatment with no icons or introduction"
+                        loading="lazy"
+                        width="1280"
+                        height="618"
+                      />
+                      <figcaption>
+                        Before: one-word titles, nothing to say what’s inside.
+                      </figcaption>
+                    </figure>
+                    <figure class="figure">
+                      <img
+                        src="assets/color/accordions-after-testing.webp"
+                        alt="BRCA2 screening guidelines with a Female and Male toggle and accordions with icons for breast, ovarian, melanoma and pancreatic"
+                        loading="lazy"
+                        width="1280"
+                        height="1080"
+                      />
+                      <figcaption>After testing: icons, an introduction and a toggle.</figcaption>
+                    </figure>
+                  </div>
                   <p>
                     I turned the risk charts into cards. Each card compares the risk with a mutation
                     to the average risk in the U.S., and a toggle splits them by sex, so people only
