@@ -2328,3 +2328,8 @@ figure {
   margin: 0;
   max-width: none;
 }
+
+.flow-steps--column {
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
