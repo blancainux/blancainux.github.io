@@ -1207,7 +1207,7 @@ figure {
     width: 20px;
     height: 20px;
     font-size: 11px;
-    box-shadow: 0 0 0 2px var(--card);
+    box-shadow: 0 0 0 2px var(--bg);
   }
 }
 
@@ -2161,14 +2161,12 @@ figure {
 }
 
 .ia-panel {
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  background: var(--card);
-  padding: 20px;
+  padding: 8px 0;
 }
 
 .ia-panel--after {
-  border-color: #6a50b8;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
 }
 
 .ia-label {
@@ -2243,7 +2241,7 @@ figure {
   top: -9px;
   right: -6px;
   margin: 0;
-  box-shadow: 0 0 0 2px var(--card);
+  box-shadow: 0 0 0 2px var(--bg);
 }
 
 @media (max-width: 760px) {
