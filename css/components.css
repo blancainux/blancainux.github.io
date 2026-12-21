@@ -44,7 +44,7 @@
   aspect-ratio: 9 / 19;
   border: 6px solid #111;
   border-bottom: 0;
-  border-radius: 14px 14px 0 0; /* tight, so it doesn't cut into the screen's own logo and links */
+  border-radius: 12px 12px 0 0; /* the same corner as the before and after sliders */
   background: #fff;
   overflow: hidden;
   transition: transform 0.4s;
@@ -61,7 +61,7 @@
 @media (max-width: 560px) {
   .phone {
     border-width: 4px;
-    border-radius: 9px 9px 0 0;
+    border-radius: 8px 8px 0 0;
   }
 }
 
