@@ -103,9 +103,10 @@
             <a href="#role">Role and team</a>
             <a href="#calls">Hardest decisions</a>
             <a href="#research">Research</a>
-            <a href="#structure">Challenge #1: Structure first</a>
-            <a href="#density">Challenge #2: Less at once</a>
-            <a href="#act">Challenge #3: Next steps</a>
+            <a href="#structure">Challenge #1: Structure and navigation</a>
+            <a href="#density">Challenge #2: Accordions</a>
+            <a href="#act">Challenge #3: Share flow</a>
+            <a href="#testing">Usability testing</a>
             <a href="#walkthroughs">How I run walkthroughs</a>
             <a href="#outcome">Outcome</a>
             <a href="#next-up">What comes next</a>
@@ -116,13 +117,14 @@
               <div class="short-version short-version--plain">
                 <h2>Summary</h2>
                 <p>
-                  I led design for a clinical genetic report built with the NIH. I got two
-                  organizations to agree on structure before screens, pushed back on a dense layout
-                  that raised anxiety, and gave every result a clear next step.
+                  I led design for a clinical genetic report built with the NIH, from navigation and
+                  progressive disclosure to the flow for sharing results with a doctor. I aligned
+                  two organizations on structure first, tested with participants, and gave every
+                  result a clear next step.
                 </p>
                 <div class="metrics">
                   <div><b>1M+</b> <span>people given access to their results</span></div>
-                  <div><b>$16.8M</b> <span>in revenue during my tenure</span></div>
+                  <div><b>85%</b> <span>of eligible participants started the process</span></div>
                   <div>
                     <b>100%</b>
                     <span
@@ -176,12 +178,15 @@
                   <p>Two organizations had to approve every decision.</p>
                 </li>
                 <li>
-                  <a href="#density">Say no to showing everything at once</a>
-                  <p>The client asked for it. Participants told us it made them anxious.</p>
+                  <a href="#density">Show less at once, with accordions people understand</a>
+                  <p>
+                    The client asked for everything on screen. Participants said it made them
+                    anxious.
+                  </p>
                 </li>
                 <li>
-                  <a href="#act">End every section with something to do</a>
-                  <p>People didn’t only want to understand their results.</p>
+                  <a href="#act">Design the whole share flow, including when a fax fails</a>
+                  <p>People wanted to act on their results, not only read them.</p>
                 </li>
               </ol>
             </section>
@@ -336,52 +341,102 @@
             <!-- Challenge #1 -->
             <section class="section" id="structure">
               <h2>
-                Challenge #1: Two organizations had to approve every decision, so I got them to
-                agree on structure before anyone saw a screen
+                Challenge #1: Two organizations had to approve every decision, so I aligned them on
+                structure first, then built navigation around it
               </h2>
               <div class="decision decision--stacked">
                 <div>
                   <h3>Constraint</h3>
                   <p>
                     Color had always split results into three reports. The NIH required one, and
-                    both Color and the NIH had to approve every decision. Any screen review could
-                    turn into a debate about content.
+                    both Color and the NIH had to approve every decision. On a phone, one long
+                    report meant scrolling past everything to find what to do.
                   </p>
                 </div>
                 <div>
                   <h3>What I did</h3>
                   <p>
                     <strong
-                      >I built the information architecture with a content designer and brought both
-                      organizations to agreement on it first.</strong
+                      >I built the information architecture with a content designer, aligned both
+                      organizations on it, and turned it into tabs.</strong
                     >
+                    Every tab ends with a “More information” block, so people can move to the next
+                    section without scrolling back up.
                   </p>
-                  <figure class="figure">
+                  <figure class="figure figure--cutout">
                     <img
-                      src="assets/color/information-architecture.webp"
-                      alt="Report structure next to the results page it produced"
+                      src="assets/color/ia-before-after.webp"
+                      alt="Report structure before and after: Results, Health impacts, Details, Next steps and Questions, with More information linking them"
                       loading="lazy"
-                      width="2400"
-                      height="1074"
+                      width="1048"
+                      height="1080"
                     />
-                    <figcaption>The agreed structure, and the results page it became.</figcaption>
+                    <figcaption>The structure before and after testing.</figcaption>
                   </figure>
+                  <figure class="figure figure--cutout">
+                    <img
+                      src="assets/color/navigation.webp"
+                      alt="Report on desktop and phone with tabs at the top and a More information block at the bottom"
+                      loading="lazy"
+                      width="1048"
+                      height="1080"
+                    />
+                    <figcaption>
+                      Tabs at the top and More information at the bottom, on desktop and phone.
+                    </figcaption>
+                  </figure>
+                  <div class="compare compare--framed compare--narrow theme-color">
+                    <img
+                      src="assets/color/tabs-before.webp"
+                      alt="Report with tabs halfway down the page"
+                      loading="lazy"
+                      width="588"
+                      height="819"
+                    />
+                    <div class="compare__after">
+                      <img
+                        src="assets/color/tabs-after.webp"
+                        alt="Report with tabs at the top"
+                        loading="lazy"
+                        width="588"
+                        height="819"
+                      />
+                    </div>
+                    <span class="compare__line"></span>
+                    <span class="compare__label compare__label--before">Before critique</span>
+                    <span class="compare__label compare__label--after">After</span>
+                    <input
+                      type="range"
+                      min="0"
+                      max="100"
+                      value="50"
+                      aria-label="Drag to compare the report tabs: before critique, after"
+                    />
+                  </div>
+                  <p class="caption">
+                    Tabs moved from the middle of the page to the top. The two screens show
+                    different results.
+                  </p>
                 </div>
                 <div>
                   <h3>What changed</h3>
-                  <p>Screen reviews focused on clarity, not on what the report should say.</p>
+                  <p>
+                    Screen reviews focused on how people move through the report, not on what it
+                    should say.
+                  </p>
                 </div>
               </div>
               <p class="tradeoff">
-                <strong>The tradeoff:</strong> Screens started later, and early reviews had only a
-                diagram to react to.
+                <strong>The tradeoff:</strong> On phones, five tabs need a sideways swipe, which
+                isn’t the most accessible pattern.
               </p>
             </section>
 
             <!-- Challenge #2 -->
             <section class="section" id="density">
               <h2>
-                Challenge #2: The client wanted everything visible, so I showed why that would hurt
+                Challenge #2: The client wanted everything visible, so I designed accordions that
+                show less at once
               </h2>
               <div class="decision decision--stacked">
                 <div>
@@ -405,7 +460,22 @@
                       width="2400"
                       height="887"
                     />
-                    <figcaption>Screening guidelines, closed and open.</figcaption>
+                    <figcaption>The first accordions, closed and open.</figcaption>
+                  </figure>
+                  <p>
+                    In testing, the plain accordions read like a spec sheet. I added an icon and a
+                    clear title to each one, an introduction above them, and a toggle so people see
+                    only the guidelines that apply to them.
+                  </p>
+                  <figure class="figure">
+                    <img
+                      src="assets/color/accordions-after-testing.webp"
+                      alt="BRCA2 screening guidelines with a Female and Male toggle and accordions with icons for breast, ovarian, melanoma and pancreatic"
+                      loading="lazy"
+                      width="1280"
+                      height="1080"
+                    />
+                    <figcaption>After testing: icons, an introduction and a toggle.</figcaption>
                   </figure>
                 </div>
                 <div>
@@ -421,22 +491,23 @@
             <!-- Challenge #3 -->
             <section class="section" id="act">
               <h2>
-                Challenge #3: A result alone left people with no next move, so every section ends
-                with something to do
+                Challenge #3: Sharing results meant faxing a doctor, so I designed the whole flow,
+                including what happens when a fax fails
               </h2>
               <div class="decision decision--stacked">
                 <div>
                   <h3>Constraint</h3>
                   <p>
-                    People wanted to act on a result, not only understand it. In critique, designers
-                    also flagged that next steps were buried at the bottom of a long page.
+                    People wanted to act on a result, not only understand it. Results could only
+                    reach a doctor by secure fax, to US providers, and many people don’t know their
+                    doctor’s fax number.
                   </p>
                 </div>
                 <div>
                   <h3>What I did</h3>
                   <p>
-                    <strong>I designed three HIPAA-compliant actions</strong> and moved navigation
-                    to tabs at the top of the report.
+                    <strong>I designed three actions</strong> that end every result: share with a
+                    provider, talk to a genetic counselor, and tell family.
                   </p>
                   <div class="action-screens">
                     <figure class="figure">
@@ -470,7 +541,71 @@
                       <figcaption>Tell family who might also be affected.</figcaption>
                     </figure>
                   </div>
-                  <h4 class="explorations-title">Two choices I explored for sharing</h4>
+                  <p>
+                    Then I designed sharing with a provider from start to finish, including the
+                    review step and the failure state.
+                  </p>
+                  <ol class="flow-steps">
+                    <li>
+                      <figure class="figure">
+                        <img
+                          src="assets/color/share-flow-1-form.webp"
+                          alt="Step 1: Who is your doctor or health care provider? A form with the report to share, provider name and fax number"
+                          loading="lazy"
+                          width="1280"
+                          height="998"
+                        />
+                        <figcaption>
+                          <b>1. Add your provider.</b> Pick the report and enter their fax number.
+                        </figcaption>
+                      </figure>
+                    </li>
+                    <li>
+                      <figure class="figure">
+                        <img
+                          src="assets/color/share-flow-2-review.webp"
+                          alt="Step 2: Double check the following information, with a preview of the report that will be faxed"
+                          loading="lazy"
+                          width="1280"
+                          height="998"
+                        />
+                        <figcaption>
+                          <b>2. Double-check.</b> Review the details and preview what your doctor
+                          gets.
+                        </figcaption>
+                      </figure>
+                    </li>
+                    <li>
+                      <figure class="figure">
+                        <img
+                          src="assets/color/share-flow-3-sent.webp"
+                          alt="Step 3: Your results were successfully faxed to your health care provider, with the date and provider details"
+                          loading="lazy"
+                          width="1280"
+                          height="940"
+                        />
+                        <figcaption>
+                          <b>3. Sent.</b> A record of when and where the fax went.
+                        </figcaption>
+                      </figure>
+                    </li>
+                    <li>
+                      <figure class="figure">
+                        <img
+                          src="assets/color/share-flow-4-failed.webp"
+                          alt="We weren’t able to fax your results: share them again, or share them on your own"
+                          loading="lazy"
+                          width="1280"
+                          height="1000"
+                        />
+                        <figcaption>
+                          <b>If it fails.</b> Two ways forward: try the fax again, or share the
+                          report yourself.
+                        </figcaption>
+                      </figure>
+                    </li>
+                  </ol>
+                  <h4 class="explorations-title">Two choices I explored along the way</h4>
                   <div class="iter-pair iter-pair--wide">
                     <figure class="figure">
                       <img
@@ -515,48 +650,56 @@
                       <figcaption>The form on its own full page.</figcaption>
                     </figure>
                   </div>
-                  <div class="compare compare--framed compare--narrow theme-color">
-                    <img
-                      src="assets/color/tabs-before.webp"
-                      alt="Report with tabs halfway down the page"
-                      loading="lazy"
-                      width="588"
-                      height="819"
-                    />
-                    <div class="compare__after">
-                      <img
-                        src="assets/color/tabs-after.webp"
-                        alt="Report with tabs at the top"
-                        loading="lazy"
-                        width="588"
-                        height="819"
-                      />
-                    </div>
-                    <span class="compare__line"></span>
-                    <span class="compare__label compare__label--before">Before critique</span>
-                    <span class="compare__label compare__label--after">After</span>
-                    <input
-                      type="range"
-                      min="0"
-                      max="100"
-                      value="50"
-                      aria-label="Drag to compare the report tabs: before critique, after"
-                    />
-                  </div>
-                  <p class="caption">
-                    Tabs moved from the middle of the page to the top. The two screens show
-                    different results.
-                  </p>
                 </div>
                 <div>
                   <h3>What changed</h3>
-                  <p>Next steps are one tap from the result, whichever result someone gets.</p>
+                  <p>
+                    Next steps are one tap from any result, and a failed fax leads to a way forward
+                    instead of a dead end.
+                  </p>
                 </div>
               </div>
               <p class="tradeoff">
-                <strong>The tradeoff:</strong> Results moved to their own first page, so the report
-                is no longer one continuous read.
+                <strong>The tradeoff:</strong> The review step adds a screen before the fax goes
+                out.
               </p>
+            </section>
+
+            <!-- Usability testing -->
+            <section class="section" id="testing">
+              <h2>
+                Usability testing: Participants showed us where labels and accordions fell short
+              </h2>
+              <p>
+                I tested the report with participants before launch and turned what we heard into
+                design changes.
+              </p>
+              <figure class="figure figure--cutout">
+                <img
+                  src="assets/color/testing-notes.webp"
+                  alt="Test notes on the Disorders tab: the name was ambiguous, and the collapsible sections need visual design or supporting text, with two participant quotes"
+                  loading="lazy"
+                  width="1000"
+                  height="564"
+                />
+                <figcaption>From my test notes on the Disorders tab.</figcaption>
+              </figure>
+              <div class="two-columns">
+                <div>
+                  <h3>“Disorders” was unclear</h3>
+                  <p>Participants didn’t know what the tab held. It became “Health impacts.”</p>
+                </div>
+                <div>
+                  <h3>The accordions felt like a spec list</h3>
+                  <p>
+                    Each one got an icon and a clearer title, and the section got an introduction.
+                  </p>
+                </div>
+              </div>
+              <blockquote class="pull-quote">
+                “Looks like I’m picking out specs for a car… So it’s not a dropdown where I can pick
+                things, it’s just collapse and expand.”<cite>Usability test participant</cite>
+              </blockquote>
             </section>
 
             <!-- How I run walkthroughs -->
@@ -590,7 +733,7 @@
             <section class="section" id="outcome">
               <h2>Outcome: A report that launched, and pieces other teams kept using</h2>
               <div class="metrics">
-                <div><b>1M+</b> <span>people given access to their results</span></div>
+                <div><b>$16.8M</b> <span>in revenue during my tenure</span></div>
                 <div><b>100%</b> <span>task completion in the first 4 months</span></div>
                 <div>
                   <b>90</b>
