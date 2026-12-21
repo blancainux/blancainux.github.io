@@ -2122,7 +2122,7 @@ figure {
 }
 
 /* A flow shown as numbered screens, two to a row. */
-.flow-steps {
+.screen-steps {
   list-style: none;
   margin: 24px 0 0;
   padding: 0;
@@ -2131,17 +2131,17 @@ figure {
   gap: 24px;
 }
 
-.flow-steps .figure {
+.screen-steps .figure {
   margin: 0;
 }
 
-.flow-steps figcaption b {
+.screen-steps figcaption b {
   color: var(--ink);
   font-weight: 500;
 }
 
 @media (max-width: 560px) {
-  .flow-steps {
+  .screen-steps {
     grid-template-columns: 1fr;
   }
 }
@@ -2329,7 +2329,7 @@ figure {
   max-width: none;
 }
 
-.flow-steps--column {
+.screen-steps--column {
   grid-template-columns: 1fr;
   gap: 40px;
 }
