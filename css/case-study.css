@@ -2073,14 +2073,16 @@ figure {
   max-width: 150px;
   height: auto;
   margin-bottom: 16px;
-  stroke: var(--ink);
-  stroke-width: 7;
+  fill: none;
+  stroke: #6a50b8;
+  stroke-width: 15;
   stroke-linecap: round;
 }
 
 .result-types__grid svg .rt-mark {
-  stroke: #7a5cd6;
+  stroke: #ff7aa2;
   stroke-width: 6;
+  stroke-linecap: butt;
 }
 
 .result-types__grid h3 {
@@ -2115,7 +2117,7 @@ figure {
   width: 16px;
   height: 5px;
   border-radius: 3px;
-  background: #7a5cd6;
+  background: #ff7aa2;
   vertical-align: middle;
   margin-right: 4px;
 }
