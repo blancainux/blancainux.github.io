@@ -282,7 +282,7 @@ figure {
   width: 100%;
   height: auto;
   border: 5px solid #111;
-  border-radius: 12px; /* the same corner as the before and after sliders */
+  border-radius: 12% / 6%;
   box-shadow: 0 0 0 1px var(--line); /* keeps the outline visible in dark mode */
 }
 
@@ -1121,7 +1121,7 @@ figure {
   transform: none;
   aspect-ratio: auto;
   border: 6px solid #111;
-  border-radius: 12px;
+  border-radius: 30px;
   box-shadow: 0 0 0 1px var(--line); /* keeps the outline visible in dark mode */
 }
 
@@ -1423,7 +1423,7 @@ figure {
   margin-top: 0;
   border: 6px solid #111;
   border-bottom-width: 6px;
-  border-radius: 12px;
+  border-radius: 30px;
   background: #fff;
   box-shadow: 0 0 0 1px var(--line);
 }
