@@ -114,6 +114,17 @@
   aspect-ratio: auto;
 }
 
+/* A little rounder in the header than in the body. */
+.hero-visual .phone {
+  border-radius: 18px 18px 0 0;
+}
+
+@media (max-width: 560px) {
+  .hero-visual .phone {
+    border-radius: 12px 12px 0 0;
+  }
+}
+
 /* Beside the row, so it doesn't cover a phone on small screens. */
 .hero-visual--phones .video-toggle {
   right: -10px;
