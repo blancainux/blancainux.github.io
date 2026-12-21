@@ -2037,10 +2037,9 @@ figure {
 
 /* Types of genetic results, redrawn from the whiteboard sketch. */
 .result-types {
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  background: var(--card);
-  padding: 28px;
+  border: 0;
+  background: none;
+  padding: 8px 0;
 }
 
 .result-types__grid {
