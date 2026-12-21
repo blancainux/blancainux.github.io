@@ -2256,3 +2256,13 @@ figure {
 .ia-panel--after .ia-root {
   margin-bottom: 26px;
 }
+
+.action-videos {
+  display: grid;
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.action-videos .figure {
+  margin: 0;
+}
