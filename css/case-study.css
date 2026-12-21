@@ -1908,121 +1908,36 @@ figure {
   margin-bottom: 28px;
 }
 
-/* ---------- Carrot: the brief at the top of a design review ---------- */
+/* ---------- Carrot: her design review templates ---------- */
 
-.crit-brief {
+.crit-templates {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
 }
 
-.crit-brief__card {
-  padding: clamp(20px, 3vw, 28px);
+.crit-templates > div {
+  display: grid;
+  gap: 16px;
+}
+
+.crit-templates img {
+  display: block;
+  width: 100%;
+  height: auto;
   border: 1px solid var(--line);
-  border-radius: 14px;
-  background: var(--card);
+  border-radius: 12px;
 }
 
-.section .crit-brief h3 {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin: 0 0 12px;
-  font-size: 20px;
-}
-
-.crit-brief h3::before {
-  display: grid;
-  place-items: center;
-  width: 24px;
-  height: 24px;
-  flex: none;
-  border-radius: 50%;
-  color: #fff;
-  font-size: 14px;
-  font-weight: 700;
-}
-
-.crit-brief__card--yes h3::before {
-  content: '✓';
-  background: #2f7d32;
-}
-
-.crit-brief__card--no h3::before {
-  content: '✕';
-  background: #b3261e;
-}
-
-.crit-brief ul {
-  margin: 0;
-  padding-left: 18px;
-}
-
-.crit-brief li + li {
-  margin-top: 6px;
-}
-
-.crit-brief .crit-brief__tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 18px;
-  padding: 0;
-  list-style: none;
-}
-
-.crit-brief__tags li,
-.crit-brief__tags li + li {
-  margin: 0;
-  padding: 3px 10px;
-  border-radius: 6px;
-  font-size: 14px;
-  background: color-mix(in srgb, var(--muted) 14%, transparent);
+.pull-quote + .pull-quote {
+  margin-top: 32px;
 }
 
 @media (max-width: 700px) {
-  .crit-brief {
+  .crit-templates {
     grid-template-columns: 1fr;
   }
-}
-
-@media (max-width: 560px) {
-  .cost-stat {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .cost-stat .cost-stat__equals {
-    display: none;
-  }
-}
-
-/* ---------- Carrot: the research plan, as a table ---------- */
-
-.section .research-plan h3 {
-  margin: 0 0 16px;
-  font-size: 18px;
-}
-
-.research-plan .findings-table th:first-child,
-.research-plan .findings-table td:first-child {
-  width: 64px;
-}
-
-.research-plan .findings-table th,
-.research-plan .findings-table td {
-  width: auto;
-  font-weight: 400;
-}
-
-.research-plan .findings-table th {
-  font-weight: 600;
-}
-
-.research-plan p {
-  margin: 16px 0 0;
-  font-size: 16px;
-  line-height: 1.55;
 }
 
 /* ---------- Carrot: claim states, before and proposed ---------- */
