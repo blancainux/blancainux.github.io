@@ -241,14 +241,73 @@
                   <li>How might we make this content more digestible?</li>
                 </ul>
               </div>
-              <figure class="figure">
-                <img
-                  src="assets/color/result-types-whiteboard.webp"
-                  alt="Whiteboard map of genetic result types, made with genetic counselors"
-                  loading="lazy"
-                  width="2400"
-                  height="1800"
-                />
+              <figure class="figure result-types">
+                <ol class="result-types__grid" aria-label="Types of genetic results">
+                  <li>
+                    <svg viewBox="-8 -8 168 116" aria-hidden="true">
+                      <line x1="0" y1="0" x2="64" y2="100" />
+                      <line x1="64" y1="0" x2="0" y2="100" />
+                      <line x1="88" y1="0" x2="152" y2="100" />
+                      <line x1="152" y1="0" x2="88" y2="100" />
+                    </svg>
+                    <h3>Normal genes</h3>
+                    <p>No variant found</p>
+                  </li>
+                  <li>
+                    <svg viewBox="-8 -8 168 116" aria-hidden="true">
+                      <line x1="0" y1="0" x2="64" y2="100" />
+                      <line x1="64" y1="0" x2="0" y2="100" />
+                      <line x1="88" y1="0" x2="152" y2="100" />
+                      <line x1="152" y1="0" x2="88" y2="100" />
+                      <line class="rt-mark" x1="149.3" y1="73.5" x2="129.1" y2="86.5" />
+                    </svg>
+                    <h3>Heterozygous</h3>
+                    <p>A variant in one copy of the gene</p>
+                  </li>
+                  <li>
+                    <svg viewBox="-8 -8 168 116" aria-hidden="true">
+                      <line x1="0" y1="0" x2="64" y2="100" />
+                      <line x1="64" y1="0" x2="0" y2="100" />
+                      <line class="rt-mark" x1="61.3" y1="73.5" x2="41.1" y2="86.5" />
+                      <line x1="88" y1="0" x2="152" y2="100" />
+                      <line x1="152" y1="0" x2="88" y2="100" />
+                      <line class="rt-mark" x1="149.3" y1="73.5" x2="129.1" y2="86.5" />
+                    </svg>
+                    <h3>Homozygous</h3>
+                    <p>A variant in both copies of the gene</p>
+                  </li>
+                  <li>
+                    <svg viewBox="-8 -8 168 116" aria-hidden="true">
+                      <line x1="0" y1="0" x2="64" y2="100" />
+                      <line x1="64" y1="0" x2="0" y2="100" />
+                      <line x1="88" y1="0" x2="152" y2="100" />
+                      <line x1="152" y1="0" x2="88" y2="100" />
+                      <line class="rt-mark" x1="149.3" y1="73.5" x2="129.1" y2="86.5" />
+                      <line class="rt-mark" x1="155.1" y1="82.5" x2="134.9" y2="95.5" />
+                    </svg>
+                    <h3>2 variants in cis</h3>
+                    <p>Two variants on the same copy</p>
+                  </li>
+                  <li>
+                    <svg viewBox="-8 -8 168 116" aria-hidden="true">
+                      <line x1="0" y1="0" x2="64" y2="100" />
+                      <line x1="64" y1="0" x2="0" y2="100" />
+                      <line class="rt-mark" x1="61.3" y1="73.5" x2="41.1" y2="86.5" />
+                      <line class="rt-mark" x1="67.1" y1="82.5" x2="46.9" y2="95.5" />
+                      <line x1="88" y1="0" x2="152" y2="100" />
+                      <line x1="152" y1="0" x2="88" y2="100" />
+                      <line class="rt-mark" x1="149.3" y1="73.5" x2="129.1" y2="86.5" />
+                      <line class="rt-mark" x1="155.1" y1="82.5" x2="134.9" y2="95.5" />
+                    </svg>
+                    <h3>2 variants in trans</h3>
+                    <p>Two variants on each copy</p>
+                  </li>
+                </ol>
+                <p class="result-types__key">
+                  <span><b>Phase:</b> number of variants</span>
+                  <span><b>Allelicity:</b> number of genes</span>
+                  <span><span class="result-types__swatch"></span> Variant</span>
+                </p>
                 <figcaption>Every type of result, mapped with the genetic counselors.</figcaption>
               </figure>
             </section>

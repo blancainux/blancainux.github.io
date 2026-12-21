@@ -2045,3 +2045,87 @@ figure {
 .explorations-title {
   margin: 40px 0 0;
 }
+
+/* Types of genetic results, redrawn from the whiteboard sketch. */
+.result-types {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  padding: 28px;
+}
+
+.result-types__grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.result-types__grid li {
+  display: flex;
+  flex-direction: column;
+}
+
+.result-types__grid svg {
+  width: 100%;
+  max-width: 150px;
+  height: auto;
+  margin-bottom: 16px;
+  stroke: var(--ink);
+  stroke-width: 7;
+  stroke-linecap: round;
+}
+
+.result-types__grid svg .rt-mark {
+  stroke: #7a5cd6;
+  stroke-width: 6;
+}
+
+.result-types__grid h3 {
+  font-size: 15px;
+  margin: 0 0 4px;
+}
+
+.result-types__grid p {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0;
+}
+
+.result-types__key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  margin: 28px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.result-types__key b {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.result-types__swatch {
+  display: inline-block;
+  width: 16px;
+  height: 5px;
+  border-radius: 3px;
+  background: #7a5cd6;
+  vertical-align: middle;
+  margin-right: 4px;
+}
+
+.result-types figcaption {
+  margin-top: 16px;
+}
+
+@media (max-width: 900px) {
+  .result-types__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
