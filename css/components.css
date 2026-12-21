@@ -250,10 +250,17 @@
   text-underline-offset: 4px;
 }
 
+/* On hover the screens zoom in a little from their bottom edge, so they never
+   lift off the bottom of the card. */
+.project-card .laptop,
+.project-card .phone {
+  transform-origin: 50% 100%;
+}
+
 .project-card:hover .laptop {
-  transform: translateY(-6px);
+  transform: scale(1.03);
 }
 
 .project-card:hover .phone {
-  transform: translate(-50%, -6px);
+  transform: translateX(-50%) scale(1.04);
 }

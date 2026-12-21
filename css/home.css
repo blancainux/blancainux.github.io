@@ -159,8 +159,12 @@
   object-fit: contain;
 }
 
+.project-visual--close-up .monitor {
+  transform-origin: 50% 100%;
+}
+
 .project-card:hover .monitor {
-  transform: translateY(-6px);
+  transform: scale(1.03);
 }
 
 @media (prefers-reduced-motion: reduce) {
