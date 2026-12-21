@@ -153,11 +153,10 @@
   object-position: top;
 }
 
-/* The Carrot recording is wider, so it trims the right edge to fill the card
-   the same way, keeping the Carrot logo on the left. */
+/* The Carrot recording is shown whole, at its own shape, centred in the card. */
 .project-visual--close-up-carrot video {
-  aspect-ratio: 1300 / 792;
-  object-position: left top;
+  aspect-ratio: 1600 / 792;
+  object-fit: contain;
 }
 
 .project-card:hover .monitor {
