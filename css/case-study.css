@@ -1978,3 +1978,20 @@ figure {
   max-width: 460px;
   margin-inline: auto;
 }
+
+/* Carrot: two small menus side by side. */
+.iter-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 260px));
+  gap: 32px;
+  justify-content: center;
+  align-items: end;
+}
+
+.iter-pair .figure {
+  margin: 0;
+}
+
+#iterations h3 {
+  margin-top: 48px;
+}
