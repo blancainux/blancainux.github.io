@@ -114,15 +114,16 @@
   aspect-ratio: auto;
 }
 
-/* A little rounder in the header than in the body. */
-.hero-visual .phone {
-  border-radius: 18px 18px 0 0;
+/* The same proportions as the homepage phones (6px border, 12px corner on a
+   109px phone), scaled to the header's larger phones. */
+.hero-visual {
+  container-type: inline-size;
 }
 
-@media (max-width: 560px) {
-  .hero-visual .phone {
-    border-radius: 12px 12px 0 0;
-  }
+.hero-visual .phone {
+  border-width: clamp(4px, 1.4cqi, 12px);
+  border-bottom-width: 0;
+  border-radius: clamp(9px, 2.9cqi, 25px) clamp(9px, 2.9cqi, 25px) 0 0;
 }
 
 /* Beside the row, so it doesn't cover a phone on small screens. */
