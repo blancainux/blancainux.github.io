@@ -1030,7 +1030,7 @@ figure {
 }
 
 .flow-step--shared {
-  background: var(--team);
+  background: var(--team, #f2a65a); /* Carrot's steps have no team, so they use its orange */
   color: #141414;
   font-weight: 500;
 }
@@ -1739,7 +1739,7 @@ figure {
   padding: 8px 16px;
   border-radius: 32px;
   border: 1px solid var(--line);
-  background: #fff;
+  background: var(--card);
   box-shadow:
     0 1px 2px rgba(0, 0, 0, 0.08),
     0 2px 6px rgba(0, 0, 0, 0.06);
@@ -2068,7 +2068,7 @@ figure {
 }
 
 .result-types__grid svg .rt-mark {
-  stroke: #ff7aa2;
+  stroke: #ffb3c9; /* 3.6:1 against the purple chromosome */
   stroke-width: 6;
   stroke-linecap: butt;
 }
@@ -2100,12 +2100,13 @@ figure {
   font-weight: 500;
 }
 
+/* The key shows the mark the way it appears: across a purple chromosome. */
 .result-types__swatch {
   display: inline-block;
-  width: 16px;
-  height: 5px;
-  border-radius: 3px;
-  background: #ff7aa2;
+  width: 18px;
+  height: 14px;
+  border-radius: 7px;
+  background: linear-gradient(#6a50b8 36%, #ffb3c9 36% 64%, #6a50b8 64%);
   vertical-align: middle;
   margin-right: 4px;
 }
@@ -2172,7 +2173,7 @@ figure {
   margin: 0;
   font-size: 13px;
   font-weight: 600;
-  color: #6a50b8;
+  color: light-dark(#6a50b8, #a995e8);
 }
 
 .ia-root {
@@ -2289,7 +2290,7 @@ figure {
 .test-finding__label {
   font-size: 13px;
   font-weight: 600;
-  color: #6a50b8;
+  color: light-dark(#6a50b8, #a995e8);
 }
 
 .test-finding blockquote {

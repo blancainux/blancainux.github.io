@@ -22,13 +22,13 @@
   --field: linear-gradient(160deg, #0b6fba, #06345a);
 }
 .theme-paytient-console {
-  --field: linear-gradient(160deg, #5c9a1b, #2b480d 62%);
+  --field: linear-gradient(160deg, #4a7f14, #2b480d 62%);
   /* This green is light, so it darkens sooner and the lead is solid white.
      That keeps small white text above 4.5 to 1. */
   --lead-opacity: 1;
 }
 .theme-paytient-member {
-  --field: linear-gradient(160deg, #2f7fc0, #0d3c66);
+  --field: linear-gradient(160deg, #2a75b3, #0d3c66);
   --lead-opacity: 1;
 }
 .theme-color {
