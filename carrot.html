@@ -344,18 +344,35 @@
                     submitting. My first version listed the requirements. I worried people would
                     click past it, so the next one had them check off each one.
                   </p>
-                  <figure class="figure figure--cutout">
+                  <div class="compare compare--framed compare--narrow theme-carrot">
                     <img
-                      src="assets/carrot/education-step-checklist.webp"
-                      alt="Two versions of a Before you continue step. V0 lists three requirements as links. V1 turns them into checkboxes the member ticks before continuing."
+                      src="assets/carrot/education-step-v0.webp"
+                      alt="V0 of the Before you continue step: a warning sign, then three requirements listed with arrows, and a Continue link"
                       loading="lazy"
-                      width="2400"
-                      height="1333"
+                      width="1200"
+                      height="1376"
                     />
-                    <figcaption>
-                      V0 listed the requirements. V1 made members check each one.
-                    </figcaption>
-                  </figure>
+                    <div class="compare__after">
+                      <img
+                        src="assets/carrot/education-step-v1.webp"
+                        alt="V1 of the same step: the three requirements are now checkboxes the member ticks before continuing"
+                        loading="lazy"
+                        width="1200"
+                        height="1376"
+                      />
+                    </div>
+                    <span class="compare__line"></span>
+                    <span class="compare__label compare__label--before">V0</span>
+                    <span class="compare__label compare__label--after">V1</span>
+                    <input
+                      type="range"
+                      min="0"
+                      max="100"
+                      value="50"
+                      aria-label="Drag to compare the education step: V0, V1"
+                    />
+                  </div>
+                  <p class="caption">V0 listed the requirements. V1 made members check each one.</p>
                 </div>
                 <div>
                   <h3>Obstacle</h3>
@@ -820,8 +837,8 @@
               </h2>
               <p>
                 Beyond this project, I surveyed the 10 designers and PMs in our design reviews. Most
-                rated them a 3 out of 5. Feedback often landed on things the presenter had already
-                decided, or wasn’t ready to discuss.
+                rated them a 3 out of 5. People mostly showed polished work, and only a few took
+                part in the discussion.
               </p>
               <figure class="figure">
                 <div class="rating-chart">
@@ -880,6 +897,11 @@
                 </div>
                 <figcaption>The brief I added to the top of every review.</figcaption>
               </figure>
+              <blockquote class="pull-quote">
+                “She held several workshops with the UX team to help shape the way our team
+                collaborated during design crits, leading to more work in progress shared during our
+                meetings over polished work.”<cite>Design leader at Carrot</cite>
+              </blockquote>
             </section>
 
             <!-- Outcome -->

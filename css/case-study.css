@@ -2117,3 +2117,9 @@ figure {
   line-height: 1.45;
   color: var(--muted);
 }
+
+/* A tall screen in the slider, kept short enough to see whole. */
+.compare--narrow {
+  max-width: 460px;
+  margin-inline: auto;
+}
