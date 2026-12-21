@@ -153,6 +153,13 @@
   object-position: top;
 }
 
+/* The Carrot recording is wider, so it trims the right edge to fill the card
+   the same way, keeping the Carrot logo on the left. */
+.project-visual--close-up-carrot video {
+  aspect-ratio: 1300 / 792;
+  object-position: left top;
+}
+
 .project-card:hover .monitor {
   transform: translateY(-6px);
 }
