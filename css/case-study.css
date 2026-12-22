@@ -11,6 +11,7 @@
 
 .case-hero h1 {
   font-size: clamp(34px, 4.6vw, 56px);
+  text-wrap: pretty; /* fill the full width instead of balancing into a narrow block */
 }
 
 .case-hero .lead {
