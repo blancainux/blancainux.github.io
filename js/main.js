@@ -48,11 +48,23 @@ function setUpLoopingVideos() {
     box.appendChild(button);
     updateButton();
 
+    // Play only while on screen. On the homepage deck, cards stacked behind
+    // the front one stay paused, so their videos are not downloaded yet.
+    let onScreen = false;
+    const card = video.closest('.project-card');
+    const behindFrontCard = () =>
+      Boolean(card && card.closest('.is-deck') && !card.classList.contains('is-front'));
+    const playOrPause = () => {
+      if (onScreen && !pausedByVisitor && !behindFrontCard()) play();
+      else video.pause();
+    };
+    card?.addEventListener('frontchange', playOrPause);
+
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (!entry.isIntersecting) video.pause();
-          else if (!pausedByVisitor) play();
+          onScreen = entry.isIntersecting;
+          playOrPause();
         });
       },
       { threshold: 0.25 },
@@ -108,7 +120,11 @@ function setUpProjectDeck() {
       card.style.setProperty('--depth', Math.max(distance, 0));
       card.style.setProperty('--exit', Math.min(Math.max(-distance, 0), 1));
       card.style.zIndex = cards.length - index;
+      const wasFront = card.classList.contains('is-front');
       card.classList.toggle('is-front', Math.abs(distance) < 0.4);
+      if (wasFront !== card.classList.contains('is-front')) {
+        card.dispatchEvent(new Event('frontchange')); // lets its video play or pause
+      }
     });
   }
 
@@ -132,6 +148,7 @@ function setUpProjectDeck() {
   function chooseLayout() {
     list.classList.toggle('is-deck', canStack.matches);
     update();
+    cards.forEach((card) => card.dispatchEvent(new Event('frontchange')));
   }
 
   canStack.addEventListener('change', chooseLayout);

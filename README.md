@@ -94,7 +94,9 @@ in page text. Green is only for callouts, markers and key numbers.
   `block--variant` is a version of it.
 - Images are WebP or SVG, with `width`, `height` and `alt` set so the page doesn't jump while loading. Export at most
   2400px wide (twice the widest the lightbox shows) and add `loading="lazy"` to anything below the first screen.
-- Videos are H.264 MP4, about 1600px wide, with no sound track.
+- Videos are H.264 MP4, about 1600px wide, with no sound track. Aim for under 1 MB per 10 seconds (around
+  0.6–0.9 Mbps); screen recordings stay sharp at that rate. On the homepage card stack, only the front card's video
+  plays, so the cards behind it download nothing until they come forward.
 - Delete an image or video from `assets/` when no page uses it anymore.
 - Text needs a contrast of at least 4.5 to 1. Motion respects `prefers-reduced-motion`.
 - Code is formatted with Prettier: `npx prettier --write "**/*.{html,css,js}"`.
