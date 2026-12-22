@@ -16,7 +16,7 @@
 .case-hero .lead {
   font-size: clamp(17px, 1.6vw, 20px);
   opacity: var(--lead-opacity, 0.88);
-  max-width: 58ch;
+  max-width: none; /* same width as the title above */
   margin-top: 16px;
 }
 
