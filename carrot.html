@@ -83,8 +83,8 @@
             <a href="#short">Summary</a>
             <a href="#role">Role &amp; team</a>
             <a href="#calls">Hardest decisions</a>
-            <a href="#research">Research</a>
             <a href="#research-first">Challenge #1: Research first</a>
+            <a href="#research">Research</a>
             <a href="#claim-state">Challenge #2: Claim state</a>
             <a href="#same-story">Challenge #3: Both sides</a>
             <a href="#iterations">How critique shaped it</a>
@@ -167,6 +167,87 @@
                   </p>
                 </li>
               </ol>
+            </section>
+
+            <!-- Challenge 1: I worried we were fixing a symptom, so I pushed for research first -->
+            <section class="section" id="research-first">
+              <h2>
+                Challenge #1: I worried we were fixing a symptom, so I pushed for research before
+                shipping
+              </h2>
+              <div class="decision decision--stacked">
+                <div>
+                  <h3>Constraint</h3>
+                  <p>
+                    The Payments team asked for a step that taught members what they’d need before
+                    submitting. My first version listed the requirements. I worried people would
+                    click past it, so the next one had them check off each one.
+                  </p>
+                  <div class="compare compare--framed compare--narrow theme-carrot">
+                    <img
+                      src="assets/carrot/education-step-v0.webp"
+                      alt="V0 of the Before you continue step: a warning sign, then three requirements listed with arrows, and a Continue link"
+                      loading="lazy"
+                      width="1200"
+                      height="1376"
+                    />
+                    <div class="compare__after">
+                      <img
+                        src="assets/carrot/education-step-v1-v2.webp"
+                        alt="V1 of the same step: the three requirements are now checkboxes the member ticks before continuing"
+                        loading="lazy"
+                        width="1200"
+                        height="1376"
+                      />
+                    </div>
+                    <span class="compare__line"></span>
+                    <span class="compare__label compare__label--before">V0</span>
+                    <span class="compare__label compare__label--after">V1</span>
+                    <input
+                      type="range"
+                      min="0"
+                      max="100"
+                      value="50"
+                      aria-label="Drag to compare the education step: V0, V1"
+                    />
+                  </div>
+                  <p class="caption">V0 listed the requirements. V1 made members check each one.</p>
+                </div>
+                <div>
+                  <h3>Obstacle</h3>
+                  <p>
+                    I still couldn’t say this was the real problem, &amp; research had a real cost.
+                  </p>
+                  <figure class="figure">
+                    <div class="cost-stat">
+                      <p><b>30 min</b> <span>one interview</span></p>
+                      <p class="cost-stat__equals" aria-hidden="true">=</p>
+                      <p><b>15 claims</b> <span>behind for that processor</span></p>
+                    </div>
+                  </figure>
+                </div>
+                <div>
+                  <h3>What I did</h3>
+                  <p>
+                    <strong
+                      >I paused the fix &amp; wrote a research plan that cost as little as
+                      possible.</strong
+                    >
+                    It started with data we already had, &amp; limited interviews to 5 processors.
+                  </p>
+                </div>
+                <div>
+                  <h3>What changed</h3>
+                  <p>
+                    We learned why claims were denied before committing to a fix. Most members
+                    weren’t careless. One missing document ended the whole claim.
+                  </p>
+                </div>
+              </div>
+              <p class="tradeoff">
+                <strong>The tradeoff:</strong> We delayed the fix we were asked for, &amp;
+                processors lost time to interviews.
+              </p>
             </section>
 
             <!-- Research -->
@@ -301,87 +382,6 @@
                 “I have to work an extra hour if I go through too many denied claims for missing
                 information.”<cite>Claims processor</cite>
               </blockquote>
-            </section>
-
-            <!-- Challenge 1: I worried we were fixing a symptom, so I pushed for research first -->
-            <section class="section" id="research-first">
-              <h2>
-                Challenge #1: I worried we were fixing a symptom, so I pushed for research before
-                shipping
-              </h2>
-              <div class="decision decision--stacked">
-                <div>
-                  <h3>Constraint</h3>
-                  <p>
-                    The Payments team asked for a step that taught members what they’d need before
-                    submitting. My first version listed the requirements. I worried people would
-                    click past it, so the next one had them check off each one.
-                  </p>
-                  <div class="compare compare--framed compare--narrow theme-carrot">
-                    <img
-                      src="assets/carrot/education-step-v0.webp"
-                      alt="V0 of the Before you continue step: a warning sign, then three requirements listed with arrows, and a Continue link"
-                      loading="lazy"
-                      width="1200"
-                      height="1376"
-                    />
-                    <div class="compare__after">
-                      <img
-                        src="assets/carrot/education-step-v1-v2.webp"
-                        alt="V1 of the same step: the three requirements are now checkboxes the member ticks before continuing"
-                        loading="lazy"
-                        width="1200"
-                        height="1376"
-                      />
-                    </div>
-                    <span class="compare__line"></span>
-                    <span class="compare__label compare__label--before">V0</span>
-                    <span class="compare__label compare__label--after">V1</span>
-                    <input
-                      type="range"
-                      min="0"
-                      max="100"
-                      value="50"
-                      aria-label="Drag to compare the education step: V0, V1"
-                    />
-                  </div>
-                  <p class="caption">V0 listed the requirements. V1 made members check each one.</p>
-                </div>
-                <div>
-                  <h3>Obstacle</h3>
-                  <p>
-                    I still couldn’t say this was the real problem, &amp; research had a real cost.
-                  </p>
-                  <figure class="figure">
-                    <div class="cost-stat">
-                      <p><b>30 min</b> <span>one interview</span></p>
-                      <p class="cost-stat__equals" aria-hidden="true">=</p>
-                      <p><b>15 claims</b> <span>behind for that processor</span></p>
-                    </div>
-                  </figure>
-                </div>
-                <div>
-                  <h3>What I did</h3>
-                  <p>
-                    <strong
-                      >I paused the fix &amp; wrote a research plan that cost as little as
-                      possible.</strong
-                    >
-                    It started with data we already had, &amp; limited interviews to 5 processors.
-                  </p>
-                </div>
-                <div>
-                  <h3>What changed</h3>
-                  <p>
-                    We learned why claims were denied before committing to a fix. Most members
-                    weren’t careless. One missing document ended the whole claim.
-                  </p>
-                </div>
-              </div>
-              <p class="tradeoff">
-                <strong>The tradeoff:</strong> We delayed the fix we were asked for, &amp;
-                processors lost time to interviews.
-              </p>
             </section>
 
             <!-- Challenge 2: I added a claim state for “we just need one more thing” -->
