@@ -89,6 +89,12 @@ Every case study has the same parts in the same order:
 Writing rules: no small label above a heading. Headings state the finding in sentence case. Use "&" instead of "and"
 in page text. Green is only for callouts, markers and key numbers.
 
+## Analytics
+
+Every page loads the Umami script at the end of `<head>`. It only counts visits on bdiaz.us (`data-domains`), so
+local copies and previews stay out of the numbers. A new page needs the same script tag. To see which company a visit
+came from, share links like `https://bdiaz.us/?utm_source=companyname`.
+
 ## Conventions
 
 - Class names say what a thing is, in lowercase with hyphens. `block__part` is a piece of a block, and
