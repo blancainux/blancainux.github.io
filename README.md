@@ -60,7 +60,8 @@ assets/blanca-diaz-resume.pdf
   same size.
 - **Looping video:** put `<video data-loop>` inside a `.video-box`. The script adds the pause button and plays it only
   while it's on screen. Give every video a `poster` (its first frame as WebP, named `<video>-poster.webp`) and
-  `preload="none"`, so nothing downloads until the visitor scrolls to it. Only a video in the page header uses
+  `preload="none"`, so nothing downloads until the visitor scrolls to it. Set its `width` and `height` to the
+  video's own size so the page doesn't jump while it loads. Only a video in the page header uses
   `preload="metadata"`.
 - **Callout:** a `.callout` inside `.hero-visual`. The inline `left`, `right` and `top` values pin it to the picture.
 - **Home page card stack:** the angle, turn and spacing are `--lean`, `--slant` and `--peek` in `css/home.css`. Each
