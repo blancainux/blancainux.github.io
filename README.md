@@ -29,7 +29,8 @@ css/home.css             Home only
 css/case-study.css       Case studies and the program overview
 css/about.css            About only
 
-js/main.js               Before/after sliders, video pause buttons, home page wave and card stack, callout fade, side list highlight
+js/main.js               Before/after sliders, video pause buttons, home page wave and card stack, callout fade,
+                         side list highlight, click-to-zoom lightbox
 
 assets/<project>/        Images and videos, one folder per project
 assets/blanca-diaz-resume.pdf
@@ -57,11 +58,16 @@ assets/blanca-diaz-resume.pdf
 
 - **Before/after slider:** copy a `.compare` block. The second image goes in `.compare__after`. Use two images of the
   same size.
-- **Looping video:** put `<video data-loop>` inside a `.video-box`. The script adds the pause button.
+- **Looping video:** put `<video data-loop>` inside a `.video-box`. The script adds the pause button and plays it only
+  while it's on screen. Give every video a `poster` (its first frame as WebP, named `<video>-poster.webp`) and
+  `preload="none"`, so nothing downloads until the visitor scrolls to it. Only a video in the page header uses
+  `preload="metadata"`.
 - **Callout:** a `.callout` inside `.hero-visual`. The inline `left`, `right` and `top` values pin it to the picture.
 - **Home page card stack:** the angle, turn and spacing are `--lean`, `--slant` and `--peek` in `css/home.css`. Each
   project is still a normal `.project-card`, so adding one needs no script changes.
-- **Extra depth:** a `<details class="go-deeper">` panel.
+- **Click to zoom:** every image in `<main>` with `alt` text opens larger when clicked, and so do `.journey-map`,
+  `.ia-map` and `.result-types` diagrams. Images in links, sliders, header phones and `.member-profile` are skipped.
+  See `setUpLightbox()` in `js/main.js`.
 
 ## Case study structure
 
@@ -79,13 +85,16 @@ Every case study has the same parts in the same order:
 10. Gallery
 11. Thank you
 
-Writing rules: no small label above a heading. Headings state the finding in sentence case. Green is only for callouts,
-markers and key numbers.
+Writing rules: no small label above a heading. Headings state the finding in sentence case. Use "&" instead of "and"
+in page text. Green is only for callouts, markers and key numbers.
 
 ## Conventions
 
 - Class names say what a thing is, in lowercase with hyphens. `block__part` is a piece of a block, and
   `block--variant` is a version of it.
-- Images are WebP or SVG, with `width`, `height` and `alt` set so the page doesn't jump while loading.
+- Images are WebP or SVG, with `width`, `height` and `alt` set so the page doesn't jump while loading. Export at most
+  2400px wide (twice the widest the lightbox shows) and add `loading="lazy"` to anything below the first screen.
+- Videos are H.264 MP4, about 1600px wide, with no sound track.
+- Delete an image or video from `assets/` when no page uses it anymore.
 - Text needs a contrast of at least 4.5 to 1. Motion respects `prefers-reduced-motion`.
 - Code is formatted with Prettier: `npx prettier --write "**/*.{html,css,js}"`.

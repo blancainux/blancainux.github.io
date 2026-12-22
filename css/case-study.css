@@ -95,11 +95,6 @@
   gap: 4%;
 }
 
-.hero-visual--single .phone {
-  width: 34%;
-  max-width: 270px;
-}
-
 .hero-visual--phones .phone {
   position: relative;
   left: auto;
@@ -479,23 +474,6 @@ figure {
   }
 }
 
-.partner-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin: 10px 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.partner-list li {
-  border: 1px solid var(--line);
-  background: var(--card);
-  border-radius: 99px;
-  padding: 5px 12px;
-  font-size: 14px;
-}
-
 .timeline {
   list-style: none;
   margin: 40px 0 0;
@@ -606,8 +584,7 @@ figure {
   line-height: 1.5;
 }
 
-.research-grid li + li,
-.personas li + li {
+.research-grid li + li {
   margin-top: 6px;
 }
 
@@ -619,36 +596,6 @@ figure {
   .research-grid {
     grid-template-columns: 1fr;
   }
-}
-
-.personas {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
-  gap: 14px;
-}
-
-.personas > div {
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 24px;
-}
-
-.section .personas h3 {
-  margin: 0 0 2px;
-}
-
-.personas p {
-  color: var(--muted);
-  font-size: 15px;
-  margin: 0 0 10px;
-}
-
-.personas ul {
-  margin: 0;
-  padding-left: 18px;
-  font-size: 16px;
-  line-height: 1.5;
 }
 
 /* ---------- Member profile: one person, one number, what they need ---------- */
@@ -1212,77 +1159,6 @@ figure {
   }
 }
 
-.action-screens {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-rows: auto 1fr;
-  gap: 24px 20px;
-  margin-top: 32px;
-}
-
-.action-screens .figure:last-child {
-  grid-column: 2;
-  grid-row: 1 / 3;
-}
-
-.action-screens .figure {
-  margin: 0;
-}
-
-@media (max-width: 640px) {
-  .action-screens {
-    grid-template-columns: 1fr;
-  }
-  .action-screens .figure:last-child {
-    grid-column: auto;
-    grid-row: auto;
-  }
-}
-
-/* ---------- Go deeper panels ---------- */
-
-.go-deeper {
-  margin-top: 24px;
-}
-
-.go-deeper summary {
-  cursor: pointer;
-  font-weight: 500;
-  padding: 12px 0;
-  list-style: none;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.go-deeper summary::-webkit-details-marker {
-  display: none;
-}
-
-.go-deeper summary::before {
-  content: '+';
-  display: grid;
-  place-items: center;
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  border: 1px solid var(--accent);
-  color: var(--accent);
-  font: 500 14px var(--mono);
-}
-
-.go-deeper[open] summary::before {
-  content: '−';
-}
-
-.go-deeper > div {
-  padding-bottom: 8px;
-}
-
-.go-deeper > div > p {
-  max-width: 66ch;
-}
-
 /* ---------- Before and after slider ----------
    The labels sit in a bar above the screens, so they never cover the work. */
 
@@ -1370,10 +1246,6 @@ figure {
   outline-offset: 2px;
 }
 
-.compare--medium {
-  max-width: 620px;
-}
-
 /* Screens on the project's colour field. Both images keep the same padding,
    so the frame stays one size and the screens line up as you drag. */
 .compare--framed {
@@ -1427,15 +1299,6 @@ figure {
   border-radius: 30px;
   background: #fff;
   box-shadow: 0 0 0 1px var(--line);
-}
-
-/* Hides the white strip saved into the bottom of the claim page screens. */
-.compare--trim img,
-.compare--trim .compare__after img {
-  height: auto;
-  aspect-ratio: 2052 / 1094;
-  object-fit: cover;
-  object-position: top;
 }
 
 /* ---------- Outcome, next steps and gallery ---------- */
@@ -1570,12 +1433,6 @@ figure {
   .figure.phone-video {
     width: 260px;
   }
-}
-
-/* Phone screens sit centred on a tile, so they fill the column like the rest. */
-.gallery .figure--tall img {
-  padding: 28px calc(50% - 120px);
-  background: var(--card);
 }
 
 @media (max-width: 640px) {
@@ -2018,11 +1875,6 @@ figure {
   .iter-pair--wide {
     grid-template-columns: 1fr;
   }
-}
-
-/* A small detail, such as a note, shown at about its real size. */
-.figure.figure--small img {
-  max-width: 420px;
 }
 
 /* When the two numbers stack, the sign between them has nothing to point at. */
