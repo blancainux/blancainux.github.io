@@ -217,6 +217,16 @@ figure {
   max-width: 760px;
 }
 
+/* A tall, small picture, such as a list of tokens. */
+.figure.figure--small img {
+  max-width: 480px;
+}
+
+/* Several pictures in one figure, one under the other. */
+.figure.figure--stack img + img {
+  margin-top: 32px;
+}
+
 /* A picture with a see-through background, placed straight on the page. */
 .figure.figure--cutout img {
   border: 0;
