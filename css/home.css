@@ -274,7 +274,6 @@
   display: block;
   height: 100svh;
   overflow: visible clip;
-  perspective: 1400px;
 }
 
 .is-deck .project-card {
@@ -284,9 +283,13 @@
   width: var(--visual-width);
   margin-inline: auto;
   transform-origin: 50% 0;
-  /* The tiny translateZ keeps the front card on top in older Safari, which
-     ignores z-index between 3D-transformed cards. */
-  transform: translateZ(calc(var(--depth) * -1px))
+  /* Older Safari (before iOS 17) ignores z-index between 3D-tilted cards and
+     stacks them by real depth instead, so the cards behind are pushed back
+     (translateZ) far enough to clear the tilted card in front, and scaled up by
+     the same amount so they look the same size. The 1400 matches perspective(). */
+  --push-back: 250; /* px */
+  transform: perspective(1400px) scale(calc(1 + var(--depth) * var(--push-back) / 1400))
+    translateZ(calc(var(--depth) * var(--push-back) * -1px))
     translateY(calc(var(--depth) * var(--peek) * -1 + var(--exit) * 95svh))
     scale(calc(1 - var(--depth) * 0.07))
     rotateX(calc(var(--tilt) * var(--lean) - var(--exit) * 20deg))

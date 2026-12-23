@@ -3,7 +3,9 @@
 /* ---------- Tokens ---------- */
 
 :root {
-  color-scheme: light dark;
+  /* Light mode only for now. To bring dark mode back, change this to
+     "light dark": the dark colors are still set in the light-dark() values below. */
+  color-scheme: light;
   --bg: #f5f4f0;
   --card: #ffffff;
   --ink: #141414;
