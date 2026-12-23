@@ -4,15 +4,29 @@
 
 :root {
   color-scheme: light dark;
-  --bg: light-dark(#f5f4f0, #121211);
-  --card: light-dark(#ffffff, #1c1c1b);
-  --ink: light-dark(#141414, #efeee9);
-  --muted: light-dark(#5f5e58, #a3a29b);
-  --line: light-dark(#dedcd4, #2f2f2c);
-  --accent: light-dark(#3f6b54, #93b9a2); /* text, rules and markers */
-  --accent-fill: light-dark(#3f6b54, #4a7a61); /* behind white text */
+  --bg: #f5f4f0;
+  --card: #ffffff;
+  --ink: #141414;
+  --muted: #5f5e58;
+  --line: #dedcd4;
+  --accent: #3f6b54; /* text, rules and markers */
+  --accent-fill: #3f6b54; /* behind white text */
   --sans: 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Dark mode colors, for browsers that understand light-dark(). Older ones, such as
+   Safari before iOS 17.5, keep the light colors above. */
+@supports (color: light-dark(#000, #fff)) {
+  :root {
+    --bg: light-dark(#f5f4f0, #121211);
+    --card: light-dark(#ffffff, #1c1c1b);
+    --ink: light-dark(#141414, #efeee9);
+    --muted: light-dark(#5f5e58, #a3a29b);
+    --line: light-dark(#dedcd4, #2f2f2c);
+    --accent: light-dark(#3f6b54, #93b9a2);
+    --accent-fill: light-dark(#3f6b54, #4a7a61);
+  }
 }
 
 /* ---------- Project colour themes ---------- */

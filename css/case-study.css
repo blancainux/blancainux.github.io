@@ -973,6 +973,7 @@ figure {
   margin: 0;
   padding: 10px 6px;
   border-radius: 4px;
+  background: #dcdbd6; /* for browsers without light-dark() */
   background: light-dark(#dcdbd6, #383836);
   text-align: center;
 }
@@ -2036,6 +2037,7 @@ figure {
   margin: 0;
   font-size: 13px;
   font-weight: 600;
+  color: #6a50b8; /* for browsers without light-dark() */
   color: light-dark(#6a50b8, #a995e8);
 }
 
@@ -2153,6 +2155,7 @@ figure {
 .test-finding__label {
   font-size: 13px;
   font-weight: 600;
+  color: #6a50b8; /* for browsers without light-dark() */
   color: light-dark(#6a50b8, #a995e8);
 }
 

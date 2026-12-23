@@ -284,7 +284,10 @@
   width: var(--visual-width);
   margin-inline: auto;
   transform-origin: 50% 0;
-  transform: translateY(calc(var(--depth) * var(--peek) * -1 + var(--exit) * 95svh))
+  /* The tiny translateZ keeps the front card on top in older Safari, which
+     ignores z-index between 3D-transformed cards. */
+  transform: translateZ(calc(var(--depth) * -1px))
+    translateY(calc(var(--depth) * var(--peek) * -1 + var(--exit) * 95svh))
     scale(calc(1 - var(--depth) * 0.07))
     rotateX(calc(var(--tilt) * var(--lean) - var(--exit) * 20deg))
     rotateZ(calc(var(--tilt) * var(--slant) - var(--exit) * var(--slant)));
