@@ -191,10 +191,6 @@
   margin: 40px 0 14px;
 }
 
-.section > p {
-  max-width: 56ch;
-}
-
 /* ---------- Figures ---------- */
 
 figure {
@@ -340,7 +336,6 @@ figure {
 
 .short-version > p {
   font-size: 19px;
-  max-width: 54ch;
   margin: 0;
 }
 
@@ -850,11 +845,10 @@ figure {
   font-size: 14px;
 }
 
-/* The tradeoff closes the decision above it: full-width rule, readable text. */
+/* The tradeoff closes the decision above it: a full-width rule, then text. */
 .section > .tradeoff {
-  max-width: none;
   margin: 0;
-  padding: 18px max(0px, 100% - 56ch) 0 0;
+  padding-top: 18px;
   border-top: 1px solid var(--line);
 }
 
