@@ -9,6 +9,25 @@
       content="Blanca Diaz designs zero-to-one, mission-critical products where money and trust are on the line."
     />
     <link rel="icon" href="assets/favicon.svg" />
+    <!-- Opening animation: hides the page until js/intro.js starts it. Once per visit, and
+         only when the project cards are stacked (the same test as in js/main.js). If it
+         can't start in time, the page shows as normal. -->
+    <script>
+      (function () {
+        const root = document.documentElement;
+        const canPlay =
+          matchMedia('(prefers-reduced-motion: no-preference) and (min-height: 600px)').matches &&
+          CSS.supports('translate', '1px');
+        try {
+          if (!canPlay || sessionStorage.getItem('intro-seen')) return;
+          sessionStorage.setItem('intro-seen', 'yes');
+        } catch {
+          return; // storage is blocked, so there is no way to play it only once
+        }
+        root.classList.add('intro-waiting');
+        setTimeout(() => root.classList.remove('intro-waiting'), 2500);
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -36,21 +55,25 @@
     <main id="main" class="home">
       <aside class="home-intro">
         <div class="home-intro__text">
-          <h1 class="statement">
-            Hi, I’m Blanca
-            <video
-              class="wave"
-              muted
-              playsinline
-              preload="auto"
-              poster="assets/about/wave-poster.webp"
-              width="48"
-              height="48"
-              aria-hidden="true"
-            >
-              <source src="assets/about/wave.mp4" type="video/mp4" /></video
-            >. I design experiences that <s>meet user needs</s> build trust.
+          <h1 class="greeting">
+            <span class="greeting__word">Hi,</span> <span class="greeting__word">I’m</span>
+            <span class="greeting__end"
+              ><span class="greeting__word">Blanca</span>
+              <video
+                class="wave"
+                muted
+                playsinline
+                preload="auto"
+                poster="assets/about/wave-poster.webp"
+                width="160"
+                height="160"
+                aria-hidden="true"
+              >
+                <source src="assets/about/wave.mp4" type="video/mp4" />
+              </video>
+            </span>
           </h1>
+          <p class="statement">I design experiences that <s>meet user needs</s> build trust.</p>
           <p>
             I design 0-to-1 mission-critical products at venture-backed startups from first research
             to coded prototype.
@@ -303,5 +326,6 @@
     </main>
 
     <script src="js/main.js"></script>
+    <script src="js/intro.js"></script>
   </body>
 </html>

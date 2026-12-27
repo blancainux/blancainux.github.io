@@ -54,8 +54,10 @@ function setUpLoopingVideos() {
     const card = video.closest('.project-card');
     const behindFrontCard = () =>
       Boolean(card && card.closest('.is-deck') && !card.classList.contains('is-front'));
+    // Wait for the homepage opening animation (js/intro.js) to finish.
+    const introPlaying = () => document.documentElement.matches('.intro-waiting, .intro-playing');
     const playOrPause = () => {
-      if (onScreen && !pausedByVisitor && !behindFrontCard()) play();
+      if (onScreen && !pausedByVisitor && !behindFrontCard() && !introPlaying()) play();
       else video.pause();
     };
     card?.addEventListener('frontchange', playOrPause);

@@ -31,6 +31,7 @@ css/about.css            About only
 
 js/main.js               Before/after sliders, video pause buttons, home page wave and card stack, callout fade,
                          side list highlight, click-to-zoom lightbox
+js/intro.js              Home page opening animation
 
 assets/<project>/        Images and videos, one folder per project
 assets/blanca-diaz-resume.pdf
@@ -66,6 +67,10 @@ assets/blanca-diaz-resume.pdf
 - **Callout:** a `.callout` inside `.hero-visual`. The inline `left`, `right` and `top` values pin it to the picture.
 - **Home page card stack:** the angle, turn and spacing are `--lean`, `--slant` and `--peek` in `css/home.css`. Each
   project is still a normal `.project-card`, so adding one needs no script changes.
+- **Home page opening animation:** `js/intro.js`, with its styles in `css/home.css`. Speeds are in `TIMING` at the top of
+  the file. It plays once per visit (`intro-seen` in `sessionStorage`), and only when the cards are stacked, so not with
+  reduced motion or on a very short screen. The script in the `<head>` of `index.html` decides. To see it again while
+  working on it, open the page in a new tab. A new project card joins the circle by itself.
 - **Click to zoom:** every image in `<main>` with `alt` text opens larger when clicked, and so do `.journey-map`,
   `.ia-map` and `.result-types` diagrams. Images in links, sliders, header phones and `.member-profile` are skipped.
   See `setUpLightbox()` in `js/main.js`.

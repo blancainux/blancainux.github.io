@@ -24,30 +24,42 @@
 }
 
 .home-intro__text {
-  max-width: 30ch;
   font-size: 18px;
   line-height: 1.5;
 }
 
-.home-intro__text h1 {
-  font: inherit;
-  letter-spacing: 0;
-  margin: 0 0 16px;
+.greeting {
+  width: fit-content;
+  margin: 0 0 20px;
+  font-size: clamp(36px, 3.7vw, 54px);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+}
+
+.greeting__word {
+  display: inline-block;
+}
+
+/* Keeps the clip on the same line as the name. */
+.greeting__end {
+  white-space: nowrap;
 }
 
 .home-intro__text p {
+  max-width: 30ch;
   margin: 0 0 16px;
 }
 
 /* The clip of Blanca waving, beside her name. main.js plays it. */
 .wave {
   display: inline-block;
-  width: 48px;
-  height: 48px;
-  margin-block: -6px; /* keeps the line from growing as tall as the clip */
+  width: 1.15em;
+  height: 1.15em;
+  margin: -0.1em 0 -0.1em 0.08em; /* keeps the line from growing as tall as the clip */
   border-radius: 50%;
   object-fit: cover;
-  vertical-align: middle;
+  vertical-align: -0.22em;
   background: var(--line);
 }
 
@@ -105,6 +117,33 @@
   height: 24px;
   padding: 3px;
   fill: currentColor;
+}
+
+/* ---------- Opening animation (js/intro.js) ---------- */
+
+/* Hidden from the first paint until the animation starts, so nothing flashes. */
+.intro-waiting :is(main, .site-nav) {
+  visibility: hidden;
+}
+
+/* The greeting passes in front of the project cards. */
+.intro-playing .home-intro {
+  z-index: 1;
+}
+
+/* A tap skips the animation, and shouldn't also open a project. */
+.intro-playing main {
+  pointer-events: none;
+}
+
+.intro-playing .video-toggle {
+  visibility: hidden;
+}
+
+/* The line through "meet user needs" draws last, once everything has landed. */
+.intro-playing .statement s::after {
+  animation: none;
+  transform: scaleX(0);
 }
 
 /* ---------- Project list ---------- */
@@ -330,4 +369,9 @@
   .is-deck .project-card {
     top: 24svh;
   }
+}
+
+/* During the opening animation, the cards travel outside the deck. */
+.intro-playing .project-deck {
+  overflow: visible;
 }
