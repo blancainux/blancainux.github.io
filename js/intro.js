@@ -28,7 +28,7 @@
   const LEAVE_ANGLE = -1.74; // near the top. Every card leaves from here
   const TILTS = [-5, 9, -8, 6, -10]; // degrees, one per card
   const STEPS = 120; // keyframes per card
-  const LONGEST_FONT_WAIT = 600;
+  const LONGEST_FONT_WAIT = 400;
   const LONGEST_PICTURE_WAIT = 1500;
   const FULL_CIRCLE = Math.PI * 2;
   const EASE_OUT = 'cubic-bezier(0.16, 1, 0.3, 1)';
@@ -197,17 +197,9 @@
     return Promise.all(pictures);
   }
 
-  // main.js holds the front card's video back while the animation is on.
-  function startFrontVideo() {
-    cards[0].dispatchEvent(new Event('frontchange'));
-  }
-
   async function play() {
     // The head script gives up after a while & shows the page. Don't start after that.
-    if (!root.classList.contains('intro-waiting')) {
-      startFrontVideo();
-      return;
-    }
+    if (!root.classList.contains('intro-waiting')) return;
     root.classList.replace('intro-waiting', 'intro-playing');
 
     const circle = prepareCircle();
@@ -234,7 +226,7 @@
     // skipped to end, so it doesn't also open a card.
     if (skipped) await wait(400);
     root.classList.remove('intro-playing');
-    startFrontVideo();
+    cards[0].dispatchEvent(new Event('frontchange')); // main.js can start its video now
   }
 
   // Wait briefly for the headline font, so the letters don't change shape mid-move.

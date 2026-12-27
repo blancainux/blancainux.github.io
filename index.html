@@ -9,9 +9,21 @@
       content="Blanca Diaz designs zero-to-one, mission-critical products where money and trust are on the line."
     />
     <link rel="icon" href="assets/favicon.svg" />
+    <!-- Asked for early, ahead of the images. Runs after js/main.js. -->
+    <script defer src="js/intro.js" fetchpriority="high"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/home.css" />
     <!-- Opening animation: hides the page until js/intro.js starts it. Once per visit, and
          only when the project cards are stacked (the same test as in js/main.js). If it
-         can't start in time, the page shows as normal. -->
+         can't start within a second, the page shows as normal. Keep it after the
+         stylesheets, so that second doesn't include loading them. -->
     <script>
       (function () {
         const root = document.documentElement;
@@ -25,18 +37,14 @@
           return; // storage is blocked, so there is no way to play it only once
         }
         root.classList.add('intro-waiting');
-        setTimeout(() => root.classList.remove('intro-waiting'), 2500);
+        setTimeout(() => {
+          if (!root.classList.contains('intro-waiting')) return; // it started
+          root.classList.remove('intro-waiting');
+          // js/main.js holds the front card's video back during the intro. Let it play.
+          document.querySelector('.project-card')?.dispatchEvent(new Event('frontchange'));
+        }, 1000);
       })();
     </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap"
-    />
-    <link rel="stylesheet" href="css/base.css" />
-    <link rel="stylesheet" href="css/components.css" />
-    <link rel="stylesheet" href="css/home.css" />
     <!-- Visitor analytics (Umami). Counts visits on bdiaz.us only, not local copies or previews. -->
     <script
       defer
@@ -326,6 +334,5 @@
     </main>
 
     <script src="js/main.js"></script>
-    <script src="js/intro.js"></script>
   </body>
 </html>
