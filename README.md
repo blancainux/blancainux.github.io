@@ -44,7 +44,7 @@ assets/blanca-diaz-resume.pdf
 | A color, in light or dark mode  | The tokens at the top of `css/base.css`. Each is `light-dark(light, dark)`. The site shows light mode only: `color-scheme: light` in `:root`. Set it to `light dark` to turn dark mode back on. |
 | A project's background gradient | The `.theme-…` classes in `css/base.css`                                                                                                                                                        |
 | Text on a page                  | That page's HTML. Comments mark every case study section.                                                                                                                                       |
-| The résumé                      | Replace `assets/blanca-diaz-resume.pdf`, keeping the same name. Leave off your phone number and city.                                                                                           |
+| The résumé                      | Replace `assets/blanca-diaz-resume.pdf`, keeping the same name, and change the `?v=` date in every link to it so browsers skip their old copy. Leave off your phone number and city.                                                                                           |
 | The navigation or footer        | All 8 pages repeat the navigation, and all but Home repeat the footer. Use find and replace across files.                                                                                       |
 
 ### Add a case study
